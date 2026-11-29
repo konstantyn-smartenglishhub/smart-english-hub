@@ -5093,9 +5093,13 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
   }
 
    // Перший реальний юніт у закритому підручнику (Unit 1, без папки Google Drive) завжди відкритий як демо
-    const categoryTests = TESTS_DATABASE.filter(
-      (x) => x.category === testObj.category && !String(x.title).toLowerCase().includes("google drive")
-    );
+const rawBookTests = Array.isArray(TESTS_DATABASE)
+  ? TESTS_DATABASE.filter((x) => (x.category || x.book) === targetCat)
+  : (TESTS_DATABASE[targetCat] || []);
+
+const categoryTests = rawBookTests.filter(
+  (x) => !String(x.title || "").toLowerCase().includes("google drive")
+);
     const idxInBook = categoryTests.findIndex((x) => x.id === testObj.id);
     if (idxInBook === 0) {
       return true;
