@@ -5033,6 +5033,8 @@
                          ? h(EmbeddedQuizModal, { test: activeTest, category: activeTab, onClose: closeTest })
                          : h(ExternalTestModal, { test: activeTest, category: activeTab, onClose: closeTest })
              )
+                     );
+        }
 
         const root = ReactDOM.createRoot(document.getElementById("root"));
         root.render(h(App));
