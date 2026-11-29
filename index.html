@@ -5091,8 +5091,10 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
       return true;
     }
 
-    // Перший тест/юніт у закритому підручнику (Unit 1) завжди відкритий як демо
-    const categoryTests = TESTS_DATABASE.filter((x) => x.category === testObj.category);
+   // Перший реальний юніт у закритому підручнику (Unit 1, без папки Google Drive) завжди відкритий як демо
+    const categoryTests = TESTS_DATABASE.filter(
+      (x) => x.category === testObj.category && !String(x.title).toLowerCase().includes("google drive")
+    );
     const idxInBook = categoryTests.findIndex((x) => x.id === testObj.id);
     if (idxInBook === 0) {
       return true;
@@ -5218,7 +5220,7 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
                                             }`
                                         },
                                             h(SvgIcon, { name: item.icon || "book", size: 18, className: isActive ? "text-indigo-600" : "text-slate-400" }),
-                                            item.label
+item.isLocked ? `${item.label} 🔒` : item.label
                                         )
                                     );
                                 })
