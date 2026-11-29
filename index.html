@@ -3848,7 +3848,6 @@
             const [secondsElapsed, setSecondsElapsed] = useState(0);
             const [isCheckingPair, setIsCheckingPair] = useState(false);
 
-            // Ініціалізація раунду Memory Cards (8 пар = 16 карток)
             useEffect(() => {
                 if (vocabList.length === 0) return;
                 const shuffledSource = [...vocabList].sort(() => Math.random() - 0.5).slice(0, 8);
@@ -3871,7 +3870,6 @@
                 setIsCheckingPair(false);
             }, [vocabList, memoryRound]);
 
-            // Таймер для Memory Cards
             const totalPairsCount = memoryCards.length / 2;
             const matchedCount = Object.keys(matchedPairs).length;
             const isMemoryWon = totalPairsCount > 0 && matchedCount === totalPairsCount;
@@ -3886,8 +3884,6 @@
                 if (isCheckingPair || flippedIndices.includes(idx)) return;
                 const card = memoryCards[idx];
                 if (!card || matchedPairs[card.pairId]) return;
-
-                if (card.lang === "EN") speakEnglishWord(card.text);
 
                 const nextFlipped = [...flippedIndices, idx];
                 setFlippedIndices(nextFlipped);
@@ -3940,7 +3936,6 @@
 
             return h("div", { className: "fixed inset-0 bg-slate-900/75 z-[100] flex items-center justify-center p-2 sm:p-4 backdrop-blur-sm overflow-y-auto" },
                 h("div", { className: "bg-white rounded-3xl w-full max-w-4xl shadow-2xl overflow-hidden flex flex-col max-h-[94vh]" },
-                    // Header
                     h("div", { className: "bg-gradient-to-r from-indigo-600 via-purple-600 to-indigo-700 p-4 sm:p-5 flex flex-wrap justify-between items-center gap-3 text-white shrink-0" },
                         h("div", { className: "flex items-center gap-3" },
                             h(BrandLogoMark, { size: 38 }),
@@ -3974,11 +3969,9 @@
                         )
                     ),
 
-                    // Body
                     h("div", { className: "p-5 sm:p-8 overflow-y-auto flex-1 custom-scrollbar bg-slate-50/70" },
                         mode === "flashcards" && currentCard
                             ? h("div", { className: "max-w-xl mx-auto space-y-6" },
-                                // Progress bar
                                 h("div", { className: "flex items-center justify-between text-xs font-bold text-slate-600" },
                                     h("span", null, `Картка ${cardIndex + 1} із ${deck.length}`),
                                     h("span", { className: "text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200" }, `Вивчено: ${knownTotal} / ${vocabList.length}`),
@@ -3989,7 +3982,6 @@
                                     }, "🔀 Перемішати")
                                 ),
 
-                                // 3D Flip Card
                                 h("div", {
                                     onClick: () => setIsFlipped(f => !f),
                                     className: "perspective-1000 w-full h-72 sm:h-80 cursor-pointer select-none"
@@ -4001,13 +3993,8 @@
                                         h("div", {
                                             className: "absolute inset-0 backface-hidden bg-white rounded-3xl border-2 border-indigo-100 shadow-lg p-6 sm:p-8 flex flex-col items-center justify-between text-center"
                                         },
-                                            h("div", { className: "w-full flex justify-between items-center" },
-                                                h("span", { className: "text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-indigo-50 text-indigo-700" }, "English B2"),
-                                                h("button", {
-                                                    type: "button",
-                                                    onClick: (e) => { e.stopPropagation(); speakEnglishWord(currentCard.en); },
-                                                    className: "px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold transition cursor-pointer"
-                                                }, "🔊 Вимова")
+                                            h("div", { className: "w-full flex justify-start items-center" },
+                                                h("span", { className: "text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-indigo-50 text-indigo-700" }, "English B2")
                                             ),
                                             h("div", { className: "space-y-3 my-auto" },
                                                 h("h4", { className: "text-2xl sm:text-3xl font-extrabold text-slate-900" }, currentCard.en),
@@ -4020,13 +4007,8 @@
                                         h("div", {
                                             className: "absolute inset-0 backface-hidden rotate-y-180 bg-gradient-to-br from-indigo-600 to-purple-700 text-white rounded-3xl shadow-lg p-6 sm:p-8 flex flex-col items-center justify-between text-center"
                                         },
-                                            h("div", { className: "w-full flex justify-between items-center" },
-                                                h("span", { className: "text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-white/20" }, "Переклад"),
-                                                h("button", {
-                                                    type: "button",
-                                                    onClick: (e) => { e.stopPropagation(); speakEnglishWord(currentCard.en); },
-                                                    className: "px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition cursor-pointer"
-                                                }, "🔊 Озвучити")
+                                            h("div", { className: "w-full flex justify-start items-center" },
+                                                h("span", { className: "text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-white/20" }, "Переклад")
                                             ),
                                             h("div", { className: "space-y-3 my-auto" },
                                                 h("h4", { className: "text-2xl sm:text-3xl font-extrabold" }, currentCard.uk),
@@ -4037,7 +4019,6 @@
                                     )
                                 ),
 
-                                // Controls
                                 h("div", { className: "grid grid-cols-3 gap-3" },
                                     h("button", {
                                         type: "button",
@@ -4057,7 +4038,6 @@
                                 )
                             )
                             : h("div", { className: "space-y-5" },
-                                // Memory Game Top Bar
                                 h("div", { className: "flex flex-wrap items-center justify-between gap-3 bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm" },
                                     h("div", { className: "flex items-center gap-4 text-sm font-bold" },
                                         h("span", { className: "text-indigo-700" }, `Знайдено пар: ${matchedCount} / ${totalPairsCount}`),
@@ -4083,7 +4063,6 @@
                                     }, "Зіграти ще раз")
                                 ),
 
-                                // Memory Grid 4x4
                                 h("div", { className: "grid grid-cols-2 sm:grid-cols-4 gap-3" },
                                     memoryCards.map((card, idx) => {
                                         const isMatched = Boolean(matchedPairs[card.pairId]);
@@ -4124,7 +4103,6 @@
                 )
             );
         }
-
         // =========================================================================
         // 7. ВБУДОВАНИЙ ПЛЕЄР ТЕСТІВ ЗА ЄДИНИМ СТАНДАРТОМ (MC, T/F, TYPE-IN, WRITING)
         // =========================================================================
