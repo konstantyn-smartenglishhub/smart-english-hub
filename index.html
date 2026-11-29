@@ -5137,7 +5137,7 @@ const categoryTests = rawBookTests.filter(
             }, []);
             useEffect(() => {
         if (activeTest && !checkTestAccess(activeTest)) {
-            setLockedTargetTitle(`${activeTest.category} — ${activeTest.title}`);
+            setLockedTargetTitle(activeTest.title);
             setIsKeyModalOpen(true);
             setActiveTest(null);
         }
@@ -5166,7 +5166,7 @@ const categoryTests = rawBookTests.filter(
 
             const openTest = (test, mode = "test") => {
     if (!checkTestAccess(test)) {
-        setLockedTargetTitle(`${test.category} — ${test.title}`);
+        setLockedTargetTitle(test.title);
         setIsKeyModalOpen(true);
         return;
     }
