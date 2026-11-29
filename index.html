@@ -46,6 +46,146 @@
         // =========================================================================
         const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx135u5XoDKAX5-V746aUSE_HtTmse9bT5ky618RctWZ_MwdpTPkgKkATZBfJd5Ag/exec";
         const CLASS_LIST = ["6-А", "6-Б", "9-А", "9-Б", "10-А", "10-Б", "GUEST"];
+        const CONTACT_TELEGRAM_URL = "https://t.me/Accordbrok24_7";
+const CONTACT_TELEGRAM_HANDLE = "@Accordbrok24_7";
+
+function getOrCreateDeviceId() {
+  try {
+    let devId = localStorage.getItem("seh_device_id");
+    if (!devId) {
+      devId = "dev_" + Math.random().toString(36).substring(2, 10) + "_" + Date.now().toString(36);
+      localStorage.setItem("seh_device_id", devId);
+    }
+    return devId;
+  } catch (e) {
+    return "dev_fallback_" + Math.random().toString(36).substring(2, 8);
+  }
+}
+
+function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearKey, targetTitle }) {
+  const [inputKey, setInputKey] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState("");
+
+  if (!isOpen) return null;
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    const cleaned = inputKey.trim();
+    if (!cleaned) {
+      setErrorMsg("Будь ласка, введіть ключ доступу.");
+      return;
+    }
+    setLoading(true);
+    setErrorMsg("");
+    const res = await onActivateKey(cleaned);
+    setLoading(false);
+    if (res && res.ok) {
+      setInputKey("");
+      onClose();
+    } else {
+      setErrorMsg((res && res.error) || "Невірний або прострочений ключ доступу.");
+    }
+  };
+
+  return h("div", {
+    className: "fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4"
+  },
+    h("div", {
+      className: "bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden border border-slate-200"
+    },
+      // Шапка
+      h("div", {
+        className: "bg-gradient-to-r from-indigo-600 to-blue-600 p-5 text-white flex items-center justify-between"
+      },
+        h("div", null,
+          h("span", {
+            className: "text-xs font-semibold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full"
+          }, "Закритий розділ"),
+          h("h3", { className: "text-lg font-bold mt-1.5" }, targetTitle || "Доступ до авторського курсу")
+        ),
+        h("button", {
+          onClick: onClose,
+          className: "text-white/80 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition"
+        }, "✕")
+      ),
+
+      // Контент
+      h("div", { className: "p-6 space-y-5" },
+        // Блок поточного активного ключа (якщо є)
+        activeAccess && activeAccess.ok ? h("div", {
+          className: "bg-emerald-50 border border-emerald-200 rounded-xl p-3.5 text-sm text-emerald-900"
+        },
+          h("div", { className: "font-semibold flex items-center justify-between" },
+            h("span", null, "🔓 Активний ключ: " + activeAccess.key),
+            h("button", {
+              onClick: onClearKey,
+              className: "text-xs text-rose-600 hover:underline font-medium"
+            }, "Вийти / Змінити")
+          ),
+          h("div", { className: "text-xs text-emerald-700 mt-1" },
+            "Власник: ", h("b", null, activeAccess.owner),
+            activeAccess.expiresAt ? (" • Діє до " + activeAccess.expiresAt) : ""
+          ),
+          h("div", { className: "text-xs text-amber-700 mt-1.5 font-medium" },
+            "⚠️ Цей ключ не охоплює обраний розділ або юніт. Введіть інший ключ нижче."
+          )
+        ) : null,
+
+        h("p", { className: "text-sm text-slate-600 leading-relaxed" },
+          h("b", null, "Unit 1"),
+          " у цьому підручнику відкритий безкоштовно для ознайомлення. Повний доступ до всіх авторських тестів, флеш-карток та ігор надається за персональним ключем."
+        ),
+
+        // Форма вводу ключа
+        h("form", { onSubmit: handleSubmit, className: "space-y-3" },
+          h("div", null,
+            h("label", {
+              className: "block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5"
+            }, "Введіть ваш ключ доступу"),
+            h("input", {
+              type: "text",
+              value: inputKey,
+              onChange: (e) => setInputKey(e.target.value),
+              placeholder: "Наприклад: OET-TEST-2026",
+              className: "w-full px-4 py-2.5 border border-slate-300 rounded-xl text-slate-900 font-mono text-sm uppercase focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none"
+            })
+          ),
+
+          errorMsg ? h("div", {
+            className: "text-xs text-rose-600 bg-rose-50 border border-rose-200 rounded-lg p-2.5 font-medium"
+          }, errorMsg) : null,
+
+          h("button", {
+            type: "submit",
+            disabled: loading,
+            className: "w-full py-2.5 px-4 bg-indigo-600 hover:bg-indigo-700 disabled:bg-indigo-400 text-white font-semibold rounded-xl shadow-sm transition flex items-center justify-center gap-2"
+          }, loading ? "Перевірка ключа..." : "🔑 Активувати доступ")
+        ),
+
+        // Розділювач
+        h("div", { className: "relative flex py-1 items-center" },
+          h("div", { className: "flex-grow border-t border-slate-200" }),
+          h("span", { className: "flex-shrink mx-3 text-xs text-slate-400 uppercase" }, "або"),
+          h("div", { className: "flex-grow border-t border-slate-200" })
+        ),
+
+        // Кнопка Telegram
+        h("div", { className: "bg-slate-50 border border-slate-200 rounded-xl p-4 text-center space-y-2.5" },
+          h("div", { className: "text-xs text-slate-600" },
+            "Немає ключа? Зв’яжіться з автором курсу для отримання індивідуального або групового доступу:"
+          ),
+          h("a", {
+            href: CONTACT_TELEGRAM_URL,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            className: "inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 bg-sky-500 hover:bg-sky-600 text-white font-semibold rounded-xl shadow-sm transition text-sm"
+          }, "✈️ Написати в Telegram (" + CONTACT_TELEGRAM_HANDLE + ")")
+        )
+      )
+    )
+  );
+}
 
         // =========================================================================
         // 2. НАЛАШТУВАННЯ МЕНЮ ТА РОЗДІЛІВ
@@ -81,8 +221,8 @@
             {
                 title: "🎓 Exam Preparation",
                 items: [
-                    { id: "Oxford Exam Trainer B2", label: "Oxford Exam Trainer B2" },
-                    { id: "Get 200(2)", label: "Get 200(2)" }
+{ id: "Oxford Exam Trainer B2", label: "Oxford Exam Trainer B2", bookCode: "OET_B2", isLocked: true },
+{ id: "Get 200(2)", label: "Get 200(2)", bookCode: "GET_200", isLocked: true }
                 ]
             },
             {
@@ -4882,6 +5022,101 @@
             const [activeSubFilter, setActiveSubFilter] = useState(initialRoute.subFilter);
             const [activeTest, setActiveTest] = useState(initialRoute.test);const [activeMode, setActiveMode] = useState("test"); 
             const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+            // --- СИСТЕМА КОНТРОЛЮ ДОСТУПУ ЗА КЛЮЧАМИ ---
+  const [accessState, setAccessState] = useState(() => {
+    try {
+      const saved = localStorage.getItem("seh_access_data");
+      return saved ? JSON.parse(saved) : null;
+    } catch (e) {
+      return null;
+    }
+  });
+  const [isKeyModalOpen, setIsKeyModalOpen] = useState(false);
+  const [lockedTargetTitle, setLockedTargetTitle] = useState("");
+
+  const verifyAndSaveKey = async (rawKey) => {
+    const cleanKey = String(rawKey || "").trim().toUpperCase();
+    if (!cleanKey) return { ok: false, error: "Ключ порожній." };
+
+    try {
+      const devId = getOrCreateDeviceId();
+      const url = `${GOOGLE_SCRIPT_URL}?action=verify_key&key=${encodeURIComponent(cleanKey)}&deviceId=${encodeURIComponent(devId)}`;
+      const response = await fetch(url);
+      const data = await response.json();
+
+      if (data && data.ok) {
+        setAccessState(data);
+        localStorage.setItem("seh_access_data", JSON.stringify(data));
+        return { ok: true, data };
+      } else {
+        if (accessState && accessState.key === cleanKey) {
+          setAccessState(null);
+          localStorage.removeItem("seh_access_data");
+        }
+        return { ok: false, error: (data && data.error) || "Ключ недійсний." };
+      }
+    } catch (err) {
+      return { ok: false, error: "Помилка з'єднання з сервером перевірки ключів." };
+    }
+  };
+
+  const clearSavedKey = () => {
+    setAccessState(null);
+    localStorage.removeItem("seh_access_data");
+  };
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const urlKey = params.get("key");
+    if (urlKey) {
+      verifyAndSaveKey(urlKey);
+    } else if (accessState && accessState.key) {
+      verifyAndSaveKey(accessState.key);
+    }
+  }, []);
+
+  const checkTestAccess = (testObj) => {
+    if (!testObj) return true;
+
+    let bookConfig = null;
+    for (const grp of MENU_GROUPS) {
+      const found = grp.items.find((it) => it.id === testObj.category);
+      if (found) {
+        bookConfig = found;
+        break;
+      }
+    }
+
+    if (!bookConfig || !bookConfig.isLocked) {
+      return true;
+    }
+
+    // Перший тест/юніт у закритому підручнику (Unit 1) завжди відкритий як демо
+    const categoryTests = TESTS_DATABASE.filter((x) => x.category === testObj.category);
+    const idxInBook = categoryTests.findIndex((x) => x.id === testObj.id);
+    if (idxInBook === 0) {
+      return true;
+    }
+
+    if (!accessState || !accessState.ok) {
+      return false;
+    }
+
+    const allowedBooks = accessState.allowedBooks || [];
+    const allowedTestIds = accessState.allowedTestIds || [];
+
+    if (allowedBooks.includes("ALL_SITE") || allowedBooks.includes("ALL_EXAM")) {
+      return true;
+    }
+    if (bookConfig.bookCode && allowedBooks.includes(bookConfig.bookCode.toUpperCase())) {
+      return true;
+    }
+    if (allowedTestIds.includes(Number(testObj.id))) {
+      return true;
+    }
+
+    return false;
+  };
 
             useEffect(() => {
                 const onHashChange = () => {
@@ -4893,6 +5128,13 @@
                 window.addEventListener("hashchange", onHashChange);
                 return () => window.removeEventListener("hashchange", onHashChange);
             }, []);
+            useEffect(() => {
+        if (activeTest && !checkTestAccess(activeTest)) {
+            setLockedTargetTitle(`${activeTest.category} — ${activeTest.title}`);
+            setIsKeyModalOpen(true);
+            setActiveTest(null);
+        }
+    }, [activeTest, accessState]);
 
             const selectTab = (tabId) => {
                 setActiveTab(tabId);
@@ -4916,6 +5158,11 @@
             };
 
             const openTest = (test, mode = "test") => {
+    if (!checkTestAccess(test)) {
+        setLockedTargetTitle(`${test.category} — ${test.title}`);
+        setIsKeyModalOpen(true);
+        return;
+    }
     setActiveTest(test);
     setActiveMode(mode);
     window.location.hash = test.id === "cefr-test" ? "cefr-test" : `test-${test.id}`;
@@ -5011,6 +5258,14 @@
                          ? h(EmbeddedQuizModal, { test: activeTest, category: activeTab, onClose: closeTest })
                          : h(ExternalTestModal, { test: activeTest, category: activeTab, onClose: closeTest })
              )
+                     h(AccessKeyModal, {
+            isOpen: isKeyModalOpen,
+            onClose: () => setIsKeyModalOpen(false),
+            onActivateKey: verifyAndSaveKey,
+            activeAccess: accessState,
+            onClearKey: clearSavedKey,
+            targetTitle: lockedTargetTitle
+        })
                      );
         }
 
