@@ -5076,20 +5076,21 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
   }, []);
 
   const checkTestAccess = (testObj) => {
-    if (!testObj) return true;
+  if (!testObj) return true;
 
-    let bookConfig = null;
-    for (const grp of MENU_GROUPS) {
-      const found = grp.items.find((it) => it.id === testObj.category);
-      if (found) {
-        bookConfig = found;
-        break;
-      }
+  const targetCat = testObj.category || testObj.book || activeTab;
+  let bookConfig = null;
+  for (const grp of MENU_GROUPS) {
+    const found = grp.items.find((it) => it.id === targetCat);
+    if (found) {
+      bookConfig = found;
+      break;
     }
+  }
 
-    if (!bookConfig || !bookConfig.isLocked) {
-      return true;
-    }
+  if (!bookConfig || !bookConfig.isLocked) {
+    return true;
+  }
 
    // Перший реальний юніт у закритому підручнику (Unit 1, без папки Google Drive) завжди відкритий як демо
     const categoryTests = TESTS_DATABASE.filter(
