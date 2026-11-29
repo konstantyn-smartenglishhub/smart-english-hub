@@ -5037,6 +5037,19 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
   const verifyAndSaveKey = async (rawKey) => {
     const cleanKey = String(rawKey || "").trim().toUpperCase();
     if (!cleanKey) return { ok: false, error: "Ключ порожній." };
+      // === ЛИЧНЫЙ МАСТЕР-КЛЮЧ РЕДАКТОРА (РАБОТАЕТ ВЕЗДЕ БЕЗ СЕРВЕРА) ===
+  if (cleanKey === "ADMIN-SMART-2026") {
+    const adminData = {
+      ok: true,
+      key: "GFDTK",
+      books: ["ALL"],
+      tutorName: "Редактор",
+      expiresAt: ""
+    };
+    setAccessState(adminData);
+    localStorage.setItem("sch_access_data", JSON.stringify(adminData));
+    return { ok: true, data: adminData };
+  }
 
     try {
       const devId = getOrCreateDeviceId();
