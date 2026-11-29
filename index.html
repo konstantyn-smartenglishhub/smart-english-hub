@@ -5122,7 +5122,8 @@ const categoryTests = rawBookTests.filter(
       return false;
     }
 
-    const allowedBooks = accessState.allowedBooks || [];
+    const rawBooks = accessState.allowedBooks || accessState.books || [];
+const allowedBooks = rawBooks.flatMap(b => b === "OET_B2" ? ["OET_B2", "Oxford Exam Trainer B2"] : b === "GET_200" ? ["GET_200", "Get 200(2)"] : [b]);
     const allowedTestIds = accessState.allowedTestIds || [];
 
     if (allowedBooks.includes("ALL_SITE") || allowedBooks.includes("ALL_EXAM")) {
