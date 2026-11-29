@@ -5257,7 +5257,7 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
                      : isBuiltInQuiz(activeTest)
                          ? h(EmbeddedQuizModal, { test: activeTest, category: activeTab, onClose: closeTest })
                          : h(ExternalTestModal, { test: activeTest, category: activeTab, onClose: closeTest })
-             )
+             ),
                      h(AccessKeyModal, {
             isOpen: isKeyModalOpen,
             onClose: () => setIsKeyModalOpen(false),
