@@ -326,15 +326,21 @@
         <li><strong>Завдання 17–32 (Use of English, Split Screen):</strong> Заповнення пропусків (лексика та граматика) — 16 балів</li>
       </ul>
     </div>
+   <div id="nmt-key-box" style="margin: 16px 0; padding: 16px; border-radius: 12px; background: #fef3c7; border: 1px solid #f59e0b;">
+      <div style="font-weight: 700; color: #92400e; margin-bottom: 6px;">🔒 Доступ до симулятора НМТ за ключем</div>
+      <div style="font-size: 13px; color: #78350f; margin-bottom: 10px;">Введіть ключ доступу (підходять ключі з кодом <strong>NMT</strong> або <strong>ALL</strong>). Якщо ключа немає — зверніться в Telegram: <a href="https://t.me/Accordbrok24_7" target="_blank" style="color:#1e40af; font-weight:700;">@Accordbrok24_7</a></div>
+      <div style="display: flex; gap: 8px;">
+        <input type="text" id="nmt-access-key" placeholder="Введіть ключ доступу..." style="flex:1; padding:10px 12px; border:1px solid #d97706; border-radius:8px; font-size:14px;">
+        <button type="button" class="btn btn-primary" id="nmt-activate-btn" onclick="activateNmtKey()">Активувати</button>
+      </div>
+      <div id="nmt-key-msg" style="margin-top: 8px; font-size: 13px; font-weight: 600;"></div>
+    </div>
+
     <div class="form-group">
       <label for="student-name">Прізвище та ім'я учня *</label>
       <input type="text" id="student-name" placeholder="Наприклад: Коваленко Максим" required>
     </div>
-    <div class="form-group">
-      <label for="student-class">Клас / Група</label>
-      <input type="text" id="student-class" placeholder="Наприклад: 11-А">
-    </div>
-    <button class="btn btn-primary" style="width:100%;" onclick="startExam()">Розпочати тестування (60 хв)</button>
+    <button class="btn btn-primary" id="start-nmt-btn" style="width:100%;" onclick="startExam()">Розпочати тестування (60 хв)</button>
   </div>
 </div>
 
@@ -616,7 +622,125 @@ let totalSeconds = 60 * 60;
 let timerInterval = null;
 let startTime = null;
 
+let nmtAccessGranted = false;
+
+function getOrCreateNmtDeviceId() {
+  try {
+    let devId = localStorage.getItem("seh_device_id");
+    if (!devId) {
+      devId = "dev_" + Math.random().toString(36).substring(2, 10) + "_" + Date.now().toString(36);
+      localStorage.setItem("seh_device_id", devId);
+    }
+    return devId;
+  } catch (e) {
+    return "dev_fallback_" + Math.random().toString(36).substring(2, 8);
+  }
+}
+
+function hasNmtPermission(data) {
+  if (!data || !data.ok) return false;
+  const rawBooks = data.allowedBooks || data.books || [];
+  const upper = rawBooks.map(b => String(b).trim().toUpperCase());
+  return upper.includes("ALL") || upper.includes("ALL_SITE") || upper.includes("ALL_EXAM") || upper.includes("NMT");
+}
+
+function applyUnlockedNmtUI(keyStr) {
+  nmtAccessGranted = true;
+  const box = document.getElementById("nmt-key-box");
+  if (box) {
+    box.style.background = "#dcfce7";
+    box.style.borderColor = "#16a34a";
+    box.innerHTML = `<div style="font-weight:700; color:#166534;">✅ Доступ до NMT активовано (ключ: ${keyStr})</div>`;
+  }
+}
+
+async function verifyNmtKeyWithServer(keyStr, isAutoCheck = false) {
+  const cleanKey = String(keyStr || "").trim().toUpperCase();
+  const msgEl = document.getElementById("nmt-key-msg");
+  const btn = document.getElementById("nmt-activate-btn");
+  if (!cleanKey) return false;
+
+  if (cleanKey === "GFDTK") {
+    const adminData = { ok: true, key: "GFDTK", books: ["ALL"], tutorName: "Редактор", expiresAt: "" };
+    try { localStorage.setItem("sch_access_data", JSON.stringify(adminData)); } catch (e) {}
+    applyUnlockedNmtUI("GFDTK");
+    return true;
+  }
+
+  if (!isAutoCheck && msgEl) {
+    msgEl.style.color = "#1e40af";
+    msgEl.textContent = "Перевірка ключа...";
+  }
+  if (btn) btn.disabled = true;
+
+  try {
+    const devId = getOrCreateNmtDeviceId();
+    const url = `${SCRIPT_URL}?action=verify_key&key=${encodeURIComponent(cleanKey)}&deviceId=${encodeURIComponent(devId)}`;
+    const resp = await fetch(url);
+    const data = await resp.json();
+
+    if (hasNmtPermission(data)) {
+      try { localStorage.setItem("seh_access_data", JSON.stringify(data)); } catch (e) {}
+      applyUnlockedNmtUI(cleanKey);
+      return true;
+    } else {
+      nmtAccessGranted = false;
+      try {
+        const cur = JSON.parse(localStorage.getItem("seh_access_data") || "null");
+        if (cur && cur.key === cleanKey) localStorage.removeItem("seh_access_data");
+      } catch (e) {}
+      if (!isAutoCheck && msgEl) {
+        msgEl.style.color = "#dc2626";
+        msgEl.textContent = (data && data.error) || "❌ Ключ недійсний або не дає доступу до розділу NMT.";
+      }
+      return false;
+    }
+  } catch (err) {
+    if (!isAutoCheck && msgEl) {
+      msgEl.style.color = "#dc2626";
+      msgEl.textContent = "⚠️ Помилка з'єднання з сервером перевірки ключів.";
+    }
+    return false;
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+
+function activateNmtKey() {
+  const input = document.getElementById("nmt-access-key");
+  if (!input || !input.value.trim()) {
+    alert("Введіть ключ доступу.");
+    return;
+  }
+  verifyNmtKeyWithServer(input.value.trim(), false);
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const urlKey = params.get("key");
+    const adminState = JSON.parse(localStorage.getItem("sch_access_data") || "null");
+    const savedState = JSON.parse(localStorage.getItem("seh_access_data") || "null");
+
+    if (urlKey) {
+      verifyNmtKeyWithServer(urlKey, false);
+    } else if (adminState && hasNmtPermission(adminState)) {
+      applyUnlockedNmtUI(adminState.key || "GFDTK");
+    } else if (savedState && hasNmtPermission(savedState)) {
+      applyUnlockedNmtUI(savedState.key || "активний");
+      if (savedState.key) verifyNmtKeyWithServer(savedState.key, true);
+    }
+  } catch (e) {}
+});
+
 function startExam() {
+  if (!nmtAccessGranted) {
+    alert("Для початку тестування NMT спочатку введіть та активуйте ключ доступу.");
+    const inp = document.getElementById("nmt-access-key");
+    if (inp) inp.focus();
+    return;
+  }
+
   const name = document.getElementById("student-name").value.trim();
   if (!name) {
     alert("Будь ласка, введіть ваше прізвище та ім'я перед початком тесту.");
@@ -863,7 +987,7 @@ function finishExam() {
   const nmtScore = NMT_SCALE[rawScore] || 0;
   const nmtDisplay = nmtScore === 0 ? "Не склав (<100)" : nmtScore;
   const studentName = document.getElementById("student-name").value.trim();
-  const studentClass = document.getElementById("student-class").value.trim();
+  const studentClass = "NMT";
 
   document.getElementById("res-student-title").textContent = `Результати тестування НМТ: ${studentName}`;
   document.getElementById("res-nmt-score").textContent = nmtDisplay;
