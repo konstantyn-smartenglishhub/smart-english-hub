@@ -4432,11 +4432,20 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
                 };
             };
 
-            const handleStartQuizWithStudent = (e) => {
+const handleStartQuizWithStudent = (e) => {
                 e.preventDefault();
                 const trimmedName = loginName.trim();
                 if (!trimmedName) return;
-                const studentObj = { studentClass: loginClass, studentName: trimmedName };
+
+                const examPrepGroup = MENU_GROUPS.find(g => String(g.title || "").toLowerCase().includes("exam preparation"));
+                const examPrepIds = examPrepGroup ? examPrepGroup.items.map(it => it.id) : [];
+                const isNoClassSection = isCefr || String(category).toUpperCase() === "NMT" || examPrepIds.includes(category);
+
+                const finalClass = isNoClassSection
+                    ? (String(category).toUpperCase() === "NMT" ? "NMT" : "GUEST")
+                    : loginClass;
+
+                const studentObj = { studentClass: finalClass, studentName: trimmedName };
                 try { localStorage.setItem("english_hub_student", JSON.stringify(studentObj)); } catch (err) {}
                 setStudent(studentObj);
                 setIsConfirmedLogin(true);
@@ -4485,36 +4494,54 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
                             ),
                             h("button", { onClick: onClose, className: "hover:bg-white/20 p-2 rounded-full transition" }, h(SvgIcon, { name: "x", size: 22 }))
                         ),
-                        h("form", { onSubmit: handleStartQuizWithStudent, className: "p-6 space-y-4" },
-                            h("p", { className: "text-sm text-slate-600" }, "Для входу в тест оберіть свій клас (або GUEST для гостей) та введіть прізвище й ім'я:"),
-                            h("div", null,
-                                h("label", { className: "block text-sm font-bold text-slate-700 mb-1" }, "Клас / статус *"),
-                                h("select", {
-                                    value: loginClass,
-                                    onChange: (e) => setLoginClass(e.target.value),
-                                    className: "w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-800 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500"
-                                }, CLASS_LIST.map(cls => h("option", { key: cls, value: cls }, cls)))
-                            ),
-                            h("div", null,
-                                h("label", { className: "block text-sm font-bold text-slate-700 mb-1" }, "Прізвище та Ім'я *"),
-                                h("input", {
-                                    type: "text",
-                                    required: true,
-                                    placeholder: "Наприклад: Іваненко Іван",
-                                    value: loginName,
-                                    onChange: (e) => setLoginName(e.target.value),
-                                    className: "w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-                                })
-                            ),
-                            h("div", { className: "pt-2 flex gap-3" },
-                                h("button", { type: "button", onClick: onClose, className: "flex-1 py-3 px-4 rounded-xl font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition" }, "Скасувати"),
-                                h("button", {
-                                    type: "submit",
-                                    disabled: !loginName.trim(),
-                                    className: "flex-1 py-3 px-4 rounded-xl font-bold text-white bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 shadow-md transition"
-                                }, "Почати тест")
-                            )
-                        )
+(() => {
+                            const examPrepGroup = MENU_GROUPS.find(g => String(g.title || "").toLowerCase().includes("exam preparation"));
+                            const examPrepIds = examPrepGroup ? examPrepGroup.items.map(it => it.id) : [];
+                            const hideClassSelector = isCefr || String(category).toUpperCase() === "NMT" || examPrepIds.includes(category);
+
+                            const onCleanSubmit = (e) => {
+                                if (hideClassSelector) {
+                                    const autoClass = String(category).toUpperCase() === "NMT" ? "NMT" : "GUEST";
+                                    setLoginClass(autoClass);
+                                }
+                                handleStartQuizWithStudent(e);
+                            };
+
+                            return h("form", { onSubmit: onCleanSubmit, className: "p-6 space-y-4" },
+                                h("p", { className: "text-sm text-slate-600" },
+                                    hideClassSelector
+                                        ? "Для входу в тест введіть своє прізвище та ім'я:"
+                                        : "Для входу в тест оберіть свій клас (або GUEST для гостей) та введіть прізвище й ім'я:"
+                                ),
+                                !hideClassSelector && h("div", null,
+                                    h("label", { className: "block text-sm font-bold text-slate-700 mb-1" }, "Клас / статус *"),
+                                    h("select", {
+                                        value: loginClass,
+                                        onChange: (e) => setLoginClass(e.target.value),
+                                        className: "w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-800 font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                                    }, CLASS_LIST.map(cls => h("option", { key: cls, value: cls }, cls)))
+                                ),
+                                h("div", null,
+                                    h("label", { className: "block text-sm font-bold text-slate-700 mb-1" }, "Прізвище та Ім'я *"),
+                                    h("input", {
+                                        type: "text",
+                                        required: true,
+                                        placeholder: "Наприклад: Іваненко Іван",
+                                        value: loginName,
+                                        onChange: (e) => setLoginName(e.target.value),
+                                        className: "w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                                    })
+                                ),
+                                h("div", { className: "pt-2 flex gap-3" },
+                                    h("button", { type: "button", onClick: onClose, className: "flex-1 py-3 px-4 rounded-xl font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition" }, "Скасувати"),
+                                    h("button", {
+                                        type: "submit",
+                                        disabled: !loginName.trim(),
+                                        className: "flex-1 py-3 px-4 rounded-xl font-bold text-white bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 shadow-md transition"
+                                    }, "Почати тест")
+                                )
+                            );
+                        })()
                     )
                 );
             }
@@ -5088,31 +5115,45 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
     }
   }, []);
 
-  const checkTestAccess = (testObj) => {
-  if (!testObj) return true;
+const checkTestAccess = (testObj) => {
+    if (!testObj) return true;
 
-  const targetCat = testObj.category || testObj.book || activeTab;
-  let bookConfig = null;
-  for (const grp of MENU_GROUPS) {
-    const found = grp.items.find((it) => it.id === targetCat);
-    if (found) {
-      bookConfig = found;
-      break;
+    const targetCat = testObj.category || testObj.book || activeTab;
+    const isCefrItem = Boolean(testObj.isCefrTest || testObj.id === "cefr-test");
+    const isNmtItem = String(targetCat).toUpperCase() === "NMT" || String(testObj.title || "").toUpperCase().includes("NMT");
+
+    // Окрема обов'язкова перевірка для CEFR та NMT (без безкоштовного Unit 1)
+    if (isCefrItem || isNmtItem) {
+      if (!accessState || !accessState.ok) return false;
+      const rawBooks = accessState.allowedBooks || accessState.books || [];
+      const upperBooks = rawBooks.map(b => String(b).trim().toUpperCase());
+      if (upperBooks.includes("ALL") || upperBooks.includes("ALL_SITE") || upperBooks.includes("ALL_EXAM")) return true;
+      if (isCefrItem && upperBooks.includes("CEFR")) return true;
+      if (isNmtItem && upperBooks.includes("NMT")) return true;
+      return false;
     }
-  }
 
-  if (!bookConfig || !bookConfig.isLocked) {
-    return true;
-  }
+    let bookConfig = null;
+    for (const grp of MENU_GROUPS) {
+      const found = grp.items.find((it) => it.id === targetCat);
+      if (found) {
+        bookConfig = found;
+        break;
+      }
+    }
 
-   // Перший реальний юніт у закритому підручнику (Unit 1, без папки Google Drive) завжди відкритий як демо
-const rawBookTests = Array.isArray(TESTS_DATABASE)
-  ? TESTS_DATABASE.filter((x) => (x.category || x.book) === targetCat)
-  : (TESTS_DATABASE[targetCat] || []);
+    if (!bookConfig || !bookConfig.isLocked) {
+      return true;
+    }
 
-const categoryTests = rawBookTests.filter(
-  (x) => !String(x.title || "").toLowerCase().includes("google drive")
-);
+    // Перший реальний юніт у закритому підручнику (Unit 1, без папки Google Drive) завжди відкритий як демо
+    const rawBookTests = Array.isArray(TESTS_DATABASE)
+      ? TESTS_DATABASE.filter((x) => (x.category || x.book) === targetCat)
+      : (TESTS_DATABASE[targetCat] || []);
+
+    const categoryTests = rawBookTests.filter(
+      (x) => !String(x.title || "").toLowerCase().includes("google drive")
+    );
     const idxInBook = categoryTests.findIndex((x) => x.id === testObj.id);
     if (idxInBook === 0) {
       return true;
@@ -5123,9 +5164,9 @@ const categoryTests = rawBookTests.filter(
     }
 
     const rawBooks = accessState.allowedBooks || accessState.books || [];
-const allowedBooks = rawBooks.flatMap(b => b === "OET_B2" ? ["OET_B2", "Oxford Exam Trainer B2"] : b === "GET_200" ? ["GET_200", "Get 200(2)"] : [b]);
+    const allowedBooks = rawBooks.flatMap(b => b === "OET_B2" ? ["OET_B2", "Oxford Exam Trainer B2"] : b === "GET_200" ? ["GET_200", "Get 200(2)"] : [b]);
     const allowedTestIds = accessState.allowedTestIds || [];
-      if (allowedBooks.includes("ALL")) return true;
+    if (allowedBooks.includes("ALL")) return true;
 
     if (allowedBooks.includes("ALL_SITE") || allowedBooks.includes("ALL_EXAM")) {
       return true;
