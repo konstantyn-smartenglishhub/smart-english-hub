@@ -5216,6 +5216,11 @@ const checkTestAccess = (testObj) => {
             };
 
             const openCefrTest = () => {
+                if (!checkTestAccess(CEFR_PLACEMENT_TEST)) {
+                    setLockedTargetTitle(CEFR_PLACEMENT_TEST.title);
+                    setIsKeyModalOpen(true);
+                    return;
+                }
                 setActiveTest(CEFR_PLACEMENT_TEST);
                 window.location.hash = "cefr-test";
             };
