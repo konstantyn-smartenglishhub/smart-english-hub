@@ -5046,7 +5046,7 @@ const [unitFoldersMap, setUnitFoldersMap] = useState({});
                                             ),
                                             folderInfo && h("button", {
                                                 type: "button",
-                                                onClick: () => onOpenTest({ ...test, isExternal: true, url: folderInfo.driveUrl, questions: [] }, "test"),
+                                                onClick: () => onOpenTest({ ...test, isExternal: true, url: folderInfo.driveUrl, questions: [] }, "test"), builtin: false,
                                                 className: "w-full py-2 px-3 font-semibold text-xs rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200"
                                             }, "📄 ", folderInfo.label || "Activities Word")
                                         );
