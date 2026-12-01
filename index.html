@@ -5005,26 +5005,35 @@ const handleStartQuizWithStudent = (e) => {
                                     ),
                                     h("p", { className: "text-slate-500 text-sm leading-relaxed" }, test.description)
                                 ),
-                              hasVocab
-                                    ? h("div", { className: "space-y-2" },
-                                        h("button", {
-                                            type: "button",
-                                            onClick: () => onOpenTest(test, "test"),
-                                            className: "w-full py-2.5 px-4 font-semibold rounded-xl transition flex items-center justify-center gap-2 shadow-sm cursor-pointer bg-indigo-600 hover:bg-indigo-700 text-white"
-                                        }, h(SvgIcon, { name: "play", size: 16 }), "📝 Start Exam Test"),
-                                        h("div", { className: "grid grid-cols-2 gap-2" },
+                             hasVocab
+                                    ? (() => {
+                                        const normTitle = String(test.title || "").toLowerCase().replace(/[—–-]/g, "-").replace(/\s+/g, " ").trim();
+                                        const folderInfo = (typeof unitFoldersMap !== "undefined" && unitFoldersMap) ? unitFoldersMap[normTitle] : null;
+                                        return h("div", { className: "space-y-2" },
                                             h("button", {
                                                 type: "button",
-                                                onClick: () => onOpenTest(test, "flashcards"),
-                                                className: "py-2 px-3 font-semibold text-xs rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200"
-                                            }, "🗂️ Flashcards"),
-                                            h("button", {
+                                                onClick: () => onOpenTest(test, "test"),
+                                                className: "w-full py-2.5 px-4 font-semibold rounded-xl transition flex items-center justify-center gap-2 shadow-sm cursor-pointer bg-indigo-600 hover:bg-indigo-700 text-white"
+                                            }, h(SvgIcon, { name: "play", size: 16 }), "📝 Start Exam Test"),
+                                            h("div", { className: "grid grid-cols-2 gap-2" },
+                                                h("button", {
+                                                    type: "button",
+                                                    onClick: () => onOpenTest(test, "flashcards"),
+                                                    className: "py-2 px-3 font-semibold text-xs rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200"
+                                                }, "🗂️ Flashcards"),
+                                                h("button", {
+                                                    type: "button",
+                                                    onClick: () => onOpenTest(test, "memory"),
+                                                    className: "py-2 px-3 font-semibold text-xs rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer bg-purple-50 hover:bg-purple-100 text-purple-900 border border-purple-200"
+                                                }, "🧩 Memory Cards")
+                                            ),
+                                            folderInfo && h("button", {
                                                 type: "button",
-                                                onClick: () => onOpenTest(test, "memory"),
-                                                className: "py-2 px-3 font-semibold text-xs rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer bg-purple-50 hover:bg-purple-100 text-purple-900 border border-purple-200"
-                                            }, "🧩 Memory Cards")
-                                        )
-                                    )
+                                                onClick: () => onOpenTest({ ...test, isExternal: true, url: folderInfo.driveUrl, questions: [] }, "test"),
+                                                className: "w-full py-2 px-3 font-semibold text-xs rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200"
+                                            }, "📄 ", folderInfo.label || "Activities Word")
+                                        );
+                                    })()
                                     : h("button", {
                                         type: "button",
                                         onClick: () => onOpenTest(test, "test"),
@@ -5044,6 +5053,24 @@ const handleStartQuizWithStudent = (e) => {
         // 8. ГОЛОВНИЙ ДОДАТОК
         // =========================================================================
         function App() {
+            const [unitFoldersMap, setUnitFoldersMap] = useState({});
+
+            useEffect(() => {
+                if (typeof SCRIPT_URL === "undefined" || !SCRIPT_URL) return;
+                fetch(`${SCRIPT_URL}?action=get_unit_folders`)
+                    .then(r => r.json())
+                    .then(res => {
+                        if (res && res.ok && Array.isArray(res.folders)) {
+                            const map = {};
+                            const norm = (s) => String(s || "").toLowerCase().replace(/[—–-]/g, "-").replace(/\s+/g, " ").trim();
+                            res.folders.forEach(item => {
+                                map[norm(item.testTitle)] = item;
+                            });
+                            setUnitFoldersMap(map);
+                        }
+                    })
+                    .catch(() => {});
+            }, []);
             const initialRoute = parseHashRoute(TESTS_DATABASE);
             const [activeTab, setActiveTab] = useState(initialRoute.tab);
             const [activeSubFilter, setActiveSubFilter] = useState(initialRoute.subFilter);
