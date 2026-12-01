@@ -4916,8 +4916,8 @@ const handleStartQuizWithStudent = (e) => {
 const [unitFoldersMap, setUnitFoldersMap] = useState({});
 
             useEffect(() => {
-                if (typeof SCRIPT_URL === "undefined" || !SCRIPT_URL) return;
-                fetch(`${SCRIPT_URL}?action=get_unit_folders`)
+               if (typeof GOOGLE_SCRIPT_URL === "undefined" || !GOOGLE_SCRIPT_URL) return;
+                fetch(`${GOOGLE_SCRIPT_URL}?action=get_unit_folders`)
                     .then(r => r.json())
                     .then(res => {
                         if (res && res.ok && Array.isArray(res.folders)) {
