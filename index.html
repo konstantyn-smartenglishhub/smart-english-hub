@@ -4913,7 +4913,24 @@ const handleStartQuizWithStudent = (e) => {
                 setCopiedPage(true);
                 setTimeout(() => setCopiedPage(false), 3000);
             };
+const [unitFoldersMap, setUnitFoldersMap] = useState({});
 
+            useEffect(() => {
+                if (typeof SCRIPT_URL === "undefined" || !SCRIPT_URL) return;
+                fetch(`${SCRIPT_URL}?action=get_unit_folders`)
+                    .then(r => r.json())
+                    .then(res => {
+                        if (res && res.ok && Array.isArray(res.folders)) {
+                            const map = {};
+                            const norm = (s) => String(s || "").toLowerCase().replace(/[—–-]/g, "-").replace(/\s+/g, " ").trim();
+                            res.folders.forEach(item => {
+                                map[norm(item.testTitle)] = item;
+                            });
+                            setUnitFoldersMap(map);
+                        }
+                    })
+                    .catch(() => {});
+            }, []);
             const handleCopyTestLink = (test) => {
                 const url = buildShareUrl(category, test.level, test.id);
                 copyToClipboard(url);
