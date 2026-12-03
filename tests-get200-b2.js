@@ -756,5 +756,662 @@ window.GET200_B2_TESTS = [
                         ]
                     }
                 ]
+            },
+  // ================= UNIT 02 (CULTURE) =================
+    {
+        id: 5005,
+        unitNum: 2,
+        unitBadge: "UNIT 02 • VOCABULARY",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 02: Vocabulary (Arts, Creators, Creative Jobs & Media)",
+        description: "20 questions • Max 11 pts (Forms of Culture, Creative Professions, Theatre & Journalism Idioms + Explanations).",
+        vocab: [
+            { en: "playwright", uk: "драматург" },
+            { en: "interval", uk: "антракт, перерва" },
+            { en: "still life", uk: "натюрморт" },
+            { en: "blockbuster", uk: "блокбастер, касовий фільм" },
+            { en: "choreographer", uk: "хореограф" },
+            { en: "stuntman", uk: "каскадер" },
+            { en: "blurb", uk: "анотація (на обкладинці книги)" },
+            { en: "sequel", uk: "сиквел, продовження" },
+            { en: "busker", uk: "вуличний музикант" },
+            { en: "voice-over artist", uk: "актор озвучування" },
+            { en: "ghostwriter", uk: "літературний «негр» (автор за іншого)" },
+            { en: "standing ovation", uk: "овація стоячи" },
+            { en: "understudy", uk: "дублер" },
+            { en: "stage fright", uk: "страх перед сценою" },
+            { en: "obituary", uk: "некролог" },
+            { en: "be glued to the screen", uk: "прикипіти до екрана" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Arts, Jobs & Media)",
+                questions: [
+                    {
+                        q: "1. The historical drama is _____ in 19th-century London, and the period costumes look remarkably authentic.",
+                        options: ["placed", "set", "put", "located"],
+                        correct: 1,
+                        explanation: "Стійке дієслівне сполучення: be set in (відбуватися в певному місці чи часі)."
+                    },
+                    {
+                        q: "2. The play boasts a star-studded _____ who gave truly unforgettable performances on opening night.",
+                        options: ["crew", "band", "orchestra", "cast"],
+                        correct: 3,
+                        explanation: "Cast — акторський склад вистави або фільму (на відміну від crew — знімальної групи)."
+                    },
+                    {
+                        q: "3. Tickets for the open-air music festival completely sold _____ within minutes at the box office.",
+                        options: ["off", "up", "out", "away"],
+                        correct: 2,
+                        explanation: "Фразове дієслово sell out — розпродати всі квитки."
+                    },
+                    {
+                        q: "4. Between sets, we watched a talented _____ artist creating 3D chalk drawings on the asphalt.",
+                        options: ["street", "pavement", "road", "path"],
+                        correct: 1,
+                        explanation: "Pavement artist — вуличний художник, який малює крейдою на тротуарі/асфальті."
+                    },
+                    {
+                        q: "5. Although the young actor playing the _____ role suffered from stage fright, he remembered all his lines.",
+                        options: ["name", "title", "head", "top"],
+                        correct: 1,
+                        explanation: "Title role — головна (заголовна) роль у п'єсі чи фільмі."
+                    },
+                    {
+                        q: "6. Despite having only a minor part, the young comedian practically _____ the show!",
+                        options: ["stole", "robbed", "took", "won"],
+                        correct: 0,
+                        explanation: "Ідіома steal the show — затьмарити всіх, зірвати головні овації."
+                    },
+                    {
+                        q: "7. Today's _____ newspapers printed glowing reviews on the front page.",
+                        options: ["daytime", "everyday", "daily", "day"],
+                        correct: 2,
+                        explanation: "Daily newspaper — щоденна газета."
+                    },
+                    {
+                        q: "8. The detective novel was so enthralling that I simply couldn't _____ it down until 3 a.m.",
+                        options: ["lay", "set", "put", "drop"],
+                        correct: 2,
+                        explanation: "Ідіома can't put a book down — не могти відірватися від книги."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. Anton Chekhov was a brilliant Russian _____ and short-story writer. [PLAY]",
+                        options: ["player", "playwriter", "playwright", "playmaker"],
+                        correct: 2,
+                        explanation: "Playwright — драматург (зверніть увагу на правопис -wright)."
+                    },
+                    {
+                        q: "10. The _____ spent weeks rehearsing the intricate dance routine with the cast. [CHOREOGRAPHY]",
+                        options: ["choreographer", "choreographist", "choreograph", "choreographic"],
+                        correct: 0,
+                        explanation: "Choreographer — хореограф, постановник танців."
+                    },
+                    {
+                        q: "11. His latest book is a deeply moving _____ novel about his childhood. [BIOGRAPHY]",
+                        options: ["biographical", "autobiographical", "biography", "autobiography"],
+                        correct: 1,
+                        explanation: "Autobiographical novel — автобіографічний роман (про власне дитинство)."
+                    },
+                    {
+                        q: "12. Working for a daily newspaper means constantly racing to meet strict _____. [DEAD]",
+                        options: ["dead-ends", "deadlines", "deadlocks", "deadbeats"],
+                        correct: 1,
+                        explanation: "Meet deadlines — вкладатися у встановлені терміни здачі матеріалу."
+                    },
+                    {
+                        q: "13. When the lead actor fell ill, his understudy took _____ the main role at the last minute.",
+                        options: ["up", "in", "over", "on"],
+                        correct: 2,
+                        explanation: "Фразове дієслово take over — перейняти роль або обов'язки."
+                    },
+                    {
+                        q: "14. We watched a tense psychological thriller that kept us on the _____ of our seats.",
+                        options: ["side", "tip", "border", "edge"],
+                        correct: 3,
+                        explanation: "Ідіома be on the edge of one's seat — сидіти в напрузі, не відриваючись від подій."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [SET]: The action of the new drama takes place in 18th-century Vienna. → The new drama _____ 18th-century Vienna.",
+                        options: ["is set in", "has set at", "was setting on", "is set at"],
+                        correct: 0,
+                        explanation: "Be set in + місце/час дії."
+                    },
+                    {
+                        q: "16. Rewrite using [HEART]: I memorised the entire monologue before the audition. → I learned the entire monologue _____ before the audition.",
+                        options: ["in heart", "by heart", "with heart", "from heart"],
+                        correct: 1,
+                        explanation: "Learn by heart — вивчити напам'ять."
+                    },
+                    {
+                        q: "17. Rewrite using [NIGHTMARES]: The horror film was so frightening that I had bad dreams for a week. → The horror film _____ for a week.",
+                        options: ["gave me nightmares", "made me nightmares", "did me nightmares", "put me nightmares"],
+                        correct: 0,
+                        explanation: "Стійке сполучення give sb nightmares — викликати нічні жахи."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'I never read the summary on the back cover because I hate spoilers.'",
+                        options: ["index", "blurb", "caption", "note"],
+                        correct: 1,
+                        explanation: "Коротка анотація на звороті обкладинки книги називається blurb."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'I prefer watching foreign movies with subtitles rather than translated voices.'",
+                        options: ["dubbed", "recorded", "voiced", "scripted"],
+                        correct: 0,
+                        explanation: "Дубльований фільм/озвучка — dubbed (subtitles vs dubbed)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The museum is exhibiting a lovely quiet life painting of fruit and flowers.'",
+                        options: ["calm life", "still life", "silent life", "dead life"],
+                        correct: 1,
+                        explanation: "Натюрморт англійською — still life."
+                    }
+                ]
             }
+        ]
+    },
+    {
+        id: 5006,
+        unitNum: 2,
+        unitBadge: "UNIT 02 • READING & SPEAKING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 02: Reading & Speaking (Pirate Radio, Virtual Choir & Stage Idioms)",
+        description: "20 questions • Max 11 pts (Fish for Words Collocations, Stage Performance Idioms & Expressing Preferences).",
+        vocab: [
+            { en: "bridge the gap", uk: "подолати прірву / поєднати" },
+            { en: "broadcast", uk: "транслювати, вести мовлення" },
+            { en: "alike", uk: "однаковою мірою (як ..., так і ...)" },
+            { en: "sign up for", uk: "записатися, зареєструватися на" },
+            { en: "conductor", uk: "диригент" },
+            { en: "well worth watching", uk: "безумовно вартий перегляду" },
+            { en: "expectant", uk: "сповнений очікування, схвильований" },
+            { en: "distracted", uk: "неуважний, відволічений" },
+            { en: "one's mind goes blank", uk: "у голові стає порожньо" },
+            { en: "come to sb's rescue", uk: "прийти комусь на порятунок" },
+            { en: "a huge wave of relief", uk: "величезна хвиля полегшення" },
+            { en: "open to a full house", uk: "відкритися при повному аншлагу" },
+            { en: "few dry eyes in the house", uk: "майже ніхто в залі не стримав сліз" },
+            { en: "bookworm", uk: "завзятий читач, «книжковий хробак»" },
+            { en: "film adaptation", uk: "екранізація" },
+            { en: "appeal to sb", uk: "приваблювати, подобатися комусь" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Pirate Radio & Stage Performance)",
+                questions: [
+                    {
+                        q: "1. In the 1960s, young people had a very different _____ in music from their parents.",
+                        options: ["style", "taste", "sense", "choice"],
+                        correct: 1,
+                        explanation: "Стійке сполучення: taste in music (музичний смак)."
+                    },
+                    {
+                        q: "2. Parents and politicians _____ were furious and blamed pirate stations for corrupting youth.",
+                        options: ["same", "both", "alike", "equal"],
+                        correct: 2,
+                        explanation: "Parents and politicians alike — як батьки, так і політики (однаковою мірою)."
+                    },
+                    {
+                        q: "3. Modern composers use the internet to _____ the gap between classical and pop music.",
+                        options: ["cross", "fill", "close", "bridge"],
+                        correct: 3,
+                        explanation: "Ідіома bridge the gap between — поєднати, подолати прірву між двома явищами."
+                    },
+                    {
+                        q: "4. Thousands of singers from around the globe have signed _____ for virtual choirs.",
+                        options: ["in", "up", "on", "out"],
+                        correct: 1,
+                        explanation: "Фразове дієслово sign up for — записатися / зареєструватися на проєкт."
+                    },
+                    {
+                        q: "5. The new drama opened to a full _____, and the audience sat quiet and expectant as the curtain rose.",
+                        options: ["home", "room", "house", "hall"],
+                        correct: 2,
+                        explanation: "Театральна ідіома open to a full house — відкритися при повному аншлагу."
+                    },
+                    {
+                        q: "6. Midway through Act 1, the actress became distracted and her mind went completely _____.",
+                        options: ["empty", "blank", "white", "clear"],
+                        correct: 1,
+                        explanation: "One's mind goes blank — у голові стає порожньо, все вилетіло з голови."
+                    },
+                    {
+                        q: "7. Fortunately, her co-star quickly came to her _____ by improvising a question.",
+                        options: ["help", "support", "rescue", "save"],
+                        correct: 2,
+                        explanation: "Come to sb's rescue — прийти комусь на порятунок."
+                    },
+                    {
+                        q: "8. The final scene was so moving that there were few dry _____ in the auditorium.",
+                        options: ["faces", "cheeks", "tears", "eyes"],
+                        correct: 3,
+                        explanation: "Ідіома few dry eyes in the house — майже всі в залі плакали від розчулення."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Prepositions",
+                questions: [
+                    {
+                        q: "9. The symphony orchestra followed every movement of the famous _____. [CONDUCT]",
+                        options: ["conductant", "conductor", "conduction", "conductive"],
+                        correct: 1,
+                        explanation: "Conductor — диригент оркестру або хору."
+                    },
+                    {
+                        q: "10. The final performance of the five-thousand-voice choir was _____ moving. [IMAGINE]",
+                        options: ["imaginatively", "imaginably", "unimaginably", "imaginary"],
+                        correct: 2,
+                        explanation: "Unimaginably moving — неймовірно, невимовно зворушливий."
+                    },
+                    {
+                        q: "11. The film _____ of the classic novel received five Academy Award nominations. [ADAPT]",
+                        options: ["adapter", "adaptability", "adaptation", "adapting"],
+                        correct: 2,
+                        explanation: "Film adaptation — екранізація книги."
+                    },
+                    {
+                        q: "12. Her _____ for Best Actress at the festival came as a wonderful surprise. [NOMINATE]",
+                        options: ["nominee", "nomination", "nominating", "nominative"],
+                        correct: 1,
+                        explanation: "Nomination for an award — номінація на нагороду."
+                    },
+                    {
+                        q: "13. In 1967, British lawmakers banned offshore radio ships _____ transmitting near the coast.",
+                        options: ["to", "of", "from", "for"],
+                        correct: 2,
+                        explanation: "Граматична модель: ban sb from doing sth."
+                    },
+                    {
+                        q: "14. Visiting modern art galleries doesn't really appeal _____ me; I'd rather attend a live concert.",
+                        options: ["for", "to", "at", "with"],
+                        correct: 1,
+                        explanation: "Appeal to sb — приваблювати, подобатися комусь."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [WORTH]: You should definitely watch that film about 1960s rock music. → That film _____.",
+                        options: ["is well worth watching", "is well worth to watch", "worth well watching", "is worth well to watch"],
+                        correct: 0,
+                        explanation: "Стійка конструкція: be well worth doing sth."
+                    },
+                    {
+                        q: "16. Rewrite using [RATHER]: I prefer going to a live concert to visiting an art exhibition. → I _____ a live concert than visit an art exhibition.",
+                        options: ["would rather going to", "would rather go to", "rather would go to", "would rather to go to"],
+                        correct: 1,
+                        explanation: "Конструкція would rather + інфінітив без to ... than ..."
+                    },
+                    {
+                        q: "17. Rewrite using [READ]: He reads books all the time, so he knows a great deal about literature. → Because he is a bookworm, he is very _____ in literature.",
+                        options: ["good-read", "well-read", "much-read", "high-read"],
+                        correct: 1,
+                        explanation: "Well-read — начитаний, освічений."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'The film made badly at the box office, even though reviewers praised the soundtrack.'",
+                        options: ["did", "went", "got", "played"],
+                        correct: 0,
+                        explanation: "Do badly / well at the box office — провалитися / мати успіх у прокаті."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'The singers' ages ranged between seven years old to eighty-five.'",
+                        options: ["from", "since", "across", "among"],
+                        correct: 0,
+                        explanation: "Парний прийменник: range from ... to ..."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'She felt a huge wave of release when her fellow actor reminded her of the line.'",
+                        options: ["relief", "relax", "rescue", "liberty"],
+                        correct: 0,
+                        explanation: "A huge wave of relief — величезна хвиля полегшення."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5007,
+        unitNum: 2,
+        unitBadge: "UNIT 02 • USE OF ENGLISH",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 02: Use of English (Street Art, Dialogues & Verb Patterns)",
+        description: "20 questions • Max 11 pts (Conversational Responses, Verb Patterns, Sentence Transformations & Error Correction, pp. 30–31).",
+        vocab: [
+            { en: "mural", uk: "мурал, настінний розпис" },
+            { en: "vandalism", uk: "вандалізм" },
+            { en: "fancy doing sth", uk: "мати бажання / хотіти щось зробити" },
+            { en: "I couldn't agree more", uk: "цілком згоден / важко не погодитися" },
+            { en: "Not at all", uk: "зовсім ні / будь ласка (у відповідь на дозвіл)" },
+            { en: "It's out of the question", uk: "про це не може бути й мови / виключено" },
+            { en: "I wouldn't mind doing sth", uk: "я був би не проти щось зробити" },
+            { en: "I'm off to", uk: "я пішов / вирушаю до..." },
+            { en: "ask the price of sth", uk: "запитати ціну чогось" },
+            { en: "never give up (on sth)", uk: "ніколи не здаватися / не кидати" },
+            { en: "not remember doing sth", uk: "не пам'ятати, як робив щось" },
+            { en: "confuse sb with sb else", uk: "сплутати когось з кимось іншим" },
+            { en: "ask how long it took to...", uk: "запитати, скільки часу зайняло..." },
+            { en: "encourage sb to do sth", uk: "заохочувати когось зробити щось" },
+            { en: "communicate a message", uk: "передавати ідею / посил" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Street Art & Conversational English)",
+                questions: [
+                    {
+                        q: "1. Last weekend, my friend asked if I fancied _____ to Lodz, which is famous across Poland as 'the city of murals'.",
+                        options: ["go", "to go", "going", "went"],
+                        correct: 2,
+                        explanation: "Після дієслова fancy вживається герундій (V-ing): fancy going."
+                    },
+                    {
+                        q: "2. Although some critics dismiss street graffiti as _____, I couldn't agree more with those who see it as vibrant art.",
+                        options: ["vandalism", "fiction", "coverage", "rehearsal"],
+                        correct: 0,
+                        explanation: "Vandalism — вандалізм (протиставляється вуличному мистецтву)."
+                    },
+                    {
+                        q: "3. 'Graffiti is an interesting form of artistic expression.' — 'I couldn't agree _____.'",
+                        options: ["much", "more", "most", "better"],
+                        correct: 1,
+                        explanation: "Стійка розмовна фраза повної згоди: I couldn't agree more."
+                    },
+                    {
+                        q: "4. While walking downtown, we saw a pavement artist selling sketches, so I stopped to ask the _____ of a small portrait.",
+                        options: ["cost", "value", "price", "fee"],
+                        correct: 2,
+                        explanation: "Стійке сполучення: ask the price of sth (запитати ціну чогось)."
+                    },
+                    {
+                        q: "5. We met a local painter who told us she had never given _____ her dream of brightening grey neighbourhoods.",
+                        options: ["off", "out", "away", "up"],
+                        correct: 3,
+                        explanation: "Фразове дієслово give up — здаватися, кидати справу."
+                    },
+                    {
+                        q: "6. Her colourful walls communicate a powerful _____ of hope to everyone passing by.",
+                        options: ["message", "note", "caption", "headline"],
+                        correct: 0,
+                        explanation: "Communicate a message — передавати ідею / соціальний посил."
+                    },
+                    {
+                        q: "7. The street murals were wonderful; I wouldn't _____ seeing them again next spring.",
+                        options: ["care", "mind", "object", "refuse"],
+                        correct: 1,
+                        explanation: "I wouldn't mind + V-ing — я був би не проти щось зробити."
+                    },
+                    {
+                        q: "8. 'Do you mind if I take a photograph of your mural?' — 'Not _____ all, go ahead!'",
+                        options: ["in", "on", "at", "by"],
+                        correct: 2,
+                        explanation: "Ввічлива відповідь на дозвіл (Do you mind...?): Not at all."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Verb Patterns",
+                questions: [
+                    {
+                        q: "9. Spraying graffiti without permission on historic buildings is considered _____. [VANDAL]",
+                        options: ["vandal", "vandalise", "vandalism", "vandalising"],
+                        correct: 2,
+                        explanation: "Vandalism — вандалізм."
+                    },
+                    {
+                        q: "10. She was completely _____ by the gigantic 3D murals on the factory walls. [FASCINATE]",
+                        options: ["fascinating", "fascinated", "fascination", "fascinate"],
+                        correct: 1,
+                        explanation: "Be fascinated by — бути захопленим / зачарованим чимось."
+                    },
+                    {
+                        q: "11. My art teacher gave me the _____ I needed to apply to art college. [ENCOURAGE]",
+                        options: ["encouraging", "encouraged", "encouragement", "courage"],
+                        correct: 2,
+                        explanation: "Іменник encouragement — заохочення, підтримка."
+                    },
+                    {
+                        q: "12. Street art is an exciting form of creative _____ in modern cities. [EXPRESS]",
+                        options: ["express", "expressive", "expression", "expressing"],
+                        correct: 2,
+                        explanation: "Creative expression — творче самовираження."
+                    },
+                    {
+                        q: "13. Teresa had encouraged me _____ see that photography exhibition, so I went on Sunday.",
+                        options: ["for", "to", "in", "on"],
+                        correct: 1,
+                        explanation: "Модель керування дієслова: encourage sb to do sth."
+                    },
+                    {
+                        q: "14. She was fascinated by my wall paintings and asked me _____ long it took to paint each one.",
+                        options: ["what", "how", "so", "which"],
+                        correct: 1,
+                        explanation: "Непряме запитання про тривалість: ask how long it took to..."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [QUESTION]: It is completely impossible for us to finish the mural before tomorrow. → Finishing the mural before tomorrow is completely _____.",
+                        options: ["out of the question", "out from the question", "off the question", "out of a question"],
+                        correct: 0,
+                        explanation: "Ідіома: out of the question — абсолютно виключено."
+                    },
+                    {
+                        q: "16. Rewrite using [FANCY]: Would you like to go to the open-air art festival with us? → Do you _____ the open-air art festival with us?",
+                        options: ["fancy going to", "fancy to go to", "fancy go to", "fancy for going to"],
+                        correct: 0,
+                        explanation: "Конструкція: Do you fancy + V-ing?"
+                    },
+                    {
+                        q: "17. Rewrite using [REMEMBER]: I have no memory of visiting that exhibition last month. → I don't _____ that exhibition last month.",
+                        options: ["remember visiting", "remember to visit", "remember visited", "remember of visiting"],
+                        correct: 0,
+                        explanation: "Not remember + V-ing — не пам'ятати дію, що відбулася в минулому."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'You must have confused me to my brother — we look very similar.'",
+                        options: ["with", "by", "from", "for"],
+                        correct: 0,
+                        explanation: "Confuse sb with sb else — сплутати когось із кимось іншим."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Do you fancy to visit the new street art exhibition in Lodz this weekend?'",
+                        options: ["visiting", "visit", "for visiting", "visited"],
+                        correct: 0,
+                        explanation: "Після fancy завжди вживається герундій (visiting)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The street performances were terrific; I wouldn't mind to see them again.'",
+                        options: ["seeing", "see", "for seeing", "saw"],
+                        correct: 0,
+                        explanation: "Після wouldn't mind вживається герундій (seeing)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5008,
+        unitNum: 2,
+        unitBadge: "UNIT 02 • WRITING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 02: Writing (Cultural Events Letter & Classic Literature Essay)",
+        description: "20 questions • Max 11 pts (Informal Letter Phrases, For & Against Essay Linkers, Word Formation & Transformations, pp. 32–33).",
+        vocab: [
+            { en: "wedding anniversary", uk: "річниця весілля" },
+            { en: "attend a cultural event", uk: "відвідати культурний захід" },
+            { en: "arrange a cultural event", uk: "організувати культурний захід" },
+            { en: "responsibilities for", uk: "обов'язки щодо (організації)" },
+            { en: "relate the course of events", uk: "переповісти перебіг подій" },
+            { en: "not be disappointed", uk: "не розчаруватися" },
+            { en: "familiarise oneself with", uk: "ознайомитися з чимось" },
+            { en: "compulsory reading list", uk: "обов'язковий список літератури" },
+            { en: "school curriculum", uk: "шкільна навчальна програма" },
+            { en: "on the one hand ... on the other hand", uk: "з одного боку ... з другого боку" },
+            { en: "irrelevant / irrelevancy", uk: "неактуальний / неактуальність" },
+            { en: "old-fashioned language", uk: "застаріла мова" },
+            { en: "struggle through a book", uk: "насилу продиратися крізь книгу" },
+            { en: "put sb off reading", uk: "відбити охоту до читання" },
+            { en: "bear sth out", uk: "підтверджувати (думку, теорію)" },
+            { en: "in spite of", uk: "незважаючи на" },
+            { en: "enrich", uk: "збагачувати (духовно, інтелектуально)" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (For & Against Essay: Classic Literature)",
+                questions: [
+                    {
+                        q: "1. Many educators debate whether classic novels should remain on the _____ reading list at school.",
+                        options: ["necessary", "compulsory", "forced", "required"],
+                        correct: 1,
+                        explanation: "Compulsory reading list — обов'язковий список літератури."
+                    },
+                    {
+                        q: "2. On the _____ hand, teenagers often find the vocabulary old-fashioned and difficult to understand.",
+                        options: ["first", "single", "one", "left"],
+                        correct: 2,
+                        explanation: "Вступна конструкція протиставлення в есе: On the one hand ... on the other hand."
+                    },
+                    {
+                        q: "3. Students often have to struggle _____ long, complex 19th-century chapters.",
+                        options: ["through", "across", "over", "along"],
+                        correct: 0,
+                        explanation: "Struggle through a book — насилу продиратися крізь складну книгу."
+                    },
+                    {
+                        q: "4. Forcing teenagers to read boring classics can easily put them _____ reading altogether.",
+                        options: ["away", "down", "out", "off"],
+                        correct: 3,
+                        explanation: "Put sb off reading — відбити охоту до читання."
+                    },
+                    {
+                        q: "5. On the other hand, popular modern film adaptations bear _____ the idea that timeless themes still appeal to youth.",
+                        options: ["up", "on", "out", "in"],
+                        correct: 2,
+                        explanation: "Фразове дієслово bear out — підтверджувати теорію або думку."
+                    },
+                    {
+                        q: "6. In _____ of the difficulty of the language, classic literature remains an essential part of culture.",
+                        options: ["despite", "spite", "view", "case"],
+                        correct: 1,
+                        explanation: "Прийменниковий зворот: In spite of (незважаючи на)."
+                    },
+                    {
+                        q: "7. Studying great authors helps _____ students' cultural awareness and imagination.",
+                        options: ["enrich", "increase", "enlarge", "widen"],
+                        correct: 0,
+                        explanation: "Enrich — збагачувати духовно й інтелектуально."
+                    },
+                    {
+                        q: "8. Removing great writers from the school _____ completely would be a serious mistake.",
+                        options: ["schedule", "timetable", "curriculum", "subject"],
+                        correct: 2,
+                        explanation: "School curriculum — шкільна навчальна програма."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Informal Letter Collocations",
+                questions: [
+                    {
+                        q: "9. Reading classic literature is still _____ in most secondary schools. [COMPEL]",
+                        options: ["compelling", "compulsory", "compulsion", "compelled"],
+                        correct: 1,
+                        explanation: "Compulsory — обов'язковий за правилами або програмою."
+                    },
+                    {
+                        q: "10. Some students complain about the _____ of historical novels to modern life. [RELEVANT]",
+                        options: ["irrelevance", "relevant", "relevantly", "irrelevant"],
+                        correct: 0,
+                        explanation: "Irrelevance / irrelevancy — неактуальність."
+                    },
+                    {
+                        q: "11. I'm writing to tell you about a wonderful _____ event I attended last weekend. [CULTURE]",
+                        options: ["culture", "culturally", "cultural", "cultured"],
+                        correct: 2,
+                        explanation: "Cultural event — культурний захід."
+                    },
+                    {
+                        q: "12. Everyone had praised the musical, and we certainly weren't _____. [DISAPPOINT]",
+                        options: ["disappointing", "disappointed", "disappointment", "disappoint"],
+                        correct: 1,
+                        explanation: "We weren't disappointed — ми не розчарувалися."
+                    },
+                    {
+                        q: "13. Last month I helped arrange a school drama festival and was responsible _____ welcoming the guests.",
+                        options: ["to", "of", "for", "with"],
+                        correct: 2,
+                        explanation: "Be responsible for — відповідати за щось."
+                    },
+                    {
+                        q: "14. I bought tickets for The Phantom of the Opera to celebrate my parents' wedding _____.",
+                        options: ["ceremony", "anniversary", "celebration", "festival"],
+                        correct: 1,
+                        explanation: "Wedding anniversary — річниця весілля."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [SPITE]: Even though the language is difficult, classic plays are still worth studying. → In _____ the difficult language, classic plays are still worth studying.",
+                        options: ["spite of", "spite", "spite from", "spite on"],
+                        correct: 0,
+                        explanation: "In spite of + іменник / іменна група."
+                    },
+                    {
+                        q: "16. Rewrite using [BEAR]: Recent film adaptations prove that old stories still entertain today's youth. → Recent film adaptations _____ the idea that old stories still entertain youth.",
+                        options: ["bear out", "bear up", "bear on", "bear off"],
+                        correct: 0,
+                        explanation: "Bear out — підтверджувати ідею чи теорію."
+                    },
+                    {
+                        q: "17. Rewrite using [FAMILIARISE]: You should learn more about the achievements of Ukrainian film directors. → I encourage you to _____ the achievements of Ukrainian film directors.",
+                        options: ["familiarise yourself with", "familiarise yourself to", "familiarise you with", "familiarise yourself about"],
+                        correct: 0,
+                        explanation: "Familiarise oneself with sth — ознайомитися з чимось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Despite of the irrelevancy of some historical issues, classic novels remain important.'",
+                        options: ["In spite", "Although", "Even", "However"],
+                        correct: 0,
+                        explanation: "Після Despite не ставиться of; правильно: In spite of."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'On the one side, classic literature is educational; on the other hand, it can be hard to read.'",
+                        options: ["hand", "part", "way", "point"],
+                        correct: 0,
+                        explanation: "Парна конструкція в есе: On the one hand ... on the other hand."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Students often have to struggle across long, complicated novels at school.'",
+                        options: ["through", "over", "along", "into"],
+                        correct: 0,
+                        explanation: "Struggle through — насилу продиратися крізь складний текст."
+                    }
+                ]
+            }
+        ]
+    },
 ];
