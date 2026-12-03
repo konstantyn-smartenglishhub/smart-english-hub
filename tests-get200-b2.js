@@ -4818,4 +4818,163 @@ window.GET200_B2_TESTS = [
             }
         ]
     },
+  // ================= REVIEW 01 (UNITS 01–03 CONSOLIDATION) =================
+    {
+        id: 5030,
+        unitNum: 9,
+        unitBadge: "REVIEW 01 • UNITS 01–03",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Review 01: Consolidation (Cooking, Family Reunions & Everyday English)",
+        description: "20 questions • Max 11 pts (Culinary Skills, Idioms, Family Reunions, Shopping & Everyday Interactions, pp. 52–55).",
+        vocab: [
+            { en: "tiresome / culinary skills", uk: "виснажливий, нудний / кулінарні навички" },
+            { en: "under the wing of / tricks of the trade", uk: "під крилом / секрети майстерності" },
+            { en: "sign up / get down to work", uk: "записатися / взятися до роботи" },
+            { en: "slip one's mind / burn to a crisp", uk: "вилетіти з голови / згоріти на вугілля" },
+            { en: "be starving / come to / pricey", uk: "бути страшенно голодним / становити (про суму) / дорогий" },
+            { en: "flesh and blood / by sheer accident", uk: "рідна кров / чисто випадково" },
+            { en: "do a double take / lost for words", uk: "здивовано глянути вдруге / втратити дар мови" },
+            { en: "collect one's thoughts / over the moon", uk: "зібратися з думками / на сьомому небі від щастя" },
+            { en: "catch a glimpse of / like two peas in a pod", uk: "мигцем побачити / схожі як дві краплі води" },
+            { en: "home furnishings / affordable prices", uk: "предмети інтер'єру / доступні ціни" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Cooking Workshop & Family Reunion)",
+                questions: [
+                    {
+                        q: "1. Weekend cookery workshops give you a great chance to work under the _____ of experienced chefs.",
+                        options: ["arm", "hand", "wing", "roof"],
+                        correct: 2,
+                        explanation: "Ідіома: under the wing of sb (під крилом / під керівництвом когось)."
+                    },
+                    {
+                        q: "2. Professional chefs will share several clever culinary tricks of the _____ with students.",
+                        options: ["business", "trade", "craft", "skill"],
+                        correct: 1,
+                        explanation: "Tricks of the trade — секрети майстерності / професії."
+                    },
+                    {
+                        q: "3. Unfortunately, the fact that the roast chicken was still in the oven completely _____ my mind.",
+                        options: ["left", "dropped", "passed", "slipped"],
+                        correct: 3,
+                        explanation: "Slip one's mind — вилетіти з голови, забутися."
+                    },
+                    {
+                        q: "4. I forgot to set a timer, so our Sunday dinner burnt to a _____!",
+                        options: ["chip", "toast", "crisp", "crust"],
+                        correct: 2,
+                        explanation: "Burn to a crisp — згоріти дотла / на вугілля."
+                    },
+                    {
+                        q: "5. One evening, while watching TV, Natasha suddenly caught a _____ of a naval officer who looked like her brother.",
+                        options: ["look", "glance", "glimpse", "sight"],
+                        correct: 2,
+                        explanation: "Catch a glimpse of sb / sth — мигцем побачити когось / щось."
+                    },
+                    {
+                        q: "6. She did a _____ take when she saw a stranger's face that looked identical to hers.",
+                        options: ["double", "second", "twin", "twice"],
+                        correct: 0,
+                        explanation: "Do a double take — здивовано глянути вдруге, не вірячи очам."
+                    },
+                    {
+                        q: "7. When the separated twins finally met, both were completely _____ for words in total disbelief.",
+                        options: ["missing", "empty", "lost", "short"],
+                        correct: 2,
+                        explanation: "Lost for words — втратити дар мови від подиву."
+                    },
+                    {
+                        q: "8. It turned out the siblings shared identical hobbies and were like two _____ in a pod.",
+                        options: ["beans", "peas", "seeds", "nuts"],
+                        correct: 1,
+                        explanation: "Like two peas in a pod — схожі як дві краплі води."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Everyday Expressions",
+                questions: [
+                    {
+                        q: "9. Anyone with good _____ skills at a young age is already a winner. [CUISINE]",
+                        options: ["cuisine", "culinary", "cooker", "cookingly"],
+                        correct: 1,
+                        explanation: "Culinary skills — кулінарні навички."
+                    },
+                    {
+                        q: "10. That new Italian restaurant in the city centre is a bit too _____ for students. [PRICE]",
+                        options: ["priceless", "pricey", "pricing", "priced"],
+                        correct: 1,
+                        explanation: "Pricey (розм.) — дорогий, недешевий."
+                    },
+                    {
+                        q: "11. Small boutiques at Camden Market offer designer outfits at surprisingly _____ prices. [AFFORD]",
+                        options: ["affording", "affordable", "afforded", "affordably"],
+                        correct: 1,
+                        explanation: "Affordable prices — доступні ціни."
+                    },
+                    {
+                        q: "12. This _____ popular street market attracts over 150,000 visitors every week. [EXCEPTION]",
+                        options: ["exceptional", "exceptionally", "exception", "excepted"],
+                        correct: 1,
+                        explanation: "Exceptionally popular — надзвичайно популярний."
+                    },
+                    {
+                        q: "13. How much did our shopping _____ to at the supermarket checkout?",
+                        options: ["make", "come", "get", "add"],
+                        correct: 1,
+                        explanation: "Come to (an amount) — становити (про загальну суму рахунку)."
+                    },
+                    {
+                        q: "14. If you are _____ for great live music and street food, you will love this festival.",
+                        options: ["on", "in", "at", "up"],
+                        correct: 1,
+                        explanation: "Be in for sth — очікувати на щось приємне чи цікаве."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [DOWN]: Let's stop wasting time and start preparing the ingredients seriously. → Let's stop wasting time and _____ preparing the ingredients.",
+                        options: ["get down to", "get up to", "get out of", "get over with"],
+                        correct: 0,
+                        explanation: "Get down to work / doing sth — серйозно взятися до роботи."
+                    },
+                    {
+                        q: "16. Rewrite using [STARVING]: I am extremely hungry because I skipped lunch today. → I _____ because I skipped lunch today.",
+                        options: ["am starving", "am starved", "have starving", "get starve"],
+                        correct: 0,
+                        explanation: "Be starving — бути страшенно голодним."
+                    },
+                    {
+                        q: "17. Rewrite using [MOON]: She was delighted when she discovered that her brother worked in the navy too. → She was _____ when she discovered her brother worked in the navy.",
+                        options: ["over the moon", "under the moon", "on the moon", "above the moon"],
+                        correct: 0,
+                        explanation: "Be over the moon — бути на сьомому небі від щастя."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Somewhere out there was my own flesh and bone trying to find me.'",
+                        options: ["blood", "skin", "heart", "soul"],
+                        correct: 0,
+                        explanation: "Стійка ідіома: one's own flesh and blood (рідна кров, кровні родичі)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Let's catch a sandwich on our way to the cinema so we aren't late.'",
+                        options: ["grab", "take", "hold", "pick"],
+                        correct: 0,
+                        explanation: "Grab a sandwich / bite to eat — швидко перекусити."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'She studies every evening and is first in her class in biology.'",
+                        options: ["top", "best", "high", "head"],
+                        correct: 0,
+                        explanation: "Be top in one's class — бути найкращим учнем у класі."
+                    }
+                ]
+            }
+        ]
+    },
 ];
