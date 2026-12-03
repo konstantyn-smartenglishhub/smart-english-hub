@@ -2071,4 +2071,661 @@ window.GET200_B2_TESTS = [
             }
         ]
     },
+  // ================= UNIT 04 (HEALTH) =================
+    {
+        id: 5013,
+        unitNum: 4,
+        unitBadge: "UNIT 04 • VOCABULARY",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 04: Vocabulary (State, Illnesses, Addictions & Medical Specialists)",
+        description: "20 questions • Max 11 pts (Physical & Mental State, Symptoms, Phrasal Verbs, Rehabilitation & Medical Specialists, pp. 56–59).",
+        vocab: [
+            { en: "shattered", uk: "виснажений, знесилений" },
+            { en: "off-colour / under the weather", uk: "не в дусі, трохи нездужати" },
+            { en: "aching all over", uk: "усе тіло болить (ломить)" },
+            { en: "blister", uk: "мозоль (пухир)" },
+            { en: "splitting headache", uk: "нестерпний головний біль" },
+            { en: "contagious disease", uk: "заразна хвороба" },
+            { en: "go down with", uk: "злягти з (інфекцією/вірусом)" },
+            { en: "come out in a rash", uk: "покритися висипом" },
+            { en: "pick up (a virus)", uk: "підхопити (інфекцію)" },
+            { en: "pass on to", uk: "передати (заразити) когось" },
+            { en: "give someone the once-over", uk: "швидко оглянути когось" },
+            { en: "cut down on", uk: "скоротити споживання" },
+            { en: "partially sighted", uk: "зі слабким зором" },
+            { en: "crutches", uk: "милиці" },
+            { en: "be hooked on", uk: "бути залежним від чогось" },
+            { en: "go cold turkey", uk: "різко кинути залежність («ламатися»)" },
+            { en: "GP / surgery", uk: "сімейний лікар / кабінет лікаря" },
+            { en: "anaesthetist", uk: "анестезіолог" },
+            { en: "paediatrician", uk: "педіатр" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Symptoms, Procedures & Rehab)",
+                questions: [
+                    {
+                        q: "1. Yesterday morning, I woke up feeling completely _____ the weather, with a pale face and a sore throat.",
+                        options: ["below", "under", "beneath", "over"],
+                        correct: 1,
+                        explanation: "Ідіома: feel under the weather (почуватися трохи зле, нездужати)."
+                    },
+                    {
+                        q: "2. My mum went to the pharmacy and bought some cough _____ and strong painkillers for my headache.",
+                        options: ["mixture", "lotion", "ointment", "cream"],
+                        correct: 0,
+                        explanation: "Cough mixture — мікстура від кашлю."
+                    },
+                    {
+                        q: "3. I have to cancel our plans because I've gone _____ with some sort of nasty flu bug.",
+                        options: ["off", "down", "out", "over"],
+                        correct: 1,
+                        explanation: "Фразове дієслово go down with — злягти з інфекцією чи вірусом."
+                    },
+                    {
+                        q: "4. I woke up with a _____ headache, came out in a weird rash, and keep throwing up.",
+                        options: ["striking", "hitting", "splitting", "breaking"],
+                        correct: 2,
+                        explanation: "Стійке сполучення: splitting headache (нестерпний головний біль)."
+                    },
+                    {
+                        q: "5. I think I picked the virus _____ when I visited my aunt in hospital on Monday.",
+                        options: ["on", "in", "up", "out"],
+                        correct: 2,
+                        explanation: "Pick up a virus / cold — підхопити вірус або застуду."
+                    },
+                    {
+                        q: "6. It might be a _____ disease, so I don't want to risk passing it on to you!",
+                        options: ["catching", "fatal", "contagious", "blurred"],
+                        correct: 2,
+                        explanation: "Contagious disease — заразна хвороба, що передається від людини до людини."
+                    },
+                    {
+                        q: "7. After taking an accidental overdose, he ended up in the Accident and _____ department.",
+                        options: ["Urgency", "Rescue", "Emergency", "Casualty"],
+                        correct: 2,
+                        explanation: "Accident and Emergency (A&E) — відділення невідкладної медичної допомоги."
+                    },
+                    {
+                        q: "8. His doctors warned him not to go _____ turkey, as sudden withdrawal can be hazardous.",
+                        options: ["cold", "frozen", "raw", "cool"],
+                        correct: 0,
+                        explanation: "Ідіома: go cold turkey (різко припинити вживання наркотиків чи шкідливу звичку)."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. Eating undercooked meat can result in serious food _____. [POISON]",
+                        options: ["poisoned", "poisoning", "poisonous", "poison"],
+                        correct: 1,
+                        explanation: "Food poisoning — харчове отруєння."
+                    },
+                    {
+                        q: "10. Singers take _____ measures to protect their voices before concerts. [PREVENT]",
+                        options: ["prevention", "preventive", "preventing", "prevented"],
+                        correct: 1,
+                        explanation: "Preventive measures — профілактичні заходи."
+                    },
+                    {
+                        q: "11. Assistance dogs enable people with physical _____ to live independently. [ABLE]",
+                        options: ["inabilities", "disabilities", "abilities", "disabled"],
+                        correct: 1,
+                        explanation: "Physical disabilities — фізичні обмеження / інвалідність."
+                    },
+                    {
+                        q: "12. You should visit an _____ if you need your eyesight tested for glasses. [OPTICS]",
+                        options: ["optical", "optician", "optometrist", "optics"],
+                        correct: 1,
+                        explanation: "Optician — окуліст / оптик, який перевіряє зір і підбирає окуляри."
+                    },
+                    {
+                        q: "13. Make sure you finish the full _____ of antibiotics prescribed by your doctor.",
+                        options: ["way", "course", "path", "line"],
+                        correct: 1,
+                        explanation: "Finish the course of antibiotics — пройти повний курс антибіотиків."
+                    },
+                    {
+                        q: "14. Many teenagers are _____ on energy drinks, coffee, and sugary junk food.",
+                        options: ["hooked", "caught", "tied", "fixed"],
+                        correct: 0,
+                        explanation: "Be hooked on sth — бути залежним від чогось."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [OVER]: Every single muscle in my body hurts after yesterday's marathon. → I am _____ after yesterday's marathon.",
+                        options: ["aching all over", "aching all through", "aching all across", "aching all around"],
+                        correct: 0,
+                        explanation: "Ідіома: be aching all over (усе тіло болить / ломить)."
+                    },
+                    {
+                        q: "16. Rewrite using [CUT]: You need to reduce the amount of sugar you eat if you want to stay healthy. → You need to _____ the amount of sugar you eat.",
+                        options: ["cut down on", "cut off on", "cut out on", "cut away on"],
+                        correct: 0,
+                        explanation: "Фразове дієслово: cut down on sth (скоротити споживання чогось)."
+                    },
+                    {
+                        q: "17. Rewrite using [ONCE]: After the minor crash, the paramedics examined me quickly and let me go home. → After the minor crash, the paramedics _____.",
+                        options: ["gave me the once-over", "did me the once-over", "made me the once-over", "had me the once-over"],
+                        correct: 0,
+                        explanation: "Ідіома: give someone the once-over (швидко оглянути когось)."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'I've got a running nose and a terrible cough — I need a box of tissues.'",
+                        options: ["runny", "flowing", "dripping", "wet"],
+                        correct: 0,
+                        explanation: "Нежить англійською — runny nose."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'An early night will definitely help get rid of the shades under your eyes.'",
+                        options: ["bags", "circles", "shadows", "pockets"],
+                        correct: 0,
+                        explanation: "Мішки під очима — bags under your eyes."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'An anaesthetist is a specialist who treats children and babies.'",
+                        options: ["paediatrician", "psychiatrist", "physiotherapist", "surgeon"],
+                        correct: 0,
+                        explanation: "Дитячий лікар — paediatrician (anaesthetist — анестезіолог)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5014,
+        unitNum: 4,
+        unitBadge: "UNIT 04 • READING & SPEAKING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 04: Reading & Speaking (Hospital Care, Sleep Science & Health Projects)",
+        description: "20 questions • Max 11 pts (Hospital & Vaccinations Vocabulary, Sleep Phrasal Verbs & Discussing Options, pp. 62–65).",
+        vocab: [
+            { en: "life signs / blood pressure", uk: "життєві показники / кров'яний тиск" },
+            { en: "slow down", uk: "збавити швидкість, сповільнитися" },
+            { en: "take one's eyes off", uk: "відвести погляд від" },
+            { en: "fill with tears", uk: "наповнитися сльозами" },
+            { en: "stare at", uk: "пильно дивитися на" },
+            { en: "queue up", uk: "стояти в черзі" },
+            { en: "turn in (early)", uk: "лягати спати (раніше)" },
+            { en: "burn the midnight oil", uk: "працювати / вчитися до пізньої ночі" },
+            { en: "make do with", uk: "обходитися тим, що є" },
+            { en: "get by on", uk: "обходитися, виживати на (малу кількість)" },
+            { en: "cut back on", uk: "скоротити (витрати, сон, споживання)" },
+            { en: "build resistance to", uk: "виробляти стійкість (імунітет) до" },
+            { en: "fight off infections", uk: "боротися з інфекціями" },
+            { en: "reduce inflammation", uk: "зменшувати запалення" },
+            { en: "have a lie-in", uk: "поспати довше вранці" },
+            { en: "not be too keen on", uk: "не бути в захваті від (ідеї)" },
+            { en: "be on sick leave", uk: "бути на лікарняному" },
+            { en: "medical records", uk: "медична картка / історія хвороби" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Ward 12 & Sleep Science)",
+                questions: [
+                    {
+                        q: "1. Sitting beside Anna's hospital bed on Ward 12, Jack watched the monitor recording her breathing and blood _____.",
+                        options: ["flow", "pressure", "pulse", "rate"],
+                        correct: 1,
+                        explanation: "Blood pressure — артеріальний (кров'яний) тиск."
+                    },
+                    {
+                        q: "2. Jack had been arguing with Anna in the car and had taken his eyes _____ the road for just a second.",
+                        options: ["out", "away", "off", "from"],
+                        correct: 2,
+                        explanation: "Take one's eyes off sth — відвести погляд від чогось."
+                    },
+                    {
+                        q: "3. His eyes filled _____ tears as he stared at the flashing lights of the medical machine.",
+                        options: ["of", "by", "from", "with"],
+                        correct: 3,
+                        explanation: "Fill with tears — наповнитися сльозами."
+                    },
+                    {
+                        q: "4. In our fast-paced society, many students _____ the midnight oil studying before exams.",
+                        options: ["light", "burn", "fire", "heat"],
+                        correct: 1,
+                        explanation: "Ідіома: burn the midnight oil (працювати або вчитися до пізньої ночі)."
+                    },
+                    {
+                        q: "5. Many young people try to get _____ on just five hours of rest a night.",
+                        options: ["by", "through", "over", "off"],
+                        correct: 0,
+                        explanation: "Фразове дієслово: get by on (обходитися мінімальною кількістю чогось)."
+                    },
+                    {
+                        q: "6. Scientists warn that cutting _____ on sleep harms both physical and mental health.",
+                        options: ["out", "off", "down", "back"],
+                        correct: 3,
+                        explanation: "Фразове дієслово: cut back on (скоротити, зменшити)."
+                    },
+                    {
+                        q: "7. Research shows that extra sleep builds _____ to chronic diseases and strengthens immunity.",
+                        options: ["defence", "protection", "resistance", "strength"],
+                        correct: 2,
+                        explanation: "Build resistance to sth — виробляти стійкість / імунітет до хвороб."
+                    },
+                    {
+                        q: "8. Adequate sleep helps the immune system fight _____ bacterial and viral infections.",
+                        options: ["away", "out", "off", "down"],
+                        correct: 2,
+                        explanation: "Fight off infections — побороти інфекції."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Speaking Phrases",
+                questions: [
+                    {
+                        q: "9. All pupils had to queue up outside the nurse's room for their _____. [VACCINE]",
+                        options: ["vaccinating", "vaccinations", "vaccinated", "vaccines"],
+                        correct: 1,
+                        explanation: "Vaccinations — щеплення, вакцинація."
+                    },
+                    {
+                        q: "10. Restless nights can increase chronic _____ in the body. [INFLAME]",
+                        options: ["inflamed", "inflammation", "inflammatory", "inflaming"],
+                        correct: 1,
+                        explanation: "Reduce / increase inflammation — зменшувати / посилювати запалення."
+                    },
+                    {
+                        q: "11. Sleep is increasingly viewed as a luxury rather than a biological _____. [NEED]",
+                        options: ["necessary", "necessity", "necessarily", "needed"],
+                        correct: 1,
+                        explanation: "Biological necessity — біологічна необхідність."
+                    },
+                    {
+                        q: "12. Let's call the clinic _____ to book an urgent appointment. [RECEPTION]",
+                        options: ["receptionist", "reception", "receptive", "received"],
+                        correct: 0,
+                        explanation: "Clinic receptionist — адміністратор у реєстратурі клініки."
+                    },
+                    {
+                        q: "13. _____ of making a boring poster, why don't we film a short video clip?",
+                        options: ["Despite", "Instead", "Rather", "Apart"],
+                        correct: 1,
+                        explanation: "Instead of + V-ing — замість того щоб..."
+                    },
+                    {
+                        q: "14. I'm sorry, Dr Evans isn't available today because he is on _____ leave.",
+                        options: ["ill", "sick", "medical", "health"],
+                        correct: 1,
+                        explanation: "Be on sick leave — бути на лікарняному."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [DOWN]: Please drive less fast because the road is icy. → Please _____ because the road is icy.",
+                        options: ["slow down", "slow off", "slow back", "slow up"],
+                        correct: 0,
+                        explanation: "Slow down — збавити швидкість."
+                    },
+                    {
+                        q: "16. Rewrite using [AFTER]: A kind nurse was taking care of the injured patient on Ward 12. → A kind nurse was _____ the injured patient.",
+                        options: ["looking after", "looking for", "looking at", "looking into"],
+                        correct: 0,
+                        explanation: "Look after sb — доглядати за кимось."
+                    },
+                    {
+                        q: "17. Rewrite using [KEEN]: I really don't like your idea very much, I'm afraid. → I'm afraid I'm _____ your idea.",
+                        options: ["not too keen on", "not too keen in", "not too keen for", "not too keen at"],
+                        correct: 0,
+                        explanation: "Not be too keen on sth — не бути в захваті від чогось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'I'm really tired tonight, so I think I'll turn out around nine o'clock.'",
+                        options: ["in", "off", "down", "over"],
+                        correct: 0,
+                        explanation: "Turn in — лягати спати."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'We've got no fresh milk, so we'll have to make up with black coffee.'",
+                        options: ["do", "out", "off", "by"],
+                        correct: 0,
+                        explanation: "Make do with sth — обходитися тим, що є в наявності."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Don't stare to people — it's considered very impolite!'",
+                        options: ["at", "on", "for", "with"],
+                        correct: 0,
+                        explanation: "Stare at sb — пильно дивитися / витріщатися на когось."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5015,
+        unitNum: 4,
+        unitBadge: "UNIT 04 • USE OF ENGLISH",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 04: Use of English (Health Grammar, Causative & Transformations)",
+        description: "20 questions • Max 11 pts (Time Clauses, Participles -ed/-ing, Causative 'Have' & Key Word Transformations, pp. 66–67).",
+        vocab: [
+            { en: "Bless you!", uk: "Будьте здорові! (коли хтось чхнув)" },
+            { en: "plaster vs. a plaster", uk: "гіпс проти лейкопластир" },
+            { en: "as soon as + Present", uk: "щойно, як тільки (+ теперішній час)" },
+            { en: "in spite of / despite", uk: "незважаючи на (+ іменник / -ing)" },
+            { en: "It was the first time + Past Perfect", uk: "Це було вперше, коли..." },
+            { en: "tired vs. tiring", uk: "втомлений проти виснажливий" },
+            { en: "in order to / so that", uk: "для того щоб" },
+            { en: "provided (that)", uk: "за умови, що" },
+            { en: "have something done", uk: "каузативна конструкція (мені зробили...)" },
+            { en: "be short of breath", uk: "задихатися, мати задишку" },
+            { en: "come down with", uk: "захворіти на (застуду, грип)" },
+            { en: "make someone do something", uk: "змусити когось щось зробити (без 'to')" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Health Grammar in Context)",
+                questions: [
+                    {
+                        q: "1. On Monday morning, I woke up sneezing and realised I was coming _____ with a bad bout of flu.",
+                        options: ["out", "down", "off", "up"],
+                        correct: 1,
+                        explanation: "Come down with the flu — захворіти на грип."
+                    },
+                    {
+                        q: "2. When I sneezed loudly, my mum said, '_____ you!' and told me to stay in bed.",
+                        options: ["Thank", "Help", "Save", "Bless"],
+                        correct: 3,
+                        explanation: "Коли хтось чхає, англійською кажуть: Bless you!"
+                    },
+                    {
+                        q: "3. However, in _____ of having a high temperature, I went to football training that afternoon.",
+                        options: ["although", "despite", "spite", "case"],
+                        correct: 2,
+                        explanation: "Прийменниковий зворот: in spite of + V-ing."
+                    },
+                    {
+                        q: "4. During the game, I broke my ankle! It was the first time I _____ ever been taken to hospital in an ambulance.",
+                        options: ["have", "was", "had", "would"],
+                        correct: 2,
+                        explanation: "Після конструкції It was the first time вживається Past Perfect (had been)."
+                    },
+                    {
+                        q: "5. After an X-ray at the hospital, I _____ my broken leg put in plaster.",
+                        options: ["did", "got", "had", "made"],
+                        correct: 2,
+                        explanation: "Каузативна конструкція: have something done (have my leg put in plaster)."
+                    },
+                    {
+                        q: "6. 'Plaster' is uncountable for broken bones, so the doctor put my leg in _____.",
+                        options: ["a plaster", "plaster", "the plasters", "plasters"],
+                        correct: 1,
+                        explanation: "Гіпс — незлічуваний іменник plaster (без артикля), на відміну від a plaster (лейкопластир)."
+                    },
+                    {
+                        q: "7. The nurse also _____ me take two bitter painkillers before I left the clinic.",
+                        options: ["forced", "made", "told", "asked"],
+                        correct: 1,
+                        explanation: "Після дієслова make вживається інфінітив без частки to: made me take."
+                    },
+                    {
+                        q: "8. She gave me the medicine so _____ I wouldn't feel any pain on the way home.",
+                        options: ["that", "as", "to", "for"],
+                        correct: 0,
+                        explanation: "Підрядне речення мети: so that + підмет + модальне дієслово."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Grammar Rules",
+                questions: [
+                    {
+                        q: "9. Performing heart surgery is an exhausting and _____ job. [TIRE]",
+                        options: ["tired", "tiring", "tireless", "tiredness"],
+                        correct: 1,
+                        explanation: "Для опису самої роботи використовується дієприкметник на -ing: tiring (виснажлива)."
+                    },
+                    {
+                        q: "10. You will recover quickly _____ that you follow the doctor's orders. [PROVIDE]",
+                        options: ["providing", "provided", "provider", "provision"],
+                        correct: 1,
+                        explanation: "Сполучник умови: provided (that) — за умови, що."
+                    },
+                    {
+                        q: "11. He _____ to take the medicine because of its unpleasant side effects. [REFUSAL]",
+                        options: ["refusing", "refused", "refuse", "refusal"],
+                        correct: 1,
+                        explanation: "Refuse to do sth — відмовитися щось зробити (Past Simple: refused)."
+                    },
+                    {
+                        q: "12. Good _____ between doctors and patients improves recovery. [COMMUNICATE]",
+                        options: ["communicative", "communication", "communicating", "communicator"],
+                        correct: 1,
+                        explanation: "Іменник communication — спілкування, комунікація."
+                    },
+                    {
+                        q: "13. Remember to text me as _____ as you are back from the dental clinic.",
+                        options: ["long", "soon", "far", "well"],
+                        correct: 1,
+                        explanation: "У підрядному реченні часу після as soon as замість майбутнього вживається Present Simple."
+                    },
+                    {
+                        q: "14. I ran all the way to the station and arrived completely _____ of breath.",
+                        options: ["out", "short", "low", "lack"],
+                        correct: 1,
+                        explanation: "Стійкий вираз: be short of breath (задихатися, мати задишку)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [HAD]: The doctor has just put my broken arm in plaster. → I _____ put in plaster.",
+                        options: ["have just had my broken arm", "just had my broken arm", "have just my broken arm had", "am just having my broken arm"],
+                        correct: 0,
+                        explanation: "Present Perfect від каузативної форми: have just had + додаток + V3."
+                    },
+                    {
+                        q: "16. Rewrite using [MADE]: The nurse forced me to swallow the bitter cough syrup. → The nurse _____ the bitter cough syrup.",
+                        options: ["made me swallow", "made me to swallow", "made me swallowing", "made that I swallow"],
+                        correct: 0,
+                        explanation: "Make someone do something (без частки to)."
+                    },
+                    {
+                        q: "17. Rewrite using [ORDER]: He went to the health centre so that he could have a blood test. → He went to the health centre _____ a blood test.",
+                        options: ["in order to have", "in order for having", "in order that have", "in order having"],
+                        correct: 0,
+                        explanation: "Зворот мети: in order to + інфінітив."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Ring me as soon as you will be back from your medical check-up.'",
+                        options: ["are", "were", "have been", "would be"],
+                        correct: 0,
+                        explanation: "Після as soon as для позначення майбутньої дії вживається Present Simple (are)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Despite of his painful knee injury, he played the entire football match.'",
+                        options: ["In spite", "Although", "Even", "However"],
+                        correct: 0,
+                        explanation: "Після Despite прийменник of не ставиться; правильний варіант з of — In spite of."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The paramedics felt very tiring after working a twelve-hour night shift.'",
+                        options: ["tired", "tiresome", "tireless", "tire"],
+                        correct: 0,
+                        explanation: "Для опису почуттів людей вживається форма на -ed: felt very tired."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5016,
+        unitNum: 4,
+        unitBadge: "UNIT 04 • WRITING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 04: Writing (Informal E-mails, Formal Complaint & Safety Vocabulary)",
+        description: "20 questions • Max 11 pts (Lifestyle E-mail Phrases, Formal Letter of Complaint Structure & Safety Collocations, pp. 68–69).",
+        vocab: [
+            { en: "bump into", uk: "врізатися в, наштовхнутися на" },
+            { en: "caring", uk: "турботливий, уважний" },
+            { en: "implement changes", uk: "впроваджувати зміни" },
+            { en: "carry a plan into effect", uk: "втілювати план у життя" },
+            { en: "express one's concern about", uk: "висловити занепокоєння щодо" },
+            { en: "safety issues", uk: "проблеми з безпекою" },
+            { en: "be impressed by", uk: "бути враженим (у позитивному сенсі)" },
+            { en: "get caught in", uk: "застрягти, потрапити в (механізм)" },
+            { en: "bruises / cuts", uk: "синці / порізи" },
+            { en: "have difficulty (in) doing", uk: "мати труднощі з (ходьбою тощо)" },
+            { en: "emergency services", uk: "екстрені служби (швидка/рятувальники)" },
+            { en: "be appalled that", uk: "бути обуреним / приголомшеним тим, що" },
+            { en: "warning sign", uk: "попереджувальний знак" },
+            { en: "fundamental aspect", uk: "фундаментальний (основний) аспект" },
+            { en: "first aid training course", uk: "курс навчання першої медичної допомоги" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Formal Letter of Complaint)",
+                questions: [
+                    {
+                        q: "1. Dear Mr Martin, I am writing to express my _____ about several safety issues at your shopping centre.",
+                        options: ["worry", "concern", "fear", "care"],
+                        correct: 1,
+                        explanation: "Офіційне кліше листа-скарги: express my concern about..."
+                    },
+                    {
+                        q: "2. While I was impressed _____ the modern range of shops, I witnessed a dramatic accident yesterday.",
+                        options: ["by", "of", "from", "for"],
+                        correct: 0,
+                        explanation: "Be impressed by / with sth — бути приємно враженим чимось."
+                    },
+                    {
+                        q: "3. An elderly lady fell heavily when her scarf got _____ in the moving escalator.",
+                        options: ["held", "stuck", "caught", "trapped"],
+                        correct: 2,
+                        explanation: "Get caught in sth — застрягти / потрапити у рухомий механізм."
+                    },
+                    {
+                        q: "4. She suffered painful cuts on her hands and bad _____ on her face.",
+                        options: ["bruises", "blisters", "rashes", "lumps"],
+                        correct: 0,
+                        explanation: "Bruises — синці (від удару чи падіння)."
+                    },
+                    {
+                        q: "5. After the fall, the elderly lady had great difficulty _____ without assistance.",
+                        options: ["walk", "to walk", "walking", "walked"],
+                        correct: 2,
+                        explanation: "Граматична модель: have difficulty (in) + V-ing."
+                    },
+                    {
+                        q: "6. I am _____ that the machine did not stop automatically when the accident happened.",
+                        options: ["thrilled", "appalled", "relieved", "pleased"],
+                        correct: 1,
+                        explanation: "Офіційний вираз обурення: I am appalled that..."
+                    },
+                    {
+                        q: "7. Furthermore, I nearly slipped on a freshly cleaned floor because there was no _____ sign.",
+                        options: ["caution", "danger", "alert", "warning"],
+                        correct: 3,
+                        explanation: "Warning sign — попереджувальний знак (наприклад, про мокру підлогу)."
+                    },
+                    {
+                        q: "8. Customer safety is a _____ aspect of public buildings, and I urge you to take immediate action.",
+                        options: ["minor", "fundamental", "secondary", "optional"],
+                        correct: 1,
+                        explanation: "Fundamental aspect — основний, фундаментальний аспект."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & E-mail Phrases",
+                questions: [
+                    {
+                        q: "9. I am writing to express my _____ about safety standards in the building. [CONCERNED]",
+                        options: ["concerning", "concern", "concerned", "concerns"],
+                        correct: 1,
+                        explanation: "Іменник concern — занепокоєння, стурбованість."
+                    },
+                    {
+                        q: "10. Fire prevention is a _____ aspect of public building management. [FUNDAMENT]",
+                        options: ["fundamentally", "fundamental", "fundaments", "fundamentalist"],
+                        correct: 1,
+                        explanation: "Прикметник fundamental — основний, базовий."
+                    },
+                    {
+                        q: "11. Staff should receive better _____ on how to respond to emergencies. [TRAIN]",
+                        options: ["trainer", "training", "trainee", "trained"],
+                        correct: 1,
+                        explanation: "Training — навчання, підготовка персоналу."
+                    },
+                    {
+                        q: "12. Completing a first aid course gives you the _____ to help injured people. [CONFIDENT]",
+                        options: ["confidently", "confidence", "confidential", "confide"],
+                        correct: 1,
+                        explanation: "Confidence — впевненість у власних силах."
+                    },
+                    {
+                        q: "13. I was cycling home from school when I bumped straight _____ a turning car.",
+                        options: ["on", "at", "into", "over"],
+                        correct: 2,
+                        explanation: "Bump into sth — врізатися, наштовхнутися на щось."
+                    },
+                    {
+                        q: "14. Another bystander phoned the _____ services, and an ambulance arrived within minutes.",
+                        options: ["urgent", "emergency", "rescue", "medical"],
+                        correct: 1,
+                        explanation: "Emergency services — екстрені служби (швидка, поліція, рятувальники)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [CONCERN]: I am writing because I am very worried about safety at your centre. → I am writing to _____ safety at your centre.",
+                        options: ["express my concern about", "express my concern for", "express my concern on", "express my concern to"],
+                        correct: 0,
+                        explanation: "Express one's concern about sth — висловити занепокоєння щодо чогось."
+                    },
+                    {
+                        q: "16. Rewrite using [DIFFICULTY]: The elderly lady found it very hard to walk after falling on the escalator. → The elderly lady _____ after falling on the escalator.",
+                        options: ["had great difficulty walking", "had great difficulty to walk", "had great difficulty for walking", "had great difficulty walk"],
+                        correct: 0,
+                        explanation: "Have great difficulty + V-ing."
+                    },
+                    {
+                        q: "17. Rewrite using [EFFECT]: Here is how I felt after putting my new fitness plan into action. → Here is how I felt after _____.",
+                        options: ["carrying my new fitness plan into effect", "carrying my new fitness plan to effect", "carrying my new fitness plan in effect", "carrying my new fitness plan on effect"],
+                        correct: 0,
+                        explanation: "Ідіома: carry a plan into effect (втілити план у життя)."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Her scarf had got catched in the escalator, causing her to fall heavily.'",
+                        options: ["caught", "catch", "catching", "catches"],
+                        correct: 0,
+                        explanation: "Неправильне дієслово catch — caught — caught."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'I am appalling that the escalator continued moving after the lady fell.'",
+                        options: ["appalled", "appal", "appalls", "appalment"],
+                        correct: 0,
+                        explanation: "Для вираження власного обурення вживається форма на -ed: I am appalled that..."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'There was no warn sign on the freshly cleaned floor near the entrance.'",
+                        options: ["warning", "warned", "warns", "warner"],
+                        correct: 0,
+                        explanation: "Стійке словосполучення: warning sign (попереджувальний знак)."
+                    }
+                ]
+            }
+        ]
+    },
 ];
