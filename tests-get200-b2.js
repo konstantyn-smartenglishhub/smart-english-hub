@@ -4023,4 +4023,799 @@ window.GET200_B2_TESTS = [
             }
         ]
     },
+  // ================= UNIT 07 (STATE & SOCIETY) =================
+    {
+        id: 5025,
+        unitNum: 7,
+        unitBadge: "UNIT 07 • VOCABULARY",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 07: Vocabulary (Politics, Conflicts, Crime & Economy)",
+        description: "20 questions • Max 11 pts (State Structures, Elections, Conflicts, Justice System & Personal Finance, pp. 104–107).",
+        vocab: [
+            { en: "general election / polling station", uk: "загальні вибори / виборча дільниця" },
+            { en: "coalition / majority / opposition", uk: "коаліція / більшість / опозиція" },
+            { en: "pass a law / carry out reforms", uk: "ухвалити закон / проводити реформи" },
+            { en: "honour a promise / leak information", uk: "дотриматися обіцянки / злити інформацію" },
+            { en: "eligible to vote / constituency", uk: "який має право голосувати / виборчий округ" },
+            { en: "civil war / uprising / sign a treaty", uk: "громадянська війна / повстання / підписати договір" },
+            { en: "withdraw troops", uk: "виводити війська" },
+            { en: "burglary / robbery / fraud / arson", uk: "крадіжка зі зломом / пограбування / шахрайство / підпал" },
+            { en: "accuse of / suspect of / charge with", uk: "звинувачувати у / підозрювати у / висунути звинувачення" },
+            { en: "sentence to / alibi / eyewitness", uk: "засудити до / алібі / очевидець" },
+            { en: "live below the breadline", uk: "жити за межею бідності" },
+            { en: "go bankrupt / get into debt / pay off", uk: "збанкрутувати / влізти в борги / виплатити" },
+            { en: "fall behind with / go without luxuries", uk: "відставати з виплатами / обходитися без розкошів" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Politics, Conflicts & Economy)",
+                questions: [
+                    {
+                        q: "1. Every adult citizen who is _____ to vote can go to their local polling station on election day.",
+                        options: ["legal", "right", "eligible", "allowed"],
+                        correct: 2,
+                        explanation: "Eligible to vote — який має законне право голосувати."
+                    },
+                    {
+                        q: "2. Because no single party won a clear majority, they had to form a _____ with a smaller party.",
+                        options: ["cabinet", "coalition", "constituency", "treaty"],
+                        correct: 1,
+                        explanation: "Form a coalition — сформувати урядову коаліцію."
+                    },
+                    {
+                        q: "3. Voters always hope that the newly elected government will _____ the promises made in its manifesto.",
+                        options: ["hold", "honour", "make", "carry"],
+                        correct: 1,
+                        explanation: "Honour a promise — дотриматися обіцянки."
+                    },
+                    {
+                        q: "4. During the bank _____, two armed men stole over a million pounds before escaping.",
+                        options: ["burglary", "theft", "robbery", "shoplifting"],
+                        correct: 2,
+                        explanation: "Robbery — пограбування із застосуванням сили або погроз."
+                    },
+                    {
+                        q: "5. Although both suspects claimed they had a solid _____, an eyewitness recognised them in court.",
+                        options: ["treaty", "alibi", "sanction", "verdict"],
+                        correct: 1,
+                        explanation: "Alibi — алібі (доказ перебування в іншому місці під час злочину)."
+                    },
+                    {
+                        q: "6. Due to the severe economic _____, many families are struggling to pay their monthly bills.",
+                        options: ["outlook", "recession", "prosperity", "currency"],
+                        correct: 1,
+                        explanation: "Economic recession — економічна рецесія, спад."
+                    },
+                    {
+                        q: "7. Many households had to take _____ a bank loan just to cover basic expenses.",
+                        options: ["off", "over", "out", "up"],
+                        correct: 2,
+                        explanation: "Take out a loan — взяти кредит / позику в банку."
+                    },
+                    {
+                        q: "8. When people fall _____ with their mortgage payments, they risk losing their homes.",
+                        options: ["back", "behind", "down", "off"],
+                        correct: 1,
+                        explanation: "Fall behind with payments — відставати від графіка виплат."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Dependent Prepositions",
+                questions: [
+                    {
+                        q: "9. One of the WHO's main priorities is fighting _____ diseases worldwide. [COMMUNICATE]",
+                        options: ["communicating", "communicable", "communication", "communicative"],
+                        correct: 1,
+                        explanation: "Communicable diseases — інфекційні (заразні) хвороби."
+                    },
+                    {
+                        q: "10. Store detectives are hired by supermarkets to reduce _____. [SHOPLIFT]",
+                        options: ["shoplifter", "shoplifting", "shoplifted", "shoplift"],
+                        correct: 1,
+                        explanation: "Shoplifting — крадіжка товарів у магазині."
+                    },
+                    {
+                        q: "11. Should the government provide more shelters to tackle _____? [HOMELESS]",
+                        options: ["homelessly", "homelessness", "home", "homeless"],
+                        correct: 1,
+                        explanation: "Homelessness — бездомність."
+                    },
+                    {
+                        q: "12. There is still unfair _____ against older workers in some industries. [DISCRIMINATE]",
+                        options: ["discriminating", "discrimination", "discriminatory", "discriminate"],
+                        correct: 1,
+                        explanation: "Discrimination — дискримінація."
+                    },
+                    {
+                        q: "13. The prosecutor decided to charge the company director _____ tax fraud.",
+                        options: ["of", "for", "with", "by"],
+                        correct: 2,
+                        explanation: "Charge sb with sth — висунути офіційне звинувачення у чомусь."
+                    },
+                    {
+                        q: "14. Many low-income families today are struggling and living below the _____.",
+                        options: ["poverty", "breadline", "budget", "limit"],
+                        correct: 1,
+                        explanation: "Live below the breadline — жити за межею бідності."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [ACCUSED]: The police said that Mark had stolen the sports car. → The police _____ the sports car.",
+                        options: ["accused Mark of stealing", "accused Mark for stealing", "accused Mark with stealing", "accused Mark to steal"],
+                        correct: 0,
+                        explanation: "Accuse sb of doing sth — звинуватити когось у вчиненні чогось."
+                    },
+                    {
+                        q: "16. Rewrite using [BANNED]: Because of his dangerous driving, he is not allowed to drive for a year. → He was _____ for a year.",
+                        options: ["banned from driving", "banned of driving", "banned for driving", "banned to drive"],
+                        correct: 0,
+                        explanation: "Ban sb from doing sth — заборонити комусь робити щось."
+                    },
+                    {
+                        q: "17. Rewrite using [DEBT]: They couldn't pay their bills on time, so they owed the bank a lot of money. → They _____ because they couldn't pay their bills.",
+                        options: ["got into debt", "went to debt", "fell on debt", "came in debt"],
+                        correct: 0,
+                        explanation: "Get into debt — влізти в борги."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'The Prime Minister made a press conference after the election results.'",
+                        options: ["gave", "did", "said", "spoke"],
+                        correct: 0,
+                        explanation: "Стійке словосполучення: give a press conference (дати пресконференцію)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'The murderer was sentenced for life imprisonment by the judge.'",
+                        options: ["to", "with", "at", "into"],
+                        correct: 0,
+                        explanation: "Sentence sb to (life imprisonment) — засудити до покарання."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'It is important to get financial advice and pay over your debts quickly.'",
+                        options: ["off", "out", "up", "away"],
+                        correct: 0,
+                        explanation: "Pay off debts — повністю виплатити борги."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5026,
+        unitNum: 7,
+        unitBadge: "UNIT 07 • READING & SPEAKING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 07: Reading & Speaking (Homelessness, Crime Prevention & Social Issues)",
+        description: "20 questions • Max 11 pts (Narrative Phrasal Verbs, Crime Deterrents & Speaking About Social Issues, pp. 110–113).",
+        vocab: [
+            { en: "pavement / pile / tin", uk: "тротуар / купа, стос / бляшанка" },
+            { en: "greedy / tiny / briefly", uk: "жадібний / крихітний / коротко, на мить" },
+            { en: "race out / push past", uk: "вибігти щодуху / проштовхнутися повз" },
+            { en: "be eager to do sth", uk: "дуже хотіти, прагнути щось зробити" },
+            { en: "be a real pain / put up with", uk: "бути справжньою морокою / терпіти" },
+            { en: "would-be thief / deterrent", uk: "потенційний злодій / стримувальний фактор" },
+            { en: "at an alarming rate", uk: "загрозливими темпами" },
+            { en: "tap into a fear", uk: "використовувати / грати на страху" },
+            { en: "dissuade sb from doing sth", uk: "відмовити, утримати когось від чогось" },
+            { en: "get across a message / in the long term", uk: "донести думку / у довгостроковій перспективі" },
+            { en: "be passionate about / on a regular basis", uk: "захоплюватися чимось / регулярно" },
+            { en: "as far as I'm concerned", uk: "наскільки я можу судити, на мою думку" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Social Stories & Crime Psychology)",
+                questions: [
+                    {
+                        q: "1. Nobody noticed the elderly homeless man sitting on the _____ beside a small pile of old books.",
+                        options: ["floor", "platform", "pavement", "lane"],
+                        correct: 2,
+                        explanation: "Pavement (BrE) — тротуар."
+                    },
+                    {
+                        q: "2. When a young girl dropped a coin into his tin, the man looked up and smiled _____ before closing his eyes.",
+                        options: ["eagerly", "briefly", "loudly", "sharply"],
+                        correct: 1,
+                        explanation: "Briefly — коротко, на мить."
+                    },
+                    {
+                        q: "3. Over the last few years, bicycle theft has risen at an alarming _____ despite better locking devices.",
+                        options: ["level", "rate", "speed", "pace"],
+                        correct: 1,
+                        explanation: "At an alarming rate — загрозливими темпами."
+                    },
+                    {
+                        q: "4. Posters of staring eyes _____ into a basic human fear of being watched.",
+                        options: ["tap", "hit", "knock", "break"],
+                        correct: 0,
+                        explanation: "Tap into (a fear / need) — використовувати, апелювати до глибокого почуття."
+                    },
+                    {
+                        q: "5. The posters act as a powerful _____ against theft in that specific area.",
+                        options: ["criminal", "deterrent", "penalty", "verdict"],
+                        correct: 1,
+                        explanation: "Deterrent — стримувальний фактор, засіб залякування злочинців."
+                    },
+                    {
+                        q: "6. However, critics argue that signs do not _____ across the moral message that stealing is wrong.",
+                        options: ["bring", "take", "put", "get"],
+                        correct: 3,
+                        explanation: "Get across a message — донести думку або повідомлення."
+                    },
+                    {
+                        q: "7. The widening _____ between the rich and the poor causes many social tensions.",
+                        options: ["hole", "space", "gap", "break"],
+                        correct: 2,
+                        explanation: "The gap between the rich and the poor — прірва / розрив між багатими та бідними."
+                    },
+                    {
+                        q: "8. As far as I'm _____, youth unemployment and homelessness need urgent government action.",
+                        options: ["worried", "concerned", "interested", "involved"],
+                        correct: 1,
+                        explanation: "As far as I'm concerned — наскільки я можу судити, на мою думку."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. The sudden _____ of the teenager shocked the entire neighbourhood. [DISAPPEAR]",
+                        options: ["disappearing", "disappearance", "disappeared", "disappear"],
+                        correct: 1,
+                        explanation: "Disappearance — зникнення."
+                    },
+                    {
+                        q: "10. Seeing the eyes on the poster, thieves _____ feel they are being watched. [CONSCIOUS]",
+                        options: ["consciously", "subconsciously", "consciousness", "subconscious"],
+                        correct: 1,
+                        explanation: "Subconsciously — підсвідомо."
+                    },
+                    {
+                        q: "11. Despite improved _____ devices, expensive bikes are still stolen from racks. [LOCK]",
+                        options: ["locked", "locking", "locker", "locks"],
+                        correct: 1,
+                        explanation: "Locking devices — запірні пристрої, велосипедні замки."
+                    },
+                    {
+                        q: "12. We need to find effective solutions to serious _____ issues like poverty. [SOCIETY]",
+                        options: ["sociable", "social", "socially", "society"],
+                        correct: 1,
+                        explanation: "Social issues — соціальні проблеми."
+                    },
+                    {
+                        q: "13. I'm really passionate _____ protecting the environment and helping my community.",
+                        options: ["for", "with", "about", "on"],
+                        correct: 2,
+                        explanation: "Be passionate about sth — захоплюватися чимось, пристрасно любити."
+                    },
+                    {
+                        q: "14. We watch international news programmes on a _____ basis to stay informed.",
+                        options: ["usual", "regular", "normal", "daily"],
+                        correct: 1,
+                        explanation: "On a regular basis — регулярно, на постійній основі."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [PUT]: I can no longer tolerate his rude behaviour during our meetings. → I can no longer _____ his rude behaviour during our meetings.",
+                        options: ["put up with", "put up to", "put on with", "put out with"],
+                        correct: 0,
+                        explanation: "Put up with sth — терпіти, миритися з чимось."
+                    },
+                    {
+                        q: "16. Rewrite using [EAGER]: She really wanted to meet her French pen friend at the airport. → She _____ her French pen friend at the airport.",
+                        options: ["was eager to meet", "was eager for meeting", "was eager at meeting", "was eager of meeting"],
+                        correct: 0,
+                        explanation: "Be eager to do sth — дуже хотіти, прагнути щось зробити."
+                    },
+                    {
+                        q: "17. Rewrite using [DISSUADED]: The poster discouraged potential thieves from stealing bikes near the station. → The poster _____ bikes near the station.",
+                        options: ["dissuaded would-be thieves from stealing", "dissuaded would-be thieves to steal", "dissuaded would-be thieves of stealing", "dissuaded would-be thieves for stealing"],
+                        correct: 0,
+                        explanation: "Dissuade sb from doing sth — відмовити, утримати когось від чогось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Advertisements often tap on our fear of missing out.'",
+                        options: ["into", "at", "for", "with"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: tap into (використовувати, грати на чомусь)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'The new policy will save money in the far term.'",
+                        options: ["long", "wide", "deep", "high"],
+                        correct: 0,
+                        explanation: "Стійкий вираз: in the long term (у довгостроковій перспективі)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'My younger brother can be a true pain when he borrows my things without asking.'",
+                        options: ["real", "right", "exact", "actual"],
+                        correct: 0,
+                        explanation: "Ідіома: be a real pain (дуже дратувати, бути морокою)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5027,
+        unitNum: 7,
+        unitBadge: "UNIT 07 • USE OF ENGLISH",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 07: Use of English (Charities, Peace Movements & Human Rights Heroes)",
+        description: "20 questions • Max 11 pts (Humanitarian Aid, Phrasal Verb 'Set', Prepositions & Linking Words, pp. 114–115).",
+        vocab: [
+            { en: "set up an organisation", uk: "заснувати, створити організацію" },
+            { en: "suffer from curable diseases", uk: "страждати від виліковних хвороб" },
+            { en: "provide sb with sth", uk: "забезпечувати когось чимось" },
+            { en: "private donors / aid convoy", uk: "приватні благодійники / гуманітарний конвой" },
+            { en: "widely recognised / stand for", uk: "широко відомий / означати, розшифровуватися" },
+            { en: "nuclear disarmament", uk: "ядерне роззброєння" },
+            { en: "soar / evoke emotions", uk: "стрімко зростати / викликати емоції" },
+            { en: "be expelled from / behind bars", uk: "бути виключеним з / за ґратами" },
+            { en: "worth doing", uk: "вартий того, щоб зробити" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Humanitarian Aid & Peace Symbols)",
+                questions: [
+                    {
+                        q: "1. Doctors Without Borders was set _____ in 1971 by doctors and journalists in Paris.",
+                        options: ["on", "up", "off", "in"],
+                        correct: 1,
+                        explanation: "Set up — заснувати, створити організацію чи компанію."
+                    },
+                    {
+                        q: "2. People in war-torn regions often suffer terribly _____ curable diseases due to lack of medicine.",
+                        options: ["of", "with", "from", "by"],
+                        correct: 2,
+                        explanation: "Suffer from a disease — страждати від хвороби."
+                    },
+                    {
+                        q: "3. Today, thousands of volunteers provide victims of natural disasters _____ emergency medical care.",
+                        options: ["with", "for", "to", "of"],
+                        correct: 0,
+                        explanation: "Provide sb with sth — забезпечувати когось чимось."
+                    },
+                    {
+                        q: "4. Although it receives some grants, the foundation relies mainly on private _____.",
+                        options: ["sellers", "donors", "jurors", "figures"],
+                        correct: 1,
+                        explanation: "Private donors — приватні благодійники / жертводавці."
+                    },
+                    {
+                        q: "5. The peace emblem is one of the most _____ recognised symbols across the entire globe.",
+                        options: ["closely", "precisely", "widely", "apparently"],
+                        correct: 2,
+                        explanation: "Widely recognised — широко відомий, загальновизнаний."
+                    },
+                    {
+                        q: "6. In the original peace sign, the semaphore letters N and D _____ for 'nuclear disarmament'.",
+                        options: ["mean", "stand", "show", "sign"],
+                        correct: 1,
+                        explanation: "Stand for — означати, розшифровуватися як (про літери чи символи)."
+                    },
+                    {
+                        q: "7. Nelson Mandela was _____ from university for taking part in a student protest.",
+                        options: ["expelled", "banned", "charged", "accused"],
+                        correct: 0,
+                        explanation: "Be expelled from university / school — бути виключеним із навчального закладу."
+                    },
+                    {
+                        q: "8. Her lifelong dedication and humanitarian work are truly worth _____.",
+                        options: ["follow", "to follow", "followed", "following"],
+                        correct: 3,
+                        explanation: "Be worth + V-ing — бути вартим того, щоб зробити щось."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Linking Words",
+                questions: [
+                    {
+                        q: "9. Her lifelong _____ to helping refugees inspired thousands of young volunteers. [COMMIT]",
+                        options: ["committed", "commitment", "committing", "commit"],
+                        correct: 1,
+                        explanation: "Commitment to sth — відданість справі."
+                    },
+                    {
+                        q: "10. The peace symbol was designed for a march against nuclear _____. [ARM]",
+                        options: ["arming", "disarmament", "armed", "armament"],
+                        correct: 1,
+                        explanation: "Nuclear disarmament — ядерне роззброєння."
+                    },
+                    {
+                        q: "11. He won the Nobel Peace Prize and became a _____ elected president. [DEMOCRACY]",
+                        options: ["democratic", "democratically", "democrat", "democracy"],
+                        correct: 1,
+                        explanation: "Democratically elected — демократично обраний."
+                    },
+                    {
+                        q: "12. Doctors Without Borders sends _____ aid to regions hit by earthquakes. [HUMAN]",
+                        options: ["humanly", "humanitarian", "humanity", "humanist"],
+                        correct: 1,
+                        explanation: "Humanitarian aid — гуманітарна допомога."
+                    },
+                    {
+                        q: "13. The organisation runs special programmes in _____ to help disadvantaged children.",
+                        options: ["way", "order", "aim", "purpose"],
+                        correct: 1,
+                        explanation: "In order to + infinitive — для того щоб..."
+                    },
+                    {
+                        q: "14. _____ the charity receives some corporate funding, most donations come from individuals.",
+                        options: ["Despite", "Although", "However", "In spite"],
+                        correct: 1,
+                        explanation: "Although + підмет і присудок — хоча..."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [SET]: A group of doctors established the medical charity in 1971. → The medical charity _____ by a group of doctors in 1971.",
+                        options: ["was set up", "was set off", "was set out", "was set on"],
+                        correct: 0,
+                        explanation: "Set up — заснувати (у пасивному стані: was set up)."
+                    },
+                    {
+                        q: "16. Rewrite using [PROVIDES]: The organisation supplies poor communities with clean drinking water. → The organisation _____ clean drinking water.",
+                        options: ["provides poor communities with", "provides poor communities for", "provides clean water in", "provides to poor communities"],
+                        correct: 0,
+                        explanation: "Provide sb with sth — забезпечувати когось чимось."
+                    },
+                    {
+                        q: "17. Rewrite using [BARS]: He spent almost three decades in prison for fighting against inequality. → He spent almost three decades _____ for fighting against inequality.",
+                        options: ["behind bars", "under bars", "inside bars", "between bars"],
+                        correct: 0,
+                        explanation: "Behind bars — за ґратами, у в'язниці."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'MSF has won the Nobel Peace Prize in 1999 for its humanitarian work.'",
+                        options: ["won", "was winning", "wins", "had won"],
+                        correct: 0,
+                        explanation: "Із точним зазначенням часу в минулому (in 1999) вживається Past Simple (won)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Millions of people still suffer of curable diseases around the world.'",
+                        options: ["from", "with", "by", "for"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: suffer from a disease."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The charity was set off in 1971 to help victims of war and famine.'",
+                        options: ["up", "out", "in", "by"],
+                        correct: 0,
+                        explanation: "Set up — заснувати (set off — вирушити в дорогу)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5028,
+        unitNum: 7,
+        unitBadge: "UNIT 07 • WRITING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 07: Writing (Expressing Opinions, Forum Entries & Formal Letters)",
+        description: "20 questions • Max 11 pts (Formal vs. Informal Register, Workplace Equality, Forum Posts & Letters to Officials, pp. 116–117).",
+        vocab: [
+            { en: "be in favour of / be against", uk: "підтримувати (бути «за») / бути проти" },
+            { en: "appalled", uk: "обуреним, приголомшений (офіц.)" },
+            { en: "contribute / benefit from", uk: "робити внесок / отримати перевагу, вигоду" },
+            { en: "discriminate against", uk: "дискримінувати когось" },
+            { en: "workforce / beneficial", uk: "робоча сила, персонал / корисний, вигідний" },
+            { en: "introduce a fee / take a vote on", uk: "запровадити плату / провести голосування щодо" },
+            { en: "promotion prospects", uk: "перспективи кар'єрного зростання" },
+            { en: "childcare responsibilities", uk: "обов'язки по догляду за дітьми" },
+            { en: "eliminate a bus line / crucial factor", uk: "скасувати автобусний маршрут / вирішальний фактор" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Formal Letter on Workplace Equality)",
+                questions: [
+                    {
+                        q: "1. When I heard about your company's unequal pay policy on the news, I was truly _____.",
+                        options: ["eager", "appalled", "greedy", "pale"],
+                        correct: 1,
+                        explanation: "Appalled — офіційний відповідник до 'really angry' (обурений, приголомшений)."
+                    },
+                    {
+                        q: "2. It is wrong to claim that women _____ less to a modern business than men do.",
+                        options: ["contribute", "benefit", "eliminate", "introduce"],
+                        correct: 0,
+                        explanation: "Contribute to sth — робити важливий внесок у щось."
+                    },
+                    {
+                        q: "3. Both men and women must be offered equal pay and the same promotion _____.",
+                        options: ["terms", "prospects", "verdicts", "rates"],
+                        correct: 1,
+                        explanation: "Promotion prospects — перспективи кар'єрного зростання."
+                    },
+                    {
+                        q: "4. If all staff are treated fairly, your company will _____ from a highly motivated team.",
+                        options: ["suffer", "benefit", "depend", "result"],
+                        correct: 1,
+                        explanation: "Benefit from sth — отримати вигоду / перевагу від чогось."
+                    },
+                    {
+                        q: "5. Fair treatment leads to a committed and highly skilled _____.",
+                        options: ["electorate", "cabinet", "workforce", "jury"],
+                        correct: 2,
+                        explanation: "Workforce — працівники, персонал, робоча сила (офіц.)."
+                    },
+                    {
+                        q: "6. If you continue to _____ against female employees, you will lose talented people.",
+                        options: ["accuse", "suspect", "discriminate", "dissuade"],
+                        correct: 2,
+                        explanation: "Discriminate against sb — дискримінувати, несправедливо ставитися до когось."
+                    },
+                    {
+                        q: "7. Gender discrimination is never _____ for any business in the long run.",
+                        options: ["beneficial", "nasty", "tiny", "guilty"],
+                        correct: 0,
+                        explanation: "Beneficial — корисний, вигідний (офіц. відповідник до 'good')."
+                    },
+                    {
+                        q: "8. Equality at work is a _____ factor behind long-term business success.",
+                        options: ["brief", "crucial", "formal", "local"],
+                        correct: 1,
+                        explanation: "Crucial factor — вирішальний фактор."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. Gender _____ in the workplace is illegal in most countries. [DISCRIMINATE]",
+                        options: ["discriminating", "discrimination", "discriminatory", "discriminate"],
+                        correct: 1,
+                        explanation: "Discrimination — дискримінація."
+                    },
+                    {
+                        q: "10. The proposed _____ of the bus route caused protests across the town. [ELIMINATE]",
+                        options: ["eliminating", "elimination", "eliminated", "eliminate"],
+                        correct: 1,
+                        explanation: "Elimination — скасування, ліквідація."
+                    },
+                    {
+                        q: "11. Local residents are concerned about the _____ crime rate in the district. [RISE]",
+                        options: ["risen", "rising", "rise", "rose"],
+                        correct: 1,
+                        explanation: "Rising crime rate — зростання рівня злочинності."
+                    },
+                    {
+                        q: "12. Thank you for your time and _____ of this urgent matter. [CONSIDER]",
+                        options: ["considerable", "consideration", "considering", "considerate"],
+                        correct: 1,
+                        explanation: "Thank you for your consideration — стандартна формула ввічливості в офіційному листі."
+                    },
+                    {
+                        q: "13. The university council is planning to _____ a fee for borrowing library books.",
+                        options: ["make", "introduce", "put", "open"],
+                        correct: 1,
+                        explanation: "Introduce a fee — запровадити плату / збір."
+                    },
+                    {
+                        q: "14. After a long discussion, the students took a _____ on how to organise the protest.",
+                        options: ["choice", "vote", "poll", "decision"],
+                        correct: 1,
+                        explanation: "Take a vote on sth — провести голосування щодо чогось."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [APPALLED]: I was really angry when I heard about the unfair pay policy. → I _____ when I heard about the unfair pay policy.",
+                        options: ["was appalled", "was appalling", "had appalled", "got appalling"],
+                        correct: 0,
+                        explanation: "Be appalled — бути обуреним (офіційний стиль)."
+                    },
+                    {
+                        q: "16. Rewrite using [FAVOUR]: I support the plan to allow student representatives at the meeting. → I _____ the plan to allow student representatives at the meeting.",
+                        options: ["am in favour of", "am in favour for", "am on favour of", "am with favour to"],
+                        correct: 0,
+                        explanation: "Be in favour of sth — підтримувати щось (бути «за»)."
+                    },
+                    {
+                        q: "17. Rewrite using [CRUCIAL]: Equality at work is a very important factor behind a company's success. → Equality at work is a _____ a company's success.",
+                        options: ["crucial factor behind", "crucial factor of", "crucial factor for", "crucial factor at"],
+                        correct: 0,
+                        explanation: "A crucial factor behind sth — вирішальний фактор, що стоїть за успіхом."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'I am strongly in favour for introducing free public transport for students.'",
+                        options: ["of", "to", "with", "at"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: in favour of."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Companies can benefit of hiring people with diverse skills and backgrounds.'",
+                        options: ["from", "by", "with", "for"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: benefit from sth."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'In conclude, I would like to urge the mayor to reconsider this decision.'",
+                        options: ["conclusion", "concluding", "conclusive", "concluded"],
+                        correct: 0,
+                        explanation: "Підсумковий зворот у листі чи есе: In conclusion (або To conclude)."
+                    }
+                ]
+            }
+        ]
+    },
+    // ================= REVIEW 02 (UNITS 05–07 CONSOLIDATION) =================
+    {
+        id: 5029,
+        unitNum: 8,
+        unitBadge: "REVIEW 02 • UNITS 05–07",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Review 02: Consolidation (Rainforests, Disasters & Grammar)",
+        description: "20 questions • Max 11 pts (Amazonia Rainforest, Confusable Collocations, Typhoons, First Impressions & Transformations, pp. 120–123).",
+        vocab: [
+            { en: "indigenous people / medicinal properties", uk: "корінне населення / лікувальні властивості" },
+            { en: "have a cooling effect on / absorb heat", uk: "мати охолоджувальний вплив / поглинати тепло" },
+            { en: "deforestation / make way for / fertile land", uk: "вирубка лісів / звільнити місце / родюча земля" },
+            { en: "be better off doing sth / in the light of", uk: "краще зробити щось / у світлі, з огляду на" },
+            { en: "tell the difference / get over an illness", uk: "розрізнити / одужати від хвороби" },
+            { en: "see no point in doing sth / object to", uk: "не бачити сенсу / заперечувати проти" },
+            { en: "up-and-coming / carefree / self-centred", uk: "перспективний / безтурботний / егоцентричний" },
+            { en: "talk sb into doing sth / without hesitation", uk: "вмовити когось / без вагань" },
+            { en: "beyond recognition / nearest and dearest", uk: "до невпізнання / найрідніші та найближчі" },
+            { en: "dress a wound / dawn on sb", uk: "перев'язати рану / осяяти, дійти до свідомості" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Amazonia & Typhoon Narrative)",
+                questions: [
+                    {
+                        q: "1. The Amazon rainforest has a cooling _____ on the global climate because it absorbs heat from the sun.",
+                        options: ["result", "affect", "effect", "change"],
+                        correct: 2,
+                        explanation: "Have a cooling effect on sth — мати охолоджувальний вплив на щось (effect — іменник)."
+                    },
+                    {
+                        q: "2. Massive deforestation is carried out to make _____ for farmland, even though the soil is not fertile for long.",
+                        options: ["road", "place", "room", "way"],
+                        correct: 3,
+                        explanation: "Make way for sth — звільнити місце для чогось."
+                    },
+                    {
+                        q: "3. People would be much better _____ exploring and protecting the rainforest than cutting it down.",
+                        options: ["out", "up", "off", "over"],
+                        correct: 2,
+                        explanation: "Be better off doing sth — отримати більше користі / краще зробити щось."
+                    },
+                    {
+                        q: "4. Until a destructive typhoon struck, the narrator had been a _____ young writer who cared only about himself.",
+                        options: ["stunned", "carefree", "humid", "unethical"],
+                        correct: 1,
+                        explanation: "Carefree — безтурботний."
+                    },
+                    {
+                        q: "5. A doctor friend had talked him _____ visiting the Philippines, and he had agreed without hesitation.",
+                        options: ["into", "over", "out", "on"],
+                        correct: 0,
+                        explanation: "Talk sb into doing sth — вмовити когось щось зробити."
+                    },
+                    {
+                        q: "6. When the storm passed, the coastal town was damaged beyond _____.",
+                        options: ["belief", "recognition", "repair", "doubt"],
+                        correct: 1,
+                        explanation: "Damaged beyond recognition — зруйнований / змінений до невпізнання."
+                    },
+                    {
+                        q: "7. My friend took his shirt off and used it to _____ an injured girl's leg.",
+                        options: ["dress", "wear", "put", "cover"],
+                        correct: 0,
+                        explanation: "Dress a wound / leg — перев'язати рану / ногу."
+                    },
+                    {
+                        q: "8. Watching the rescue efforts, it finally _____ on the narrator how self-centred he had been.",
+                        options: ["hit", "fell", "came", "dawned"],
+                        correct: 3,
+                        explanation: "Dawn on sb — осяяти, раптом дійти до свідомості."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Confusable Collocations",
+                questions: [
+                    {
+                        q: "9. Many rainforest plants are studied for their unique _____ properties. [MEDICINE]",
+                        options: ["medical", "medicinal", "medically", "medication"],
+                        correct: 1,
+                        explanation: "Medicinal properties — лікувальні (цілющі) властивості рослин."
+                    },
+                    {
+                        q: "10. The typhoon had _____ effects on the coastal villages. [DISASTER]",
+                        options: ["disaster", "disastrous", "disastrously", "disasters"],
+                        correct: 1,
+                        explanation: "Disastrous — катастрофічний, руйнівний."
+                    },
+                    {
+                        q: "11. Employing someone solely on the basis of their looks is completely _____. [ETHICS]",
+                        options: ["ethical", "unethical", "ethically", "ethic"],
+                        correct: 1,
+                        explanation: "Unethical — неетичний."
+                    },
+                    {
+                        q: "12. Without any _____, the doctor ran forward to help the injured child. [HESITATE]",
+                        options: ["hesitating", "hesitation", "hesitant", "hesitated"],
+                        correct: 1,
+                        explanation: "Without hesitation — без вагань."
+                    },
+                    {
+                        q: "13. It's almost impossible to _____ the difference between these two identical twins.",
+                        options: ["say", "tell", "speak", "talk"],
+                        correct: 1,
+                        explanation: "Tell the difference — розрізнити, побачити різницю."
+                    },
+                    {
+                        q: "14. It took my grandmother several weeks to get _____ the flu last autumn.",
+                        options: ["out", "over", "off", "away"],
+                        correct: 1,
+                        explanation: "Get over an illness — одужати від хвороби."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [TIME]: I really should buy a new laptop because this one keeps freezing. → It's _____ a new laptop because this one keeps freezing.",
+                        options: ["high time I bought", "high time I buy", "high time to buying", "high time I have bought"],
+                        correct: 0,
+                        explanation: "Після виразу It's (high) time для теперішнього/майбутнього вживається Past Simple: It's high time I bought."
+                    },
+                    {
+                        q: "16. Rewrite using [FANCY]: I don't want to go out in this torrential rain tonight. → I _____ in this torrential rain tonight.",
+                        options: ["don't fancy going out", "don't fancy to go out", "don't fancy go out", "am not fancy going out"],
+                        correct: 0,
+                        explanation: "Not fancy + V-ing — не мати бажання робити щось."
+                    },
+                    {
+                        q: "17. Rewrite using [POINT]: Lying is useless because everyone will discover what happened. → There is _____ because everyone will discover what happened.",
+                        options: ["no point in lying", "no point to lie", "not point for lying", "no point of lie"],
+                        correct: 0,
+                        explanation: "There is no point (in) + V-ing — немає сенсу робити щось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'How do you call this traditional musical instrument in English?'",
+                        options: ["What", "Which", "Who", "Where"],
+                        correct: 0,
+                        explanation: "Запитання про назву предмета англійською: What do you call...?"
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'If I hadn't climbed that tree, I wouldn't fall down and hurt my arm.'",
+                        options: ["wouldn't have fallen", "didn't fall", "hadn't fallen", "won't fall"],
+                        correct: 0,
+                        explanation: "Third Conditional (нереальний наслідок у минулому): wouldn't have + V3."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'We always make our best during school competitions to get high marks.'",
+                        options: ["do", "take", "give", "try"],
+                        correct: 0,
+                        explanation: "Стійке словосполучення: do one's best (робити все можливе)."
+                    }
+                ]
+            }
+        ]
+    },
 ];
