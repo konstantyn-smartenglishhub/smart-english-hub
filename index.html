@@ -5710,6 +5710,7 @@ const [unitFoldersMap, setUnitFoldersMap] = useState({});
                                         ? "20 Questions • 11 pts"
                                         : ((test.level && test.level !== "All") ? test.level : null));
 const hasVocab = Array.isArray(test.vocab) && test.vocab.length > 0;
+                                const builtIn = Boolean((Array.isArray(test.questions) && test.questions.length > 0) || test.isStandard20 || (Array.isArray(test.sections) && test.sections.length > 0));
                                 return h("div", {
                                     key: test.id,
                                     className: `bg-white p-6 rounded-2xl border ${uStyle ? uStyle.border : "border-slate-200"} shadow-sm hover:shadow-md transition flex flex-col justify-between`
