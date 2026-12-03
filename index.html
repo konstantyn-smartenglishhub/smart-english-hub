@@ -5688,9 +5688,10 @@ const [unitFoldersMap, setUnitFoldersMap] = useState({});
                     ? h("div", { className: "text-center py-16 bg-white rounded-2xl border border-dashed border-slate-200 space-y-2" },
                         h("p", { className: "text-slate-600 font-semibold" }, "У цьому розділі поки немає доданих тестів або матеріалів."),
                         h("p", { className: "text-slate-400 text-sm" }, "Нові завдання з'являться тут за єдиним стандартом найближчим часом.")
-                    )
-                   : h("div", { className: "grid grid-cols-1 md:grid-cols-2 gap-6" },
-                        const UNIT_STYLES = {
+                  )
+                        : h("div", { className: "grid grid-cols-1 md:grid-cols-2 gap-6" },
+                            filteredTests.map((test) => {
+                                const UNIT_STYLES = {
                                     1: { badge: "text-indigo-700 bg-indigo-50 border-indigo-200", border: "border-indigo-200 border-l-4 border-l-indigo-500" },
                                     2: { badge: "text-emerald-700 bg-emerald-50 border-emerald-200", border: "border-emerald-200 border-l-4 border-l-emerald-500" },
                                     3: { badge: "text-purple-700 bg-purple-50 border-purple-200", border: "border-purple-200 border-l-4 border-l-purple-500" },
