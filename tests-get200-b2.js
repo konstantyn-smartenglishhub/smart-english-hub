@@ -3381,4 +3381,646 @@ window.GET200_B2_TESTS = [
             }
         ]
     },
+  // ================= UNIT 06 (THE NATURAL WORLD) =================
+    {
+        id: 5021,
+        unitNum: 6,
+        unitBadge: "UNIT 06 • VOCABULARY",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 06: Vocabulary (Weather, Animals, Environment & Disasters)",
+        description: "20 questions • Max 11 pts (Extreme Weather, Plants, Wildlife, Environmental Threats & Natural Disasters, pp. 88–91).",
+        vocab: [
+            { en: "thick fog / frost", uk: "густий туман / мороз, іній" },
+            { en: "torrential rain / scattered showers", uk: "злива / місцями короткочасні дощі" },
+            { en: "gale-force wind / light breeze", uk: "штормовий вітер / легкий вітерець" },
+            { en: "baking hot / bitterly cold", uk: "нестерпно спекотний / люто холодний" },
+            { en: "overcast sky / dry spell", uk: "похмуре небо / період сухої погоди" },
+            { en: "mow the lawn / trim hedges", uk: "косити газон / підстригати живопліт" },
+            { en: "sow seeds / pull up weeds", uk: "сіяти насіння / висмикувати бур'яни" },
+            { en: "bird of prey / mammal / amphibian", uk: "хижий птах / ссавець / земноводне" },
+            { en: "fly-tipping / landfill site", uk: "незаконне викидання сміття / сміттєзвалище" },
+            { en: "fossil fuels / melting ice caps", uk: "викопне паливо / танення льодовиків" },
+            { en: "put something down to", uk: "пояснювати щось чимось / списувати на" },
+            { en: "cut down on / run out of", uk: "скоротити споживання / вичерпати запаси" },
+            { en: "face up to / get involved in", uk: "усвідомити проблему / долучитися до" },
+            { en: "avalanche / landslide / blizzard", uk: "лавина / зсув ґрунту / хуртовина" },
+            { en: "drought / ash cloud / satellite", uk: "посуха / хмара попелу / супутник" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Weather, Wildlife & Environment)",
+                questions: [
+                    {
+                        q: "1. Several ancient oak trees were blown down in the _____ winds last night.",
+                        options: ["torrential", "gale-force", "baking", "overcast"],
+                        correct: 1,
+                        explanation: "Стійке словосполучення: gale-force winds (штормовий вітер)."
+                    },
+                    {
+                        q: "2. My father hates driving on the motorway at night when there is _____ fog.",
+                        options: ["thick", "heavy", "deep", "wide"],
+                        correct: 0,
+                        explanation: "Густий туман англійською — thick fog (або dense fog)."
+                    },
+                    {
+                        q: "3. Tomorrow morning we have to _____ the lawn and trim the hedges before the guests arrive.",
+                        options: ["sow", "dig", "mow", "pick"],
+                        correct: 2,
+                        explanation: "Mow the lawn — косити газон."
+                    },
+                    {
+                        q: "4. Eagles and owls are powerful birds of _____ with sharp claws and keen eyesight.",
+                        options: ["hunt", "chase", "catch", "prey"],
+                        correct: 3,
+                        explanation: "Bird of prey — хижий птах."
+                    },
+                    {
+                        q: "5. Our countryside is being ruined by illegal _____-tipping along quiet country lanes.",
+                        options: ["sky", "fly", "road", "land"],
+                        correct: 1,
+                        explanation: "Fly-tipping — незаконне викидання сміття в невідведених місцях."
+                    },
+                    {
+                        q: "6. Scientists put global warming _____ to rising industrial greenhouse gas emissions.",
+                        options: ["down", "off", "up", "out"],
+                        correct: 0,
+                        explanation: "Put sth down to sth — пояснювати щось певною причиною."
+                    },
+                    {
+                        q: "7. Humanity is using up oil and coal so rapidly that we will soon run _____ of them completely.",
+                        options: ["away", "off", "out", "over"],
+                        correct: 2,
+                        explanation: "Run out of — вичерпати запаси чогось."
+                    },
+                    {
+                        q: "8. Two skiers got lost on the mountain slope during a severe winter _____.",
+                        options: ["drought", "heatwave", "landslide", "blizzard"],
+                        correct: 3,
+                        explanation: "Blizzard — сильна снігова буря, хуртовина."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. It was _____ cold outside, so we put on thick coats, hats, and gloves. [BITTER]",
+                        options: ["bitter", "bitterly", "bitterness", "bittered"],
+                        correct: 1,
+                        explanation: "Прислівник bitterly: bitterly cold (люто холодний)."
+                    },
+                    {
+                        q: "10. Sudden _____ rain flooded the town streets in less than twenty minutes. [TORRENT]",
+                        options: ["torrentially", "torrential", "torrents", "torrented"],
+                        correct: 1,
+                        explanation: "Torrential rain — сильна злива."
+                    },
+                    {
+                        q: "11. Local volunteers are actively involved in wildlife _____ along the coast. [CONSERVE]",
+                        options: ["conservative", "conservation", "conserving", "conservatory"],
+                        correct: 1,
+                        explanation: "Wildlife conservation — охорона дикої природи."
+                    },
+                    {
+                        q: "12. A violent volcanic _____ forced thousands of villagers to evacuate. [ERUPT]",
+                        options: ["erupting", "eruption", "erupted", "eruptive"],
+                        correct: 1,
+                        explanation: "Volcanic eruption — виверження вулкана."
+                    },
+                    {
+                        q: "13. If there's lightning during a storm, never shelter _____ a tall tree.",
+                        options: ["below", "under", "behind", "into"],
+                        correct: 1,
+                        explanation: "Shelter under a tree — ховатися під деревом."
+                    },
+                    {
+                        q: "14. Come inside by the fire and warm _____ — you look completely frozen!",
+                        options: ["on", "up", "out", "over"],
+                        correct: 1,
+                        explanation: "Warm up — зігрітися."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [RID]: Throwing away household rubbish is harder now because dumps are full. → Getting _____ is harder now because landfill sites are full.",
+                        options: ["rid of household rubbish", "rid from household rubbish", "rid out household rubbish", "rid off household rubbish"],
+                        correct: 0,
+                        explanation: "Get rid of sth — позбутися / утилізувати щось."
+                    },
+                    {
+                        q: "16. Rewrite using [CUT]: We need to use much less electricity and water in our homes. → We need to _____ electricity and water in our homes.",
+                        options: ["cut down on", "cut off on", "cut out of", "cut away from"],
+                        correct: 0,
+                        explanation: "Cut down on sth — скоротити споживання чогось."
+                    },
+                    {
+                        q: "17. Rewrite using [SPEED]: Governments must make research into clean energy happen faster. → Governments must _____ into clean energy.",
+                        options: ["speed up research", "speed on research", "speed out research", "speed over research"],
+                        correct: 0,
+                        explanation: "Speed up — прискорити."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'What's the climate going to be like at the weekend for our picnic?'",
+                        options: ["weather", "forecast", "season", "temperature"],
+                        correct: 0,
+                        explanation: "Для опису погоди на конкретні дні чи вихідні вживається weather (climate — багаторічний клімат регіону)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Whales and dolphins are large sea fish that breathe air.'",
+                        options: ["mammals", "reptiles", "amphibians", "species"],
+                        correct: 0,
+                        explanation: "Кити й дельфіни — ссавці (mammals), а не риби."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The car was buried in the avalanche caused by days of heavy rain.'",
+                        options: ["landslide", "blizzard", "drought", "ash cloud"],
+                        correct: 0,
+                        explanation: "Зсув землі й каміння через сильні дощі — landslide (avalanche — снігова лавина)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5022,
+        unitNum: 6,
+        unitBadge: "UNIT 06 • READING & SPEAKING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 06: Reading & Speaking (Conservation, Fracking & Preferences)",
+        description: "20 questions • Max 11 pts (Climate Responsibility, Forestry, Fracking Controversies & Expressing Preferences, pp. 94–97).",
+        vocab: [
+            { en: "do damage to", uk: "завдавати шкоди" },
+            { en: "live with the consequences", uk: "жити з наслідками" },
+            { en: "do one's bit", uk: "робити свій посильний внесок" },
+            { en: "make a difference", uk: "змінити ситуацію на краще" },
+            { en: "be convinced", uk: "бути переконаним" },
+            { en: "leave litter behind", uk: "залишати сміття після себе" },
+            { en: "play an important role", uk: "відігравати важливу роль" },
+            { en: "indication / occur", uk: "ознака / відбуватися, траплятися" },
+            { en: "undeniable / controversial", uk: "беззаперечний / суперечливий" },
+            { en: "contaminated / toxic", uk: "забруднений / токсичний" },
+            { en: "converge on / go ahead with", uk: "з'їжджатися до / продовжувати (плани)" },
+            { en: "prefer X to Y / prefer X rather than Y", uk: "надавати перевагу X перед Y" },
+            { en: "not too keen on / absolutely detest", uk: "не дуже любити / терпіти не могти" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Environment, Forestry & Fracking)",
+                questions: [
+                    {
+                        q: "1. There is no doubt that human activity has _____ a lot of damage to our planet's ecosystems.",
+                        options: ["made", "done", "caused", "given"],
+                        correct: 1,
+                        explanation: "Стійке словосполучення: do damage to sth (завдавати шкоди)."
+                    },
+                    {
+                        q: "2. If we all _____ our bit — by cycling and recycling waste — we can still make a real difference.",
+                        options: ["make", "play", "take", "do"],
+                        correct: 3,
+                        explanation: "Do one's bit — робити свій посильний внесок у спільну справу."
+                    },
+                    {
+                        q: "3. Tourists who leave _____ behind after picnics harm forest animals and spoil the scenery.",
+                        options: ["waste", "litter", "dust", "dirt"],
+                        correct: 1,
+                        explanation: "Leave litter behind — залишати сміття після себе (litter — незлічуваний іменник)."
+                    },
+                    {
+                        q: "4. Foresters play a vital _____ in spotting early indications of tree disease.",
+                        options: ["job", "part", "role", "task"],
+                        correct: 2,
+                        explanation: "Play a vital / important role in sth — відігравати важливу роль у чомусь."
+                    },
+                    {
+                        q: "5. Hydraulic fracturing remains a highly _____ method of extracting underground natural gas.",
+                        options: ["controversial", "arguable", "debated", "disputed"],
+                        correct: 0,
+                        explanation: "Controversial — суперечливий, дискусійний."
+                    },
+                    {
+                        q: "6. Local residents feared that underground water supplies had become _____ with toxic chemicals.",
+                        options: ["infected", "dirty", "contaminated", "diseased"],
+                        correct: 2,
+                        explanation: "Contaminated — забруднений хімічними чи токсичними речовинами."
+                    },
+                    {
+                        q: "7. Hundreds of environmental protesters converged _____ the drilling site to block construction.",
+                        options: ["on", "in", "at", "for"],
+                        correct: 0,
+                        explanation: "Converge on a place — з'їжджатися, сходитися з різних боків в одне місце."
+                    },
+                    {
+                        q: "8. After the full-scale protest, the energy company decided not to go _____ with its drilling plans.",
+                        options: ["forward", "on", "over", "ahead"],
+                        correct: 3,
+                        explanation: "Go ahead with sth — приступати до здійснення / продовжувати план."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Speaking Preferences",
+                questions: [
+                    {
+                        q: "9. That the climate is warming rapidly is an _____ scientific fact. [DENY]",
+                        options: ["deniable", "undeniable", "denying", "denied"],
+                        correct: 1,
+                        explanation: "Undeniable — беззаперечний, незаперечний."
+                    },
+                    {
+                        q: "10. A sudden drop in bird numbers is an early _____ of environmental trouble. [INDICATE]",
+                        options: ["indicative", "indication", "indicating", "indicated"],
+                        correct: 1,
+                        explanation: "Indication — ознака, симптом."
+                    },
+                    {
+                        q: "11. Bring _____ shopping bags to the supermarket instead of buying plastic ones. [USE]",
+                        options: ["used", "reusable", "useless", "using"],
+                        correct: 1,
+                        explanation: "Reusable — багаторазового використання."
+                    },
+                    {
+                        q: "12. People often fail to show _____ for clean air until it becomes polluted. [APPRECIATE]",
+                        options: ["appreciative", "appreciation", "appreciating", "appreciated"],
+                        correct: 1,
+                        explanation: "Show appreciation for sth — виявляти вдячність / цінувати щось."
+                    },
+                    {
+                        q: "13. I'm not too _____ on humid tropical weather because I hate feeling sticky.",
+                        options: ["at", "in", "on", "for"],
+                        correct: 2,
+                        explanation: "Not too keen on sth — не дуже любити щось."
+                    },
+                    {
+                        q: "14. I prefer visiting warm countries _____ than freezing ones during winter.",
+                        options: ["instead", "more", "rather", "better"],
+                        correct: 2,
+                        explanation: "Prefer doing X rather than Y — надавати перевагу X перед Y."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [RATHER]: I like mountain holidays more than seaside holidays. → I'd _____ than at the seaside.",
+                        options: ["rather go on holiday in the mountains", "rather going on holiday in the mountains", "rather to go on holiday in the mountains", "rather went on holiday in the mountains"],
+                        correct: 0,
+                        explanation: "Після конструкції I'd rather вживається інфінітив без частки to: I'd rather go..."
+                    },
+                    {
+                        q: "16. Rewrite using [UP]: If I could decide, we would have mild spring weather all year round. → If it _____, we would have mild spring weather all year round.",
+                        options: ["was up to me", "was up for me", "was up on me", "was up with me"],
+                        correct: 0,
+                        explanation: "If it was / were up to me — якби це залежало від мене."
+                    },
+                    {
+                        q: "17. Rewrite using [DETEST]: I really hate it when it rains heavily and the wind blows hard. → I _____ when it's pouring down with rain.",
+                        options: ["absolutely detest it", "absolutely detest to", "absolutely detest of", "absolutely detest for"],
+                        correct: 0,
+                        explanation: "Absolutely detest it when... — терпіти не могти, коли..."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'I prefer winter rather to summer because I love skiing in the mountains.'",
+                        options: ["to", "than", "from", "over"],
+                        correct: 0,
+                        explanation: "З іменниками вживається конструкція prefer X to Y (prefer winter to summer)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'She is convincing that stricter environmental laws are the only way to save wildlife.'",
+                        options: ["convinced", "convince", "convincingly", "conviction"],
+                        correct: 0,
+                        explanation: "Be convinced that... — бути переконаним у чомусь."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'People should take old furniture to a special rubbish collecting point.'",
+                        options: ["collection", "collector", "collected", "collect"],
+                        correct: 0,
+                        explanation: "Стійкий термін: rubbish collection point (пункт збору відходів)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5023,
+        unitNum: 6,
+        unitBadge: "UNIT 06 • USE OF ENGLISH",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 06: Use of English (Mini-Dialogues, Komodo Dragon & Secretary Bird)",
+        description: "20 questions • Max 11 pts (Functional Mini-Dialogues, Causative 'Have' & Word Formation on Wildlife, pp. 98–99).",
+        vocab: [
+            { en: "within walking distance", uk: "у пішій доступності" },
+            { en: "in two minds", uk: "вагатися / не визначитися" },
+            { en: "How come? / I've no clue.", uk: "Як так вийшло? / Поняття не маю." },
+            { en: "I'd rather not.", uk: "Я б краще утримався." },
+            { en: "What a pity! / You poor thing!", uk: "Яка шкода! / Бідолашний!" },
+            { en: "Anytime!", uk: "Залюбки! / Будь-коли!" },
+            { en: "inhabit / thrive", uk: "населяти / процвітати" },
+            { en: "in length / in height", uk: "у довжину / у висоту" },
+            { en: "resemble / derive from", uk: "бути схожим на / походити від" },
+            { en: "prey on / mate for life", uk: "полювати на / створювати пару на все життя" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Mini-Dialogues & Wildlife Texts)",
+                questions: [
+                    {
+                        q: "1. X: Would you like to go on an African safari? — Y: _____! It's my biggest dream too.",
+                        options: ["Anytime", "Never", "Hardly", "Seldom"],
+                        correct: 0,
+                        explanation: "Anytime! — розмовна реакція згоди й ентузіазму («Залюбки!»)."
+                    },
+                    {
+                        q: "2. X: My cat died yesterday. — Y: _____! You must be heartbroken.",
+                        options: ["What a ridiculous idea", "You poor thing", "How come", "I've no clue"],
+                        correct: 1,
+                        explanation: "You poor thing! — висловлення щирого співчуття."
+                    },
+                    {
+                        q: "3. X: You won two free tickets to the wildlife park! — Y: _____ come? — X: Through a school raffle!",
+                        options: ["What", "Why", "How", "Where"],
+                        correct: 2,
+                        explanation: "How come? — розмовний синонім «Why? / Як так вийшло?»."
+                    },
+                    {
+                        q: "4. We don't need to take a bus because the botanical garden is _____ walking distance.",
+                        options: ["inside", "within", "near", "under"],
+                        correct: 1,
+                        explanation: "Within walking distance — у пішій доступності."
+                    },
+                    {
+                        q: "5. The secretary bird's curved beak closely _____ that of a hawk, so people often confuse them.",
+                        options: ["looks", "resembles", "matches", "copies"],
+                        correct: 1,
+                        explanation: "Resemble sb / sth — бути схожим на когось / щось (без прийменника)."
+                    },
+                    {
+                        q: "6. Its unusual name _____ from the long quill pens that office clerks used to tuck behind their ears.",
+                        options: ["comes", "starts", "derives", "brings"],
+                        correct: 2,
+                        explanation: "Derive from sth — походити від чогось."
+                    },
+                    {
+                        q: "7. Secretary birds walk across African grasslands and _____ on snakes, rodents, and large insects.",
+                        options: ["prey", "eat", "hunt", "catch"],
+                        correct: 0,
+                        explanation: "Prey on — полювати на здобич."
+                    },
+                    {
+                        q: "8. Remarkably, these birds _____ for life and share all the duties of raising their chicks.",
+                        options: ["pair", "marry", "couple", "mate"],
+                        correct: 3,
+                        explanation: "Mate for life — створювати пару на все життя (про тварин і птахів)."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. The Komodo dragon is the largest _____ lizard on Earth. [LIFE]",
+                        options: ["alive", "living", "lively", "lived"],
+                        correct: 1,
+                        explanation: "Перед іменником (lizard) вживається прикметник living (живий, існуючий)."
+                    },
+                    {
+                        q: "10. An adult Komodo dragon can reach three metres in _____ and weigh 135 kg. [LONG]",
+                        options: ["long", "length", "lengthen", "longer"],
+                        correct: 1,
+                        explanation: "In length — у довжину."
+                    },
+                    {
+                        q: "11. Snakes and other birds' eggs are two favourite _____ of the secretary bird. [DELICATE]",
+                        options: ["delicately", "delicacies", "delicate", "delicacy"],
+                        correct: 1,
+                        explanation: "Delicacies — делікатеси, улюблені ласощі."
+                    },
+                    {
+                        q: "12. Both male and female birds share _____ responsibilities like incubating eggs. [PARENT]",
+                        options: ["parent", "parental", "parenting", "parents"],
+                        correct: 1,
+                        explanation: "Parental responsibilities — батьківські обов'язки."
+                    },
+                    {
+                        q: "13. A secretary bird stands over a metre in _____, making it easy to spot in the savannah.",
+                        options: ["tall", "height", "high", "size"],
+                        correct: 1,
+                        explanation: "In height — у висоту."
+                    },
+                    {
+                        q: "14. X: Have you got your dog vaccinated yet? — Y: Not yet, I need to _____ it done this week.",
+                        options: ["make", "have", "do", "take"],
+                        correct: 1,
+                        explanation: "Каузативна конструкція: have / get something done (зробити щеплення тварині у ветеринара)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [CLUE]: I honestly have no idea whose aggressive dogs those are. → I've _____ whose aggressive dogs those are.",
+                        options: ["no clue", "not clue", "any clue", "none clue"],
+                        correct: 0,
+                        explanation: "I've no clue — поняття не маю."
+                    },
+                    {
+                        q: "16. Rewrite using [MINDS]: I haven't decided yet whether keeping animals in zoos is ethical. → I'm _____ about whether keeping animals in zoos is ethical.",
+                        options: ["in two minds", "on two minds", "at two minds", "with two minds"],
+                        correct: 0,
+                        explanation: "Be in two minds about sth — вагатися, не визначитися."
+                    },
+                    {
+                        q: "17. Rewrite using [HAVE]: A vet must vaccinate my dog again before we travel abroad. → I need to _____ again before we travel abroad.",
+                        options: ["have my dog vaccinated", "have vaccinated my dog", "have my dog vaccinate", "having my dog vaccinated"],
+                        correct: 0,
+                        explanation: "Causative form: have + object + V3 (have my dog vaccinated)."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'X: Would you like to hold this harmless snake? — Y: I'd rather don't.'",
+                        options: ["not", "no", "didn't", "wouldn't"],
+                        correct: 0,
+                        explanation: "Заперечна коротка відповідь з I'd rather: I'd rather not."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'X: I've got a new puppy! — Y: How is it like? — X: Cute and playful!'",
+                        options: ["What", "Which", "Who", "Where"],
+                        correct: 0,
+                        explanation: "Запитання про зовнішність чи характер: What is it like? (Яке воно?)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'X: I need to vaccinate my cat tomorrow. — Y: So am I! Let's go together.'",
+                        options: ["do", "have", "can", "will"],
+                        correct: 0,
+                        explanation: "Для погодження з теперішнім часом (need) використовується допоміжне дієслово do: So do I!"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5024,
+        unitNum: 6,
+        unitBadge: "UNIT 06 • WRITING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 06: Writing (Countryside Letter & Opinion Article on Green Parks)",
+        description: "20 questions • Max 11 pts (Informal Letter Phrases, Environmental Protests, Green Spaces & Flood Protection, pp. 100–101).",
+        vocab: [
+            { en: "open countryside / peaceful", uk: "відкрита сільська місцевість / спокійний" },
+            { en: "cope with the situation", uk: "впоратися із ситуацією" },
+            { en: "raise money for a charity", uk: "збирати кошти на благодійність" },
+            { en: "shopping facilities", uk: "торговельна інфраструктура / магазини" },
+            { en: "proposed construction work", uk: "заплановане будівництво" },
+            { en: "demonstration / banners", uk: "демонстрація / транспаранти" },
+            { en: "vital for wildlife", uk: "життєво важливий для дикої природи" },
+            { en: "buy up land / put a stop to", uk: "скуповувати землю / покласти край" },
+            { en: "sign an online petition", uk: "підписати онлайн-петицію" },
+            { en: "lack of flood protection", uk: "відсутність захисту від повеней" },
+            { en: "excessive use of plastic bags", uk: "надмірне використання пластикових пакетів" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Opinion Article: Save Our Park!)",
+                questions: [
+                    {
+                        q: "1. Last Saturday, hundreds of local residents joined a peaceful _____ against building a supermarket on our park.",
+                        options: ["quarrel", "demonstration", "argument", "riot"],
+                        correct: 1,
+                        explanation: "Peaceful demonstration — мирна демонстрація / акція протесту."
+                    },
+                    {
+                        q: "2. Protesters carried colourful _____ reading 'Save Our Park!' and listened to environmental speeches.",
+                        options: ["flags", "banners", "curtains", "sheets"],
+                        correct: 1,
+                        explanation: "Carry banners — нести транспаранти / плакати на демонстрації."
+                    },
+                    {
+                        q: "3. Green spaces in towns are healthy for residents and _____ for urban wildlife.",
+                        options: ["vital", "alive", "mortal", "main"],
+                        correct: 0,
+                        explanation: "Vital for sb / sth — життєво важливий для когось / чогось."
+                    },
+                    {
+                        q: "4. While we all appreciate good shopping _____, we do not need another superstore in a green area.",
+                        options: ["facilities", "factories", "buildings", "places"],
+                        correct: 0,
+                        explanation: "Shopping facilities — торговельна інфраструктура / магазини."
+                    },
+                    {
+                        q: "5. Large retail chains are buying _____ too much green land, and it is time to put a stop to it.",
+                        options: ["off", "out", "in", "up"],
+                        correct: 3,
+                        explanation: "Buy up land — масово скуповувати землю."
+                    },
+                    {
+                        q: "6. Please show your support for protecting local nature and _____ the online petition today!",
+                        options: ["write", "mark", "sign", "subscribe"],
+                        correct: 2,
+                        explanation: "Sign a petition — підписати петицію."
+                    },
+                    {
+                        q: "7. Local families are pulling together to _____ with the damage caused by the recent storm.",
+                        options: ["cope", "manage", "solve", "handle"],
+                        correct: 0,
+                        explanation: "Cope with a situation / damage — впоратися із ситуацією / наслідками."
+                    },
+                    {
+                        q: "8. Local inhabitants blamed the council for the _____ of proper flood protection along the river.",
+                        options: ["short", "miss", "lack", "loss"],
+                        correct: 2,
+                        explanation: "Lack of sth — відсутність або нестача чогось."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. Protesters strongly opposed the _____ construction of a motorway through the valley. [PROPOSE]",
+                        options: ["proposing", "proposed", "proposal", "propose"],
+                        correct: 1,
+                        explanation: "Proposed construction — заплановане будівництво."
+                    },
+                    {
+                        q: "10. The _____ use of single-use plastic bags harms marine ecosystems. [EXCEED]",
+                        options: ["exceeding", "excessive", "excess", "excessively"],
+                        correct: 1,
+                        explanation: "Excessive use — надмірне використання."
+                    },
+                    {
+                        q: "11. Residents demanded stronger flood _____ before the autumn rainy season. [PROTECT]",
+                        options: ["protective", "protection", "protecting", "protected"],
+                        correct: 1,
+                        explanation: "Flood protection — захист від повеней."
+                    },
+                    {
+                        q: "12. The council promised to take immediate _____ to reduce city traffic congestion. [MEASURE]",
+                        options: ["measuring", "measures", "measured", "measure"],
+                        correct: 1,
+                        explanation: "Take measures — вжити заходів."
+                    },
+                    {
+                        q: "13. Tom's cottage is surrounded by lovely _____ countryside far from city noise.",
+                        options: ["wide", "open", "free", "clear"],
+                        correct: 1,
+                        explanation: "Open countryside — відкрита сільська місцевість."
+                    },
+                    {
+                        q: "15. Citizens must stand together and put a _____ to unnecessary deforestation in our town.",
+                        options: ["halt", "break", "stop", "finish"],
+                        correct: 2,
+                        explanation: "Put a stop to sth — покласти край чомусь."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [STOP]: We must immediately end the destruction of our town's green parks. → We must immediately _____ the destruction of our town's green parks.",
+                        options: ["put a stop to", "put a stop on", "put a stop for", "put a stop at"],
+                        correct: 0,
+                        explanation: "Put a stop to sth — покласти край чомусь."
+                    },
+                    {
+                        q: "16. Rewrite using [BUYING]: Large supermarkets are purchasing too much land in our neighbourhood. → Large supermarkets are _____ too much land in our neighbourhood.",
+                        options: ["buying up", "buying out", "buying off", "buying in"],
+                        correct: 0,
+                        explanation: "Buy up — скуповувати."
+                    },
+                    {
+                        q: "17. Rewrite using [LACK]: People said the council was responsible because there were no flood barriers. → People blamed the council for the _____ flood protection.",
+                        options: ["lack of", "lack in", "lack on", "lack for"],
+                        correct: 0,
+                        explanation: "Lack of sth — відсутність чогось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Over five thousand residents have subscribed the online petition so far.'",
+                        options: ["signed", "written", "marked", "joined"],
+                        correct: 0,
+                        explanation: "Підписати петицію англійською — sign a petition (subscribe — підписатися на розсилку чи журнал)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Our school organised a charity concert to rise money for a local wildlife shelter.'",
+                        options: ["raise", "lift", "grow", "arise"],
+                        correct: 0,
+                        explanation: "Збирати кошти — raise money (перехідне дієслово)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Green parks are vital of children's health and urban wildlife.'",
+                        options: ["for", "at", "in", "with"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: vital for sb / sth."
+                    }
+                ]
+            }
+        ]
+    },
 ];
