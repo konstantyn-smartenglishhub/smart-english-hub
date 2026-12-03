@@ -1414,4 +1414,661 @@ window.GET200_B2_TESTS = [
             }
         ]
     },
+  // ================= UNIT 03 (SPORT) =================
+    {
+        id: 5009,
+        unitNum: 3,
+        unitBadge: "UNIT 03 • VOCABULARY",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 03: Vocabulary (Types of Sport, Venues, Equipment & Match Results)",
+        description: "20 questions • Max 11 pts (Extreme Sports, Venues & Gear, Match Results & Sports Commentaries, pp. 36–39).",
+        vocab: [
+            { en: "archery", uk: "стрільба з лука" },
+            { en: "whitewater rafting", uk: "рафтинг (сплав по гірській річці)" },
+            { en: "zorbing", uk: "зорбінг" },
+            { en: "pitch", uk: "футбольне / регбійне поле" },
+            { en: "court", uk: "корт (тенісний, баскетбольний)" },
+            { en: "rink", uk: "ковзанка" },
+            { en: "goggles", uk: "захисні / плавальні окуляри" },
+            { en: "wetsuit", uk: "гідрокостюм" },
+            { en: "oar", uk: "весло" },
+            { en: "runner-up", uk: "призер (друге місце)" },
+            { en: "photo finish", uk: "фотофініш" },
+            { en: "hat trick", uk: "хет-трик (три голи одного гравця)" },
+            { en: "double fault", uk: "подвійна помилка (у тенісі)" },
+            { en: "defending champion", uk: "чинний чемпіон" },
+            { en: "narrow the gap", uk: "скоротити відставання" },
+            { en: "retain a title", uk: "захистити / утримати титул" },
+            { en: "neck and neck", uk: "ніздря в ніздрю, нарівні" },
+            { en: "endorse a product", uk: "рекламувати товар (бути обличчям бренду)" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Sports, Gear & Championships)",
+                questions: [
+                    {
+                        q: "1. On the first day of our mountain camp, we decided to _____ whitewater rafting on a fast river.",
+                        options: ["play", "do", "go", "make"],
+                        correct: 2,
+                        explanation: "З видами спорту на -ing (rafting, canoeing, skydiving) вживається дієслово go."
+                    },
+                    {
+                        q: "2. Before getting into the boat, our instructor told us to put on a thick rubber _____ and a safety helmet.",
+                        options: ["tracksuit", "wetsuit", "swimsuit", "uniform"],
+                        correct: 1,
+                        explanation: "Wetsuit — гідрокостюм для захисту від холодної води."
+                    },
+                    {
+                        q: "3. In the evening, we played tennis on an outdoor _____ until sunset.",
+                        options: ["pitch", "rink", "track", "court"],
+                        correct: 3,
+                        explanation: "Тенісний або баскетбольний майданчик називається court (на відміну від футбольного поля — pitch)."
+                    },
+                    {
+                        q: "4. Over thirty thousand _____ were cheering along the riverbank during the final lap.",
+                        options: ["audience", "viewers", "spectators", "witnesses"],
+                        correct: 2,
+                        explanation: "Глядачі на стадіоні чи відкритих змаганнях — spectators (audience — у театрі/залі)."
+                    },
+                    {
+                        q: "5. The British boat and the _____ champions from France were neck and neck near the finish.",
+                        options: ["defending", "protecting", "keeping", "guarding"],
+                        correct: 0,
+                        explanation: "Defending champion — чинний чемпіон, який захищає свій титул."
+                    },
+                    {
+                        q: "6. Determined to _____ their title for the second year running, the French rowers increased their pace.",
+                        options: ["remain", "hold", "retain", "stay"],
+                        correct: 2,
+                        explanation: "Retain a title — захистити / втримати чемпіонський титул."
+                    },
+                    {
+                        q: "7. The British crew sprinted desperately to _____ the gap in the final 200 metres.",
+                        options: ["shorten", "narrow", "lower", "tighten"],
+                        correct: 1,
+                        explanation: "Стійке сполучення: narrow the gap (скоротити відставання)."
+                    },
+                    {
+                        q: "8. They crossed the line half a length behind and had to settle for the silver medal as _____.",
+                        options: ["runners-up", "finalists", "losers", "substitutes"],
+                        correct: 0,
+                        explanation: "Runner-up — спортсмен або команда, яка посіла друге місце."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. Heavy _____ requires tremendous upper-body strength and discipline. [WEIGHT]",
+                        options: ["weightlift", "weightlifting", "weightlifter", "weighty"],
+                        correct: 1,
+                        explanation: "Weightlifting — важка атлетика."
+                    },
+                    {
+                        q: "10. Having won her semi-final heat, Elena _____ for the national finals. [QUALIFY]",
+                        options: ["qualification", "qualified", "qualifier", "qualifying"],
+                        correct: 1,
+                        explanation: "Qualify for — кваліфікуватися на змагання (Past Simple: qualified)."
+                    },
+                    {
+                        q: "11. The swimmer set a new _____ best in the 200-metre freestyle. [PERSON]",
+                        options: ["personality", "personally", "personal", "person"],
+                        correct: 2,
+                        explanation: "Personal best — особистий рекорд спортсмена."
+                    },
+                    {
+                        q: "12. If a team finishes bottom of the table, it is _____ to a lower division. [RELEGATE]",
+                        options: ["relegated", "relegation", "relegating", "relegate"],
+                        correct: 0,
+                        explanation: "Be relegated to a lower league/division — вилетіти в нижчу лігу."
+                    },
+                    {
+                        q: "13. After winning an Olympic gold medal, the young boxer decided to _____ professional.",
+                        options: ["turn", "go", "get", "make"],
+                        correct: 1,
+                        explanation: "Стійкий вираз: go professional (перейти у професійний спорт)."
+                    },
+                    {
+                        q: "14. The sprinter was disqualified after making a _____ start in the 100-metre final.",
+                        options: ["wrong", "bad", "false", "fake"],
+                        correct: 2,
+                        explanation: "False start — фальстарт (передчасний старт)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [DREW]: Both teams finished the match with two goals each. → One team _____ the other 2–2.",
+                        options: ["drew with", "drew against", "drew to", "drew by"],
+                        correct: 0,
+                        explanation: "Draw with sb — зіграти внічию з кимось (Past Simple: drew with)."
+                    },
+                    {
+                        q: "16. Rewrite using [RUNNING]: The French team won the European trophy last year and this year as well. → The French team won the trophy _____.",
+                        options: ["for the second year running", "in the second year running", "for a second running year", "on the second year running"],
+                        correct: 0,
+                        explanation: "Ідіома: for the second year running (другий рік поспіль)."
+                    },
+                    {
+                        q: "17. Rewrite using [ENDORSE]: Famous athletes earn millions when they advertise sportswear brands. → Famous athletes earn millions when they _____.",
+                        options: ["endorse sportswear brands", "endorse on sportswear brands", "endorse for sportswear brands", "endorse with sportswear brands"],
+                        correct: 0,
+                        explanation: "Endorse a product / brand — рекламувати товар або бренд."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Make sure you wear a warm tracksuit when going whitewater rafting in cold rivers.'",
+                        options: ["wetsuit", "swimsuit", "raincoat", "uniform"],
+                        correct: 0,
+                        explanation: "Для рафтингу в холодній воді одягають гідрокостюм — wetsuit."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Our striker made three goals to achieve an incredible hat trick.'",
+                        options: ["scored", "did", "hit", "won"],
+                        correct: 0,
+                        explanation: "Забивати голи — score goals."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The two leading boats are head and head just fifty metres from the finish line.'",
+                        options: ["neck and neck", "side and side", "nose and nose", "eye and eye"],
+                        correct: 0,
+                        explanation: "Ідіома: neck and neck (йти ніздря в ніздрю, нарівні)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5010,
+        unitNum: 3,
+        unitBadge: "UNIT 03 • READING & SPEAKING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 03: Reading & Speaking (Fitness, Rivalry & Photo Description)",
+        description: "20 questions • Max 11 pts (Attitude to Sport, Leisure Facilities, Sibling Rivalry & Describing Photographs, pp. 42–45).",
+        vocab: [
+            { en: "be into something", uk: "захоплюватися чимось" },
+            { en: "put on weight", uk: "набрати вагу" },
+            { en: "keep fit", uk: "підтримувати фізичну форму" },
+            { en: "be lost without", uk: "не уявляти життя без чогось" },
+            { en: "pour with rain", uk: "лити як з відра (про дощ)" },
+            { en: "cope with", uk: "впоратися з (навантаженням, потоком)" },
+            { en: "make a big difference", uk: "суттєво змінити на краще" },
+            { en: "be worth the wait", uk: "бути вартим очікування" },
+            { en: "gruelling", uk: "виснажливий, надзвичайно важкий" },
+            { en: "excel (at / in)", uk: "відзначатися, досягати видатних успіхів" },
+            { en: "friction", uk: "тертя, конфлікти, напруженість" },
+            { en: "push someone to the limits", uk: "змушувати викладатися на повну" },
+            { en: "keep one's word", uk: "дотримати слова (обіцянки)" },
+            { en: "for the duration of", uk: "протягом усього часу (матчу/події)" },
+            { en: "countless", uk: "незліченний, безліч" },
+            { en: "in the foreground", uk: "на передньому плані" },
+            { en: "give the impression of", uk: "справляти враження" },
+            { en: "work out", uk: "тренуватися (в залі)" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Healthy Lifestyle & Sports Siblings)",
+                questions: [
+                    {
+                        q: "1. Two years ago, I wasn't really _____ sports at all and spent most of my free time playing video games.",
+                        options: ["onto", "into", "about", "over"],
+                        correct: 1,
+                        explanation: "Be into something — захоплюватися чимось."
+                    },
+                    {
+                        q: "2. Construction of the complex took nearly two years, but the modern Olympic pool was definitely _____ the wait.",
+                        options: ["deserving", "valuable", "worth", "good"],
+                        correct: 2,
+                        explanation: "Be worth the wait — бути вартим очікування."
+                    },
+                    {
+                        q: "3. Even when it is pouring _____ rain outside, the indoor hall can easily cope with hundreds of visitors.",
+                        options: ["of", "by", "from", "with"],
+                        correct: 3,
+                        explanation: "Стійке сполучення: pour with rain (лити як з відра)."
+                    },
+                    {
+                        q: "4. Alistair and Jonathan Brownlee specialise in the Olympic triathlon, which ends with a _____ ten-kilometre run.",
+                        options: ["gruelling", "gentle", "relaxing", "effortless"],
+                        correct: 0,
+                        explanation: "Gruelling — виснажливий, надзвичайно важкий."
+                    },
+                    {
+                        q: "5. Being close in age and ability _____ fierce competition between the two brothers.",
+                        options: ["burned", "lit", "fuelled", "fired"],
+                        correct: 2,
+                        explanation: "Fuel fierce competition — підживлювати запеклу конкуренцію."
+                    },
+                    {
+                        q: "6. Instead of causing _____ in the family, their rivalry actually helped them push each other to their limits.",
+                        options: ["fraction", "friction", "fracture", "fusion"],
+                        correct: 1,
+                        explanation: "Friction — тертя, напруженість у стосунках."
+                    },
+                    {
+                        q: "7. Both athletes _____ in endurance events and have won countless international medals.",
+                        options: ["succeed", "excel", "achieve", "master"],
+                        correct: 1,
+                        explanation: "Excel in / at sth — досягати видатних успіхів у чомусь."
+                    },
+                    {
+                        q: "8. The Williams sisters put their close family bond aside for the _____ of each match.",
+                        options: ["duration", "period", "interval", "span"],
+                        correct: 0,
+                        explanation: "For the duration of — протягом усього часу тривання матчу чи події."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Photo Description Phrases",
+                questions: [
+                    {
+                        q: "9. Doctors encourage young people to lead an active, _____ lifestyle. [HEALTH]",
+                        options: ["healthful", "healthy", "healthily", "health"],
+                        correct: 1,
+                        explanation: "Lead a healthy lifestyle — вести здоровий спосіб життя."
+                    },
+                    {
+                        q: "10. The Williams sisters have won _____ trophies together in doubles. [COUNT]",
+                        options: ["uncounted", "counting", "countless", "counter"],
+                        correct: 2,
+                        explanation: "Countless — незліченний, безліч."
+                    },
+                    {
+                        q: "11. Her sheer _____ helped her recover from injury and win gold. [DETERMINE]",
+                        options: ["determined", "determination", "determining", "determinant"],
+                        correct: 1,
+                        explanation: "Determination — рішучість, цілеспрямованість."
+                    },
+                    {
+                        q: "12. Winning major titles takes years of hard work and strong _____. [CONVINCE]",
+                        options: ["convincing", "convinced", "conviction", "convince"],
+                        correct: 2,
+                        explanation: "Conviction — непохитна впевненість, переконаність."
+                    },
+                    {
+                        q: "13. In the _____, I can see a man working out in the gym while other people are stretching behind him.",
+                        options: ["frontground", "foreground", "forefront", "background"],
+                        correct: 1,
+                        explanation: "In the foreground — на передньому плані фотографії."
+                    },
+                    {
+                        q: "14. Judging _____ her broad smile, she is thrilled with her silver medal.",
+                        options: ["from", "with", "by", "on"],
+                        correct: 2,
+                        explanation: "Вставна фраза для опису фото: Judging by... (судячи з...)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [LOST]: I couldn't imagine my life without playing basketball every weekend. → I _____ playing basketball every weekend.",
+                        options: ["would be lost without", "would be lost of", "am lost of", "will lost without"],
+                        correct: 0,
+                        explanation: "Be lost without sth — не уявляти життя без чогось."
+                    },
+                    {
+                        q: "16. Rewrite using [DIFFERENCE]: Opening a local gym has greatly improved life for people in our town. → Opening a local gym has _____ to people in our town.",
+                        options: ["made a big difference", "done a big difference", "had a big difference", "given a big difference"],
+                        correct: 0,
+                        explanation: "Make a big difference — суттєво змінити ситуацію на краще."
+                    },
+                    {
+                        q: "17. Rewrite using [WORD]: The Klitschko brothers did what they promised their mother and never fought each other. → The Klitschko brothers _____ to their mother.",
+                        options: ["kept their word", "held their word", "saved their word", "carried their word"],
+                        correct: 0,
+                        explanation: "Keep one's word — дотримати слова / обіцянки."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'The new car park can easily cope up with large numbers of visitors.'",
+                        options: ["cope with", "cope by", "cope on", "cope at"],
+                        correct: 0,
+                        explanation: "Після дієслова cope вживається лише прийменник with (без up)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'He looks like if he goes to the gym every single day.'",
+                        options: ["as if", "such as", "like as", "so if"],
+                        correct: 0,
+                        explanation: "Конструкція порівняння: look as if / as though (виглядати так, ніби)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'I've taken on some weight recently, so I've started running every morning.'",
+                        options: ["put on", "got on", "added on", "made on"],
+                        correct: 0,
+                        explanation: "Put on weight — набрати вагу."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5011,
+        unitNum: 3,
+        unitBadge: "UNIT 03 • USE OF ENGLISH",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 03: Use of English (Collocations, Phrasal Verbs & Transformations)",
+        description: "20 questions • Max 11 pts (Collocations with make/take/do/give, Phrasal Verbs & Sentence Transformations, pp. 46–47).",
+        vocab: [
+            { en: "make a decision / progress", uk: "прийняти рішення / досягти прогресу" },
+            { en: "make the most of", uk: "використати на повну" },
+            { en: "take place / part", uk: "відбуватися / брати участь" },
+            { en: "take pride in", uk: "пишатися чимось" },
+            { en: "take something seriously", uk: "ставитися до чогось серйозно" },
+            { en: "do your best", uk: "зробити все можливе" },
+            { en: "give someone a hand", uk: "допомогти комусь" },
+            { en: "what it takes", uk: "те, що потрібно (необхідні якості)" },
+            { en: "carry on (doing)", uk: "продовжувати (щось робити)" },
+            { en: "put up with", uk: "миритися з, терпіти" },
+            { en: "get down to", uk: "взятися за (роботу, тренування)" },
+            { en: "cheer on", uk: "підбадьорювати, вболівати за" },
+            { en: "turn down", uk: "відхилити (запит, пропозицію)" },
+            { en: "look up to", uk: "поважати, брати приклад з" },
+            { en: "stand out (from)", uk: "виділятися (з-поміж інших)" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Chess Boxing & Collocations)",
+                questions: [
+                    {
+                        q: "1. Inspired by a French comic book, Dutch artist Iepe Rubingh _____ a decision to organise the first chess boxing match.",
+                        options: ["did", "made", "gave", "took"],
+                        correct: 1,
+                        explanation: "Стійке словосполучення: make a decision (прийняти рішення)."
+                    },
+                    {
+                        q: "2. Since 2003, chess boxing events have _____ place in major cities from Berlin to Calcutta.",
+                        options: ["made", "had", "taken", "done"],
+                        correct: 2,
+                        explanation: "Take place — відбуватися, проходити (про подію)."
+                    },
+                    {
+                        q: "3. Competitors _____ great pride in possessing both physical strength and intellectual skill.",
+                        options: ["make", "take", "give", "have"],
+                        correct: 1,
+                        explanation: "Take pride in sth — пишатися чимось."
+                    },
+                    {
+                        q: "4. To reach the top, athletes must _____ up with exhausting daily training schedules.",
+                        options: ["get", "go", "put", "come"],
+                        correct: 2,
+                        explanation: "Фразове дієслово put up with — терпіти, миритися з чимось складним."
+                    },
+                    {
+                        q: "5. Elite athletes must _____ on practising even when they feel tired or discouraged.",
+                        options: ["carry", "keep", "hold", "stay"],
+                        correct: 0,
+                        explanation: "Carry on + V-ing — продовжувати щось робити."
+                    },
+                    {
+                        q: "6. Few fans truly understand what it _____ to switch from heavy punching to calm strategic thinking.",
+                        options: ["needs", "makes", "requires", "takes"],
+                        correct: 3,
+                        explanation: "Ідіома: what it takes — необхідні якості, зусилля та характер для успіху."
+                    },
+                    {
+                        q: "7. During matches, spectators loudly _____ on their favourites from the stands.",
+                        options: ["cheer", "shout", "call", "cry"],
+                        correct: 0,
+                        explanation: "Фразове дієслово cheer on — підбадьорювати, вболівати за когось."
+                    },
+                    {
+                        q: "8. Although some traditional federations initially _____ down requests to recognise the sport, its popularity continues to grow.",
+                        options: ["put", "turned", "gave", "took"],
+                        correct: 1,
+                        explanation: "Turn down — відхилити прохання, пропозицію або заявку."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Grammar Structures",
+                questions: [
+                    {
+                        q: "9. Several companies refused his request for financial _____. [SPONSOR]",
+                        options: ["sponsoring", "sponsorship", "sponsored", "sponsor"],
+                        correct: 1,
+                        explanation: "Financial sponsorship — фінансове спонсорство."
+                    },
+                    {
+                        q: "10. He has made remarkable _____ in his swimming technique this year. [PROGRESSIVE]",
+                        options: ["progression", "progress", "progressively", "progressed"],
+                        correct: 1,
+                        explanation: "Make progress — досягти прогресу (незлічуваний іменник)."
+                    },
+                    {
+                        q: "11. Chess boxing requires both physical endurance and mental _____. [STRONG]",
+                        options: ["strengthen", "strongly", "strength", "strongness"],
+                        correct: 2,
+                        explanation: "Mental strength — сила духу / розумова витривалість."
+                    },
+                    {
+                        q: "12. His _____ to train every morning impressed the national coach. [WILLING]",
+                        options: ["willingness", "willingly", "will", "willed"],
+                        correct: 0,
+                        explanation: "Willingness — готовність, бажання щось робити."
+                    },
+                    {
+                        q: "13. After a short warm-up, the coach told the players to get _____ to serious practice.",
+                        options: ["up", "down", "on", "off"],
+                        correct: 1,
+                        explanation: "Get down to sth — серйозно взятися за роботу чи тренування."
+                    },
+                    {
+                        q: "14. Her extraordinary speed and agility make her stand _____ from all the other runners.",
+                        options: ["up", "by", "out", "over"],
+                        correct: 2,
+                        explanation: "Stand out from — виділятися з-поміж інших."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [TURNED]: Several companies refused his request for financial support. → Several companies _____ his request for financial support.",
+                        options: ["turned down", "turned off", "turned out", "turned away"],
+                        correct: 0,
+                        explanation: "Turn down — відхилити запит або пропозицію."
+                    },
+                    {
+                        q: "16. Rewrite using [TIME]: People ought to realise that professional sport requires huge effort. → It's _____ that professional sport requires huge effort.",
+                        options: ["time people realised", "time people realise", "time for people realising", "time people have realised"],
+                        correct: 0,
+                        explanation: "Після конструкції It's (high) time + підмет вживається Past Simple (realised)."
+                    },
+                    {
+                        q: "17. Rewrite using [TOOK]: She started playing tennis seriously when she was five years old. → She _____ when she was five years old.",
+                        options: ["took up tennis", "took on tennis", "took in tennis", "took over tennis"],
+                        correct: 0,
+                        explanation: "Take up a sport / hobby — почати займатися новим видом спорту."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Locals in Gloucestershire take the annual cheese-rolling race very serious.'",
+                        options: ["seriously", "seriousness", "in serious", "with serious"],
+                        correct: 0,
+                        explanation: "Після дієслова take потрібен прислівник: take something seriously."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'We should do the most of the sunny weather and play tennis outdoors today.'",
+                        options: ["make", "take", "get", "have"],
+                        correct: 0,
+                        explanation: "Стійка ідіома: make the most of sth (використати щось максимально ефективно)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Professional athletes have to put up to a harsh daily training routine.'",
+                        options: ["with", "for", "at", "by"],
+                        correct: 0,
+                        explanation: "Фразове дієслово: put up with (миритися з чимось)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5012,
+        unitNum: 3,
+        unitBadge: "UNIT 03 • WRITING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 03: Writing (Sports Camps, Competitive Sport Essays & Live Coverage)",
+        description: "20 questions • Max 11 pts (Informal Letter about Sports Camps, For/Against Essay on School Competitions & Live Coverage, pp. 48–49).",
+        vocab: [
+            { en: "sports camp", uk: "спортивний табір" },
+            { en: "paddle", uk: "веслувати (байдарковим веслом)" },
+            { en: "challenging route", uk: "складний маршрут" },
+            { en: "membership", uk: "членство (в клубі)" },
+            { en: "whereabouts", uk: "місцезнаходження" },
+            { en: "competitive sport", uk: "змагальний спорт" },
+            { en: "as regards", uk: "щодо, стосовно" },
+            { en: "final vote", uk: "підсумкове голосування" },
+            { en: "humiliated and ashamed", uk: "принижений і засоромлений" },
+            { en: "turn someone off sport", uk: "відбити бажання займатися спортом" },
+            { en: "encourage vs. force", uk: "заохочувати проти змушувати" },
+            { en: "live coverage", uk: "пряма трансляція" },
+            { en: "biased commentary", uk: "упереджений коментар" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Debate on Competitive Sport at School)",
+                questions: [
+                    {
+                        q: "1. Last week, our English class held a lively debate on _____ sport in schools.",
+                        options: ["competing", "competitive", "competition", "competitor"],
+                        correct: 1,
+                        explanation: "Competitive sport — змагальний спорт."
+                    },
+                    {
+                        q: "2. Many students argued against mandatory tournaments, especially as _____ young children under ten.",
+                        options: ["regards", "regarding", "concerns", "respects"],
+                        correct: 0,
+                        explanation: "Вставний зворот есе: as regards (щодо, стосовно)."
+                    },
+                    {
+                        q: "3. Losing publicly in front of classmates can make less athletic pupils feel _____ and ashamed.",
+                        options: ["proud", "thrilled", "humiliated", "relieved"],
+                        correct: 2,
+                        explanation: "Humiliated and ashamed — принижений і засоромлений."
+                    },
+                    {
+                        q: "4. Putting too much pressure on beginners might _____ them off physical exercise for the rest of their lives.",
+                        options: ["put", "take", "get", "turn"],
+                        correct: 3,
+                        explanation: "Turn sb off sport — відбити в когось інтерес до спорту."
+                    },
+                    {
+                        q: "5. The _____ vote at the end of the lesson showed that the vast majority of the class agreed with this view.",
+                        options: ["last", "ending", "final", "closing"],
+                        correct: 2,
+                        explanation: "Final vote — підсумкове голосування."
+                    },
+                    {
+                        q: "6. Instead of _____ children to compete, teachers should guide them gently.",
+                        options: ["making", "forcing", "letting", "having"],
+                        correct: 1,
+                        explanation: "Модель керування: force sb to do sth (змушувати когось щось робити)."
+                    },
+                    {
+                        q: "7. Teachers should _____ young people to participate voluntarily in games and sports.",
+                        options: ["encourage", "prevent", "forbid", "avoid"],
+                        correct: 0,
+                        explanation: "Encourage sb to do sth — заохочувати, підтримувати."
+                    },
+                    {
+                        q: "8. Voluntary participation helps young people lead a _____ lifestyle in adulthood.",
+                        options: ["wealthier", "healthier", "heavier", "busier"],
+                        correct: 1,
+                        explanation: "Lead a healthy / healthier lifestyle — вести здоровий спосіб життя."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Sports Camp Vocabulary",
+                questions: [
+                    {
+                        q: "9. Mountain river routes are much more _____ than calm lakes. [CHALLENGE]",
+                        options: ["challenged", "challenging", "challenge", "challenger"],
+                        correct: 1,
+                        explanation: "Challenging route — складний маршрут, що випробовує навички."
+                    },
+                    {
+                        q: "10. I have just renewed my annual _____ at the local sports club. [MEMBER]",
+                        options: ["membership", "member", "membering", "members"],
+                        correct: 0,
+                        explanation: "Club membership — членство у спортивному клубі."
+                    },
+                    {
+                        q: "11. Children should be given _____ rather than forced to compete. [ENCOURAGE]",
+                        options: ["encouraging", "encouraged", "encouragement", "courage"],
+                        correct: 2,
+                        explanation: "Encouragement — заохочення, підтримка."
+                    },
+                    {
+                        q: "12. Fans criticised the _____ commentary during the championship final. [BIAS]",
+                        options: ["biasing", "biased", "bias", "unbias"],
+                        correct: 1,
+                        explanation: "Biased commentary — упереджений коментар."
+                    },
+                    {
+                        q: "13. Last night I watched live _____ of the European Swimming Championships on TV.",
+                        options: ["cover", "coverage", "covering", "broadcasting"],
+                        correct: 1,
+                        explanation: "Live coverage — пряма теле- або радіотрансляція події."
+                    },
+                    {
+                        q: "14. Let me tell you about the _____ of our new fitness club near the town centre.",
+                        options: ["whereabouts", "wherever", "whereas", "whereby"],
+                        correct: 0,
+                        explanation: "Whereabouts — точне місцезнаходження."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [OFF]: Forcing children to enter competitions may make them stop liking sport. → Forcing children to enter competitions may _____ sport.",
+                        options: ["turn them off", "turn them out", "turn them away", "turn them down"],
+                        correct: 0,
+                        explanation: "Turn sb off sth — відбити бажання чи інтерес до чогось."
+                    },
+                    {
+                        q: "16. Rewrite using [REGARDS]: Many students disagreed, especially concerning young children. → Many students disagreed, especially _____ young children.",
+                        options: ["as regards", "as regarding", "in regards", "for regards"],
+                        correct: 0,
+                        explanation: "As regards — щодо, стосовно."
+                    },
+                    {
+                        q: "17. Rewrite using [COVERAGE]: We watched the athletics championship on television as it was happening. → We watched _____ the athletics championship on television.",
+                        options: ["live coverage of", "living coverage of", "live coverage for", "alive coverage of"],
+                        correct: 0,
+                        explanation: "Live coverage of sth — пряма трансляція чогось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'On the first day of the canoeing camp, I couldn't row very long with my double paddle.'",
+                        options: ["paddle", "sail", "steer", "swim"],
+                        correct: 0,
+                        explanation: "Веслувати на байдарці чи каное — paddle (row — на академічному човні з кочетами)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Children should be encouraged entering school competitions voluntarily.'",
+                        options: ["to enter", "for entering", "enter", "entered"],
+                        correct: 0,
+                        explanation: "Після encourage вживається інфінітив з часткою to: encourage sb to do sth."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'We organised a class discussion, and the last vote was quite surprising.'",
+                        options: ["final", "ending", "latest", "closing"],
+                        correct: 0,
+                        explanation: "Стійке сполучення: final vote (підсумкове голосування)."
+                    }
+                ]
+            }
+        ]
+    },
 ];
