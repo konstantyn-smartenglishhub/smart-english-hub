@@ -5761,5 +5761,782 @@ window.GET200_B2_TESTS = [
                 ]
             }
         ]
-    }
+    },
+  // ================= GRAMMAR MODULES 01–05 (PP. 140–147) =================
+    {
+        id: 5036,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 01 • PP. 140–141",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 01: Adjectives & Adverbs",
+        description: "20 questions • Max 11 pts (Degrees of Comparison, Flat Adverbs, Modifiers, So/Such, Too/Enough & Exclamations, pp. 140–141).",
+        vocab: [
+            { en: "adj. + noun / verb + adv. (-ly)", uk: "прикметники описують іменники; прислівники — дієслова" },
+            { en: "hard / fast / late / early", uk: "прислівники без -ly (harder, faster, later, earlier)" },
+            { en: "much / a lot / far vs. a bit / slightly", uk: "підсилення вищого ступеня порівняння" },
+            { en: "as + base adj./adv. + as", uk: "порівняння однакових якостей (без -er/more)" },
+            { en: "so + adj./adv. | such + (a/an) + adj. + noun", uk: "so — перед прикметником/прислівником; such — перед іменником" },
+            { en: "too + adj./adv. | adj./adv. + enough", uk: "too стоїть перед словом; enough — після прикметника/прислівника" },
+            { en: "What + (a/an) + adj. + noun! | How + adj./adv.!", uk: "окличні речення: What перед іменником, How перед прикметником/прислівником" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. That was _____ difficult test that I only got three questions right.",
+                        options: ["so", "such a", "too", "how"],
+                        correct: 1,
+                        explanation: "Перед злічуваним іменником в однині з прикметником (difficult test) вживаємо such a."
+                    },
+                    {
+                        q: "2. She speaks English very _____ because she lived in London for five years.",
+                        options: ["good", "well", "better", "best"],
+                        correct: 1,
+                        explanation: "Для опису дії дієслова (speaks) потрібен прислівник well (не прикметник good)."
+                    },
+                    {
+                        q: "3. Today's weather is _____ colder than yesterday — put on your winter coat!",
+                        options: ["far", "very", "such", "so"],
+                        correct: 0,
+                        explanation: "Вищий ступінь порівняння (colder) підсилюється словами far, much або a lot (не very)."
+                    },
+                    {
+                        q: "4. I didn't realise _____ expensive it is to rent a flat in the city centre.",
+                        options: ["what", "such", "how", "so"],
+                        correct: 2,
+                        explanation: "Перед прикметником без іменника (expensive) вживаємо how."
+                    },
+                    {
+                        q: "5. My new laptop isn't _____ heavy as my old one, so it's easier to carry.",
+                        options: ["so", "as", "more", "than"],
+                        correct: 1,
+                        explanation: "Конструкція порівняння: not as + базова форма прикметника + as."
+                    },
+                    {
+                        q: "6. He didn't run _____ to catch the last train home.",
+                        options: ["enough fast", "too fast", "fast enough", "so fast"],
+                        correct: 2,
+                        explanation: "Слово enough стоїть ПІСЛЯ прикметника або прислівника (fast enough)."
+                    },
+                    {
+                        q: "7. The snow arrived much _____ than the weather forecasts had predicted.",
+                        options: ["early", "earlier", "earliest", "more early"],
+                        correct: 1,
+                        explanation: "Flat adverb early утворює вищий ступінь за допомогою суфікса -er: earlier."
+                    },
+                    {
+                        q: "8. Yesterday, a car crashed into a wall because the driver was _____ using his mobile phone!",
+                        options: ["illegal", "illegally", "more illegal", "illegality"],
+                        correct: 1,
+                        explanation: "Для характеристики дії (was using) потрібен прислівник illegally."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Grammar Cloze",
+                questions: [
+                    {
+                        q: "9. Fortunately, nobody was _____ injured in the car accident. [SERIOUS]",
+                        options: ["serious", "seriously", "seriousness", "more serious"],
+                        correct: 1,
+                        explanation: "Прислівник seriously описує дієприкметник injured."
+                    },
+                    {
+                        q: "10. This is the _____ storyline the writers have ever created. [CLEVER]",
+                        options: ["cleverer", "cleverest", "most cleverest", "cleverly"],
+                        correct: 1,
+                        explanation: "Двоскладовий прикметник clever утворює найвищий ступінь через -est: the cleverest."
+                    },
+                    {
+                        q: "11. In England, schools usually start _____ later than in Ukraine. [SLIGHT]",
+                        options: ["slight", "slightly", "slightest", "slightness"],
+                        correct: 1,
+                        explanation: "Незначну різницю у вищому ступені передає прислівник slightly (трохи)."
+                    },
+                    {
+                        q: "12. That was the _____ meal I have ever eaten in a restaurant! [BAD]",
+                        options: ["worse", "worst", "baddest", "most bad"],
+                        correct: 1,
+                        explanation: "Виняток: bad — worse — the worst."
+                    },
+                    {
+                        q: "13. We had _____ little time left before boarding that we had to run to Gate 14.",
+                        options: ["such", "such a", "so", "too"],
+                        correct: 2,
+                        explanation: "Зі словами little / much / many / few вживається so (so little time)."
+                    },
+                    {
+                        q: "14. She works much _____ than anyone else in the office, often staying until 8 pm.",
+                        options: ["hard", "hardly", "harder", "more hard"],
+                        correct: 2,
+                        explanation: "Hardly означає «ледве»; прислівник «наполегливо» у вищому ступені — harder."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [AS]: My old phone was much more expensive than this one. → This phone wasn't _____ my old one.",
+                        options: ["as expensive as", "so more expensive as", "as more expensive than", "expensive as"],
+                        correct: 0,
+                        explanation: "Заперечне порівняння: wasn't as expensive as."
+                    },
+                    {
+                        q: "16. Rewrite using [SUCH]: The test was so difficult that almost nobody passed it. → It was _____ that almost nobody passed it.",
+                        options: ["such a difficult test", "such difficult test", "so a difficult test", "such difficult a test"],
+                        correct: 0,
+                        explanation: "Such + a + прикметник + злічуваний іменник в однині: such a difficult test."
+                    },
+                    {
+                        q: "17. Rewrite using [ENOUGH]: He is too young to watch that horror film at the cinema. → He isn't _____ that horror film at the cinema.",
+                        options: ["old enough to watch", "enough old to watch", "old enough watching", "too old to watch"],
+                        correct: 0,
+                        explanation: "Трансформація too + прикметник → not + антонім + enough + to V1."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'It was so an annoying delay that we missed our connecting flight.'",
+                        options: ["such", "how", "too", "very"],
+                        correct: 0,
+                        explanation: "Перед артиклем та іменником (an annoying delay) ставимо such, а не so."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'My suitcase is much more heavier than yours because of all the books.'",
+                        options: ["heavier", "most heavier", "heavy", "more heavy"],
+                        correct: 0,
+                        explanation: "Подвійний вищий ступінь (more heavier) є помилкою; правильно — heavier."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'How a wonderful surprise to see you here in London!'",
+                        options: ["What", "Such", "So", "Which"],
+                        correct: 0,
+                        explanation: "В окличних реченнях перед артиклем та іменником (a wonderful surprise) вживається What."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5037,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 02 • PP. 142–143",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 02: Pronouns & Determiners",
+        description: "20 questions • Max 11 pts (Possessive, Reflexive vs. Each Other, Indefinite Pronouns & Both/Neither/None/Each/Every, pp. 142–143).",
+        vocab: [
+            { en: "my/your/her + noun | mine/yours/hers (no noun)", uk: "присвійні прикметники vs. абсолютні присвійні займенники" },
+            { en: "myself, herself, themselves vs. each other", uk: "зворотна дія (на себе) vs. взаємна дія (один одному)" },
+            { en: "some- / any- / no- / every- + singular verb", uk: "everyone/nobody/everything узгоджуються з дієсловом в однині" },
+            { en: "no- (only ONE negative in a clause)", uk: "I saw nobody (НЕ didn't see nobody)" },
+            { en: "each of + plural noun | every + singular noun", uk: "each виділяє кожного окремо; every узагальнює" },
+            { en: "another (+ sg.) | other (+ pl.) | the other (2nd of 2)", uk: "ще один / інші / другий із двох" },
+            { en: "both/neither/either (of 2) | all/none (of 3+)", uk: "кількісні визначники для двох vs. для трьох і більше" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. I found this mobile phone in the classroom — is it _____?",
+                        options: ["your", "yours", "you", "yourself"],
+                        correct: 1,
+                        explanation: "Без іменника після нього вживається абсолютний присвійний займенник yours."
+                    },
+                    {
+                        q: "2. My best friend and I always help _____ with difficult homework.",
+                        options: ["ourselves", "each other", "themselves", "us"],
+                        correct: 1,
+                        explanation: "Взаємна дія між двома людьми передається через each other (один одному)."
+                    },
+                    {
+                        q: "3. _____ of the students in our class had to give a three-minute presentation.",
+                        options: ["Every", "Each", "All", "Both"],
+                        correct: 1,
+                        explanation: "Перед прийменником of (of the students) вживається Each, а не Every."
+                    },
+                    {
+                        q: "4. Everything _____ perfectly organised for our arrival at the hotel.",
+                        options: ["was", "were", "are", "have been"],
+                        correct: 0,
+                        explanation: "Займенник Everything завжди вимагає дієслова в однині: was."
+                    },
+                    {
+                        q: "5. I've got two brothers: one lives in Kyiv, and _____ lives in Lviv.",
+                        options: ["another", "other", "the other", "others"],
+                        correct: 2,
+                        explanation: "Другий із двох конкретних об'єктів позначається як the other."
+                    },
+                    {
+                        q: "6. _____ my mum nor my dad enjoys spicy food.",
+                        options: ["Either", "Neither", "Both", "None"],
+                        correct: 1,
+                        explanation: "Парний сполучник заперечення: neither ... nor (ні ... ні)."
+                    },
+                    {
+                        q: "7. Last weekend I went to a football match with my friend and we enjoyed _____ enormously!",
+                        options: ["us", "ourselves", "each other", "our"],
+                        correct: 1,
+                        explanation: "Стійкий зворотний вираз: enjoy oneself (добре провести час)."
+                    },
+                    {
+                        q: "8. The players behaved _____ very well — they didn't argue with the referee.",
+                        options: ["them", "themselves", "theirs", "each other"],
+                        correct: 1,
+                        explanation: "Behave oneself — поводитися чемно / належним чином."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Grammar Cloze",
+                questions: [
+                    {
+                        q: "9. That blue backpack belongs to Anna — it's definitely _____. [SHE]",
+                        options: ["her", "hers", "herself", "she"],
+                        correct: 1,
+                        explanation: "Самостійний присвійний займенник без іменника: hers."
+                    },
+                    {
+                        q: "10. No one helped him fix the bicycle; he repaired it all by _____. [HE]",
+                        options: ["him", "his", "himself", "he"],
+                        correct: 2,
+                        explanation: "All by himself — абсолютно самостійно, без сторонньої допомоги."
+                    },
+                    {
+                        q: "11. Have you spoken to _____ about the change in the timetable? [ANY]",
+                        options: ["someone", "anyone", "no one", "everyone"],
+                        correct: 1,
+                        explanation: "У питальному реченні зазвичай вживається anyone / anybody."
+                    },
+                    {
+                        q: "12. _____ in the room went completely silent when the headteacher entered. [EVERY]",
+                        options: ["Anyone", "Someone", "Everyone", "No one"],
+                        correct: 2,
+                        explanation: "Everyone / Everybody — усі присутні."
+                    },
+                    {
+                        q: "13. We've visited London three times, so next summer we're going to _____ city.",
+                        options: ["other", "another", "others", "the others"],
+                        correct: 1,
+                        explanation: "Перед злічуваним іменником в однині (city) у значенні «інше/ще одне» ставимо another."
+                    },
+                    {
+                        q: "14. I have three cousins, and _____ of them lives in Ukraine — they all live abroad.",
+                        options: ["neither", "none", "either", "both"],
+                        correct: 1,
+                        explanation: "Для трьох і більше осіб (three cousins) у запереченні використовується none (не neither)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [HERSELF]: Nobody helped Sarah design her website; she created it alone. → Sarah created her website _____.",
+                        options: ["all by herself", "by her own", "with herself", "to herself"],
+                        correct: 0,
+                        explanation: "Синонім до alone — (all) by herself."
+                    },
+                    {
+                        q: "16. Rewrite using [NEITHER]: Both Tom and Alex failed to pass the driving test. → _____ passed the driving test.",
+                        options: ["Neither Tom nor Alex", "Neither Tom or Alex", "None of Tom and Alex", "Neither of Tom and Alex"],
+                        correct: 0,
+                        explanation: "Neither Tom nor Alex — ні Том, ні Алекс."
+                    },
+                    {
+                        q: "17. Rewrite using [NOBODY]: I didn't see anybody I knew at the conference yesterday. → I _____ I knew at the conference yesterday.",
+                        options: ["saw nobody", "didn't see nobody", "saw not nobody", "haven't seen nobody"],
+                        correct: 0,
+                        explanation: "В англійському реченні можливе лише одне заперечення: saw nobody."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Everyone in our class were excited about the upcoming school trip.'",
+                        options: ["was", "are", "have been", "be"],
+                        correct: 0,
+                        explanation: "Everyone узгоджується з дієсловом в однині: was."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Dan and Steven looked at themselves in surprise when they heard the news.'",
+                        options: ["each other", "them", "their", "yourselves"],
+                        correct: 0,
+                        explanation: "Вони подивилися один на одного (взаємна дія): each other."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Every of the guests brought some snacks and drinks to the party.'",
+                        options: ["Each", "All", "Both", "Every one"],
+                        correct: 0,
+                        explanation: "Перед of the + noun у множині вживається Each (Each of the guests)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5038,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 03 • P. 144",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 03: Prepositional Phrases",
+        description: "20 questions • Max 11 pts (Dependent Verb Prepositions, Arrive In vs. At, and Time Prepositions At/In/On/During, p. 144).",
+        vocab: [
+            { en: "agree with / cope with / belong to / invite sb to", uk: "погоджуватися з / впоратися з / належати / запросити на" },
+            { en: "apologise to sb for / ask sb for / prepare for / thank sb for", uk: "вибачитися перед... за / попросити про / готуватися до / подякувати за" },
+            { en: "suffer from / hear from / choose from / consist of", uk: "страждати на / отримати звістку від / обирати з / складатися з" },
+            { en: "depend on / work on / laugh at / warn sb against", uk: "залежати від / працювати над / сміятися з / застерегти від" },
+            { en: "arrive in + city/country | arrive at + building/station/event", uk: "arrive in (місто/країна) vs. arrive at (конкретне місце/подія)" },
+            { en: "at 5.30 / at night / at the weekend / at present", uk: "at — точний час, ніч, вихідні, теперішній момент" },
+            { en: "in the morning / in March / in summer / in 2024", uk: "in — частини дня (крім night), місяці, пори року, роки" },
+            { en: "on Sunday / on Friday morning / on 1st June", uk: "on — дні тижня та конкретні календарні дати" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. I haven't heard _____ my cousin in Canada since last Christmas.",
+                        options: ["of", "from", "about", "by"],
+                        correct: 1,
+                        explanation: "Hear from sb — отримати лист, дзвінок чи звістку від когось."
+                    },
+                    {
+                        q: "2. The final price of the holiday will depend _____ the type of hotel you choose.",
+                        options: ["from", "of", "on", "at"],
+                        correct: 2,
+                        explanation: "Depend on sth — залежати від чогось."
+                    },
+                    {
+                        q: "3. Our flight arrived _____ Paris two hours late because of heavy fog.",
+                        options: ["in", "at", "to", "on"],
+                        correct: 0,
+                        explanation: "З містами та країнами (Paris) вживаємо arrive in."
+                    },
+                    {
+                        q: "4. Nobody is allowed to use their mobile phones _____ the performance.",
+                        options: ["on", "at", "during", "in"],
+                        correct: 2,
+                        explanation: "During + іменник-подія (the performance) — під час вистави."
+                    },
+                    {
+                        q: "5. My brother suffers _____ severe headaches whenever he studies too late.",
+                        options: ["with", "from", "of", "by"],
+                        correct: 1,
+                        explanation: "Suffer from (an illness/headaches) — страждати від хвороби."
+                    },
+                    {
+                        q: "6. We are going to visit our grandparents _____ Sunday morning.",
+                        options: ["in", "at", "on", "during"],
+                        correct: 2,
+                        explanation: "Якщо є назва дня тижня (Sunday morning), завжди вживається прийменник on."
+                    },
+                    {
+                        q: "7. The teacher warned the students _____ leaving their revision until the last minute.",
+                        options: ["against", "for", "with", "to"],
+                        correct: 0,
+                        explanation: "Warn sb against doing sth — застерегти когось від чогось."
+                    },
+                    {
+                        q: "8. We left London at 7.30 am and arrived _____ the small mountain village just after midday.",
+                        options: ["at", "in", "to", "on"],
+                        correct: 0,
+                        explanation: "Для невеликих населених пунктів, станцій чи будівель вживається arrive at."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Grammar Cloze",
+                questions: [
+                    {
+                        q: "9. She sent a polite letter of _____ for missing the important meeting. [APOLOGISE]",
+                        options: ["apologetic", "apology", "apologising", "apologise"],
+                        correct: 1,
+                        explanation: "Letter of apology — лист із вибаченням."
+                    },
+                    {
+                        q: "10. Good _____ is essential before you take a major language exam. [PREPARE]",
+                        options: ["preparatory", "preparation", "prepared", "prepare"],
+                        correct: 1,
+                        explanation: "Preparation — підготовка."
+                    },
+                    {
+                        q: "11. There is a wide _____ of traditional dishes on the restaurant menu. [CHOOSE]",
+                        options: ["chosen", "choice", "choosing", "choose"],
+                        correct: 1,
+                        explanation: "A wide choice of — широкий вибір."
+                    },
+                    {
+                        q: "12. Do you have any _____ with my proposal for the class project? [AGREE]",
+                        options: ["agreeable", "agreement", "agreeing", "agreed"],
+                        correct: 1,
+                        explanation: "Agreement with sth — згода з чимось."
+                    },
+                    {
+                        q: "13. The new science museum consists _____ five interactive exhibition halls.",
+                        options: ["from", "of", "with", "in"],
+                        correct: 1,
+                        explanation: "Consist of — складатися з."
+                    },
+                    {
+                        q: "14. I'm really busy _____ present, so could I call you back in twenty minutes?",
+                        options: ["in", "at", "on", "for"],
+                        correct: 1,
+                        explanation: "Стійкий вираз часу: at present (зараз, у цей момент)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [APOLOGISED]: 'I'm really sorry I arrived late for the lesson,' said Mark to the teacher. → Mark _____ late for the lesson.",
+                        options: ["apologised to the teacher for arriving", "apologised the teacher for arriving", "apologised to the teacher to arrive", "apologised for the teacher arriving"],
+                        correct: 0,
+                        explanation: "Apologise to sb for doing sth — вибачитися перед кимось за щось."
+                    },
+                    {
+                        q: "16. Rewrite using [BELONGS]: That red sports car is owned by my uncle. → That red sports car _____.",
+                        options: ["belongs to my uncle", "belongs my uncle", "belongs for my uncle", "belongs with my uncle"],
+                        correct: 0,
+                        explanation: "Belong to sb — належати комусь."
+                    },
+                    {
+                        q: "17. Rewrite using [CONSISTS]: There are twelve chapters in this history textbook. → This history textbook _____ twelve chapters.",
+                        options: ["consists of", "consists from", "consists with", "consists in"],
+                        correct: 0,
+                        explanation: "Consist of — складатися з."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'I completely agree to you that we need more time to finish the project.'",
+                        options: ["with", "at", "for", "on"],
+                        correct: 0,
+                        explanation: "Agree with sb — погоджуватися з людиною."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Stop laughing on your little brother — it's not very kind!'",
+                        options: ["at", "to", "with", "for"],
+                        correct: 0,
+                        explanation: "Laugh at sb — сміятися з когось."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'School starts again in 1st September after the summer holidays.'",
+                        options: ["on", "at", "by", "during"],
+                        correct: 0,
+                        explanation: "Перед точними датами (1st September) вживається прийменник on."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5039,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 04 • P. 145",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 04: Phrasal Verbs",
+        description: "20 questions • Max 11 pts (Separable vs. Inseparable Phrasal Verbs, Pronoun Word Order & Core Meanings, p. 145).",
+        vocab: [
+            { en: "look up the word / look the word up | look it up", uk: "роздільні фразові дієслова: займенник (it/them) стоїть ПОСЕРЕДИНІ!" },
+            { en: "look after / come across / take after", uk: "нероздільні дієслова: додаток завжди після прийменника" },
+            { en: "put up with / fall out with / run out of / look forward to", uk: "трислівні фразові дієслова ніколи не розділяються" },
+            { en: "stand in for / get over / come down with", uk: "заміняти когось / одужати / захворіти на" },
+            { en: "come up with / make up / make out", uk: "придумати ідею / вигадати історію / розгледіти" },
+            { en: "put off / give up / take up / go in for", uk: "відкладати / кинути звичку / почати хобі / брати участь" },
+            { en: "turn up / turn down / call off", uk: "з'явитися / відхилити / скасувати" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. I didn't know the meaning of the word, so I _____ in the dictionary.",
+                        options: ["looked up it", "looked it up", "looked up", "it looked up"],
+                        correct: 1,
+                        explanation: "Якщо додаток до роздільного фразового дієслова — займенник (it), він обов'язково ставиться посередині: looked it up."
+                    },
+                    {
+                        q: "2. I can't _____ Jack's constant rudeness any longer!",
+                        options: ["put up with", "get away with", "catch up with", "come up with"],
+                        correct: 0,
+                        explanation: "Put up with sth — терпіти, миритися з чимось."
+                    },
+                    {
+                        q: "3. Our school bus _____ down on the motorway, so we arrived late.",
+                        options: ["turned", "came", "broke", "put"],
+                        correct: 2,
+                        explanation: "Break down — зламатися (про транспорт чи техніку)."
+                    },
+                    {
+                        q: "4. Who do you think you take _____ more — your mother or your father?",
+                        options: ["after", "over", "up", "in"],
+                        correct: 0,
+                        explanation: "Take after sb — бути схожим на когось із батьків чи родичів."
+                    },
+                    {
+                        q: "5. Carl turned _____ at the party even though nobody had invited him.",
+                        options: ["down", "up", "off", "out"],
+                        correct: 1,
+                        explanation: "Turn up — з'явитися, прийти."
+                    },
+                    {
+                        q: "6. First, I came _____ with a bad cold and missed a week of school.",
+                        options: ["over", "down", "across", "up"],
+                        correct: 1,
+                        explanation: "Come down with (a cold / flu) — захворіти на щось."
+                    },
+                    {
+                        q: "7. Because I had been putting _____ my revision, I nearly ran out of time before the test!",
+                        options: ["down", "up", "out", "off"],
+                        correct: 3,
+                        explanation: "Put off — відкладати на потім."
+                    },
+                    {
+                        q: "8. She decided to _____ in for the national swimming competition this summer.",
+                        options: ["take", "go", "stand", "give"],
+                        correct: 1,
+                        explanation: "Go in for (a competition / sport) — брати участь у змаганнях."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Order & Grammar Cloze",
+                questions: [
+                    {
+                        q: "9. Remember to put _____ before you leave the house — it's freezing outside! [IT / ON]",
+                        options: ["on it", "it on", "it up", "up it"],
+                        correct: 1,
+                        explanation: "Займенник it ставиться між дієсловом put і часткою on: put it on."
+                    },
+                    {
+                        q: "10. He was offered a great job in Berlin, but he turned _____. [DOWN / IT]",
+                        options: ["down it", "it down", "off it", "it off"],
+                        correct: 1,
+                        explanation: "Turn it down — відхилити пропозицію (займенник it посередині)."
+                    },
+                    {
+                        q: "11. We are really looking _____ on holiday next week! [GO / FORWARD]",
+                        options: ["forward to go", "forward to going", "forward going", "to go forward"],
+                        correct: 1,
+                        explanation: "Після прийменника to у фразі look forward to вживається герундій (-ing): to going."
+                    },
+                    {
+                        q: "12. I can't make _____ in this thick fog — is that a house ahead? [OUT / ANYTHING]",
+                        options: ["anything out", "out it", "anything up", "up anything"],
+                        correct: 0,
+                        explanation: "Make anything out — розгледіти, розібрати щось."
+                    },
+                    {
+                        q: "13. When Mrs Turner was in hospital, Mrs Brown stood _____ for her all week.",
+                        options: ["up", "in", "out", "by"],
+                        correct: 1,
+                        explanation: "Stand in for sb — тимчасово заміняти когось на роботі."
+                    },
+                    {
+                        q: "14. I came _____ some old family photographs while I was tidying the attic.",
+                        options: ["over", "across", "up", "into"],
+                        correct: 1,
+                        explanation: "Come across sth — випадково натрапити на щось."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [PUT]: Never delay doing your homework until the last minute! → Never _____ until the last minute!",
+                        options: ["put off your homework", "put out your homework", "put down your homework", "put up your homework"],
+                        correct: 0,
+                        explanation: "Put off — відкладати виконання справи."
+                    },
+                    {
+                        q: "16. Rewrite using [FELL]: My brother and I had an argument and stopped speaking last week. → I _____ my brother last week.",
+                        options: ["fell out with", "fell down with", "fell off with", "fell over with"],
+                        correct: 0,
+                        explanation: "Fall out with sb — посваритися з кимось."
+                    },
+                    {
+                        q: "17. Rewrite using [GAVE]: He stopped eating fast food when he started training. → He _____ when he started training.",
+                        options: ["gave up fast food", "gave out fast food", "gave off fast food", "gave in fast food"],
+                        correct: 0,
+                        explanation: "Give up sth — кинути звичку, відмовитися від чогось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'If you don't know this phrasal verb, look up it in a good dictionary.'",
+                        options: ["look it up", "look up them", "it look up", "looking up it"],
+                        correct: 0,
+                        explanation: "Займенник it обов'язково стоїть перед часткою up: look it up."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'We've run out from sugar, so I can't bake a cake this afternoon.'",
+                        options: ["of", "with", "off", "by"],
+                        correct: 0,
+                        explanation: "Трислівне дієслово: run out of sth (вичерпати запас чогось)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'I can't put up at that loud noise coming from the street any longer!'",
+                        options: ["with", "to", "for", "on"],
+                        correct: 0,
+                        explanation: "Правильна комбінація часток: put up with sth."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5040,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 05 • PP. 146–147",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 05: Modal Verbs",
+        description: "20 questions • Max 11 pts (Obligation, Prohibition, Didn't Need to vs. Needn't Have V3, Past Deduction & Advice, pp. 146–147).",
+        vocab: [
+            { en: "must + V1 (present) | had to + V1 (past)", uk: "у минулому часі замість must вживається had to" },
+            { en: "mustn't (заборонено) ≠ don't have to / needn't (не обов'язково)", uk: "сувора заборона проти відсутності необхідності" },
+            { en: "didn't need to + V1 vs. needn't have + V3", uk: "не було потреби (і не робив) vs. зробив даремно" },
+            { en: "must + V1 / must have + V3 (99% certainty)", uk: "логічна впевненість у теперішньому або минулому" },
+            { en: "can't + V1 / can't have + V3 (99% impossibility)", uk: "упевненість, що це неможливо (не mustn't!)" },
+            { en: "may / might / could + V1 or have + V3 (50%)", uk: "припущення, ймовірність дії" },
+            { en: "had better (not) + V1 | should / ought to have + V3", uk: "попередження на майбутнє | критика минулої дії" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. That _____ be the new exchange student — he isn't arriving until next Monday!",
+                        options: ["mustn't", "can't", "needn't", "shouldn't"],
+                        correct: 1,
+                        explanation: "Для вираження логічної неможливості вживається can't (не mustn't)."
+                    },
+                    {
+                        q: "2. You _____ use your mobile phone during the final examination; it's strictly forbidden.",
+                        options: ["mustn't", "don't have to", "needn't", "couldn't"],
+                        correct: 0,
+                        explanation: "Сувора заборона передається модальним дієсловом mustn't."
+                    },
+                    {
+                        q: "3. I _____ wear a uniform at my previous school, so I wore my own clothes every day.",
+                        options: ["mustn't", "didn't have to", "shouldn't", "needn't have"],
+                        correct: 1,
+                        explanation: "Відсутність обов'язку в минулому: didn't have to + V1."
+                    },
+                    {
+                        q: "4. You _____ bought so much bread — we already had three loaves in the kitchen!",
+                        options: ["didn't need to", "needn't have", "mustn't have", "couldn't have"],
+                        correct: 1,
+                        explanation: "Дія вже відбулася, хоча була марною: needn't have + V3 (needn't have bought)."
+                    },
+                    {
+                        q: "5. Look at all those dark clouds! It _____ rain heavily very soon.",
+                        options: ["might", "can", "ought", "mustn't"],
+                        correct: 0,
+                        explanation: "Для припущення про конкретну майбутню подію вживається may / might / could."
+                    },
+                    {
+                        q: "6. You'd _____ hurry up, or we'll miss the beginning of the concert.",
+                        options: ["rather", "better", "ought", "should"],
+                        correct: 1,
+                        explanation: "Конструкція настійної поради: had better ('d better) + V1."
+                    },
+                    {
+                        q: "7. _____ I help you carry those heavy suitcases up the stairs?",
+                        options: ["Will", "Shall", "Would", "Must"],
+                        correct: 1,
+                        explanation: "У питальних реченнях-пропозиціях з займенниками I / we вживається Shall."
+                    },
+                    {
+                        q: "8. Sorry I didn't write earlier — I _____ have replied last week, but I was busy with my essay.",
+                        options: ["must", "should", "can't", "needn't"],
+                        correct: 1,
+                        explanation: "Should have + V3 виражає докір / жаль, що не зробив правильну річ у минулому."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Grammatical Form Formation & Cloze",
+                questions: [
+                    {
+                        q: "9. We _____ all our notes before the exam yesterday. [HAVE / REVISE]",
+                        options: ["must revise", "had to revise", "must have revised", "have to revise"],
+                        correct: 1,
+                        explanation: "У минулому часі (yesterday) необхідність передається через had to + V1."
+                    },
+                    {
+                        q: "10. You _____ that expensive jacket — I could have lent you mine! [NEED / BUY]",
+                        options: ["didn't need to buy", "needn't have bought", "mustn't have bought", "couldn't buy"],
+                        correct: 1,
+                        explanation: "Куртка вже куплена даремно → needn't have + V3."
+                    },
+                    {
+                        q: "11. You _____ to your parents like that — it was very rude! [SHOULD / SPEAK]",
+                        options: ["shouldn't speak", "shouldn't have spoken", "mustn't have spoken", "needn't have spoken"],
+                        correct: 1,
+                        explanation: "Критика минулого вчинку: shouldn't have + V3."
+                    },
+                    {
+                        q: "12. They _____ at the party, though I didn't see them in the crowd. [MIGHT / BE]",
+                        options: ["might be", "might have been", "must be", "can't have been"],
+                        correct: 1,
+                        explanation: "Припущення про подію в минулому (50%): might have + V3."
+                    },
+                    {
+                        q: "13. They _____ be at home because all the lights are off and their car isn't in the driveway.",
+                        options: ["mustn't", "can't", "needn't", "shouldn't"],
+                        correct: 1,
+                        explanation: "Логічний висновок про неможливість у теперішньому: can't be."
+                    },
+                    {
+                        q: "14. They are all wearing thick winter coats, scarves, and gloves, so it _____ be freezing outside.",
+                        options: ["can", "must", "need", "ought"],
+                        correct: 1,
+                        explanation: "Логічна впевненість (99%) на основі доказів: must be."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [HAVE]: It isn't necessary for you to bring anything to the barbecue. → You _____ anything to the barbecue.",
+                        options: ["don't have to bring", "mustn't bring", "haven't to bring", "didn't have to bring"],
+                        correct: 0,
+                        explanation: "Відсутність необхідності в теперішньому часі: don't have to bring."
+                    },
+                    {
+                        q: "16. Rewrite using [HAVE]: I'm sure he has already arrived at the airport by now. → He _____ at the airport by now.",
+                        options: ["must have arrived", "can't have arrived", "should have arrived", "had to arrive"],
+                        correct: 0,
+                        explanation: "Впевнене припущення про завершену дію (I'm sure): must have arrived."
+                    },
+                    {
+                        q: "17. Rewrite using [NEEDN'T]: We bought extra food, although it turned out to be completely unnecessary. → We _____ extra food.",
+                        options: ["needn't have bought", "didn't need to buy", "needn't buy", "mustn't have bought"],
+                        correct: 0,
+                        explanation: "Дію виконали даремно → needn't have bought."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'It mustn't be John at the door — he's currently on holiday in Spain!'",
+                        options: ["can't", "needn't", "shouldn't", "won't"],
+                        correct: 0,
+                        explanation: "Заперечна дедукція виражається через can't, а не mustn't."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'You'd better to call your mum right now to tell her you'll be late.'",
+                        options: ["call", "calling", "called", "have called"],
+                        correct: 0,
+                        explanation: "Після had better ('d better) вживається інфінітив без частки to."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'I didn't need to rush, so I hurried to the station for nothing!'",
+                        options: ["needn't have rushed", "mustn't have rushed", "couldn't have rushed", "shouldn't rush"],
+                        correct: 0,
+                        explanation: "Оскільки людина все ж поспішала даремно ('for nothing'), потрібно needn't have rushed."
+                    }
+                ]
+            }
+        ]
+    },
 ];
