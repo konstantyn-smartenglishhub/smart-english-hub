@@ -5719,8 +5719,9 @@ const [unitFoldersMap, setUnitFoldersMap] = useState({});
                                             h("div", null,
                                                 badgeText && h("span", {
                                                     className: `inline-block text-xs font-bold border ${uStyle ? uStyle.badge : "text-indigo-600 bg-indigo-50 border-transparent"} px-2.5 py-0.5 rounded-md mb-1.5`
-                                               ), badgeText),
-                            h("button", {
+                                             }, badgeText),
+                    ),
+                    h("button", {
                                 type: "button",
                                 title: "Скопіювати пряме посилання на цей матеріал",
                                             onClick: () => handleCopyTestLink(test),
