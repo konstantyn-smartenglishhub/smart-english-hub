@@ -4977,4 +4977,789 @@ window.GET200_B2_TESTS = [
             }
         ]
     },
+  // ================= UNIT 08 (UKRAINE & FOOD) =================
+    {
+        id: 5031,
+        unitNum: 10,
+        unitBadge: "UNIT 08 • VOCABULARY",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 08: Vocabulary (Food, Cooking Methods & Eating Out)",
+        description: "20 questions • Max 11 pts (Ukrainian Cuisine, Recipe Verbs, Cooking Methods, Food Adjectives & Eating Verbs, pp. 124–127).",
+        vocab: [
+            { en: "roll out / scoop / pinch / drain", uk: "розкачати / набрати ложкою / защипнути / відцідити" },
+            { en: "simmer / steam / braise / shallow-fry", uk: "тушкувати / готувати на пару / тушкувати під кришкою / смажити на сковороді" },
+            { en: "chewy / crunchy / crumbly / filling", uk: "жорсткий / хрусткий / розсипчастий / ситний" },
+            { en: "savoury / garlicky / greasy", uk: "солоний, пікантний / часниковий / жирний" },
+            { en: "produce / ingredients / delights", uk: "сільгосппродукти / інгредієнти / смаколики" },
+            { en: "fancy a bite / once in a while", uk: "перекусити / час від часу, зрідка" },
+            { en: "salad dressing / generous portions", uk: "заправка для салату / великі порції" },
+            { en: "chef's speciality / ask for the bill", uk: "фірмова страва шеф-кухаря / попросити рахунок" },
+            { en: "bolt down / gulp down / wolf down", uk: "проковтнути поспіхом, жадібно з'їсти" },
+            { en: "pick at / savour / sip / slurp / nibble", uk: "колупатися в їжі / смакувати / пити маленькими ковтками / сьорбати / відкушувати потроху" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Cooking & Eating Out)",
+                questions: [
+                    {
+                        q: "1. Olia Hercules believes dishes taste best when cooked with fresh local and seasonal _____.",
+                        options: ["recipes", "delights", "courses", "produce"],
+                        correct: 3,
+                        explanation: "Fresh local produce — свіжі місцеві сільгосппродукти (овочі, фрукти)."
+                    },
+                    {
+                        q: "2. When making varenyky, roll out the _____, scoop a teaspoon of filling, and pinch the edges.",
+                        options: ["crust", "pastry", "crumb", "loaf"],
+                        correct: 1,
+                        explanation: "Roll out pastry — розкачати тісто."
+                    },
+                    {
+                        q: "3. Once the dumplings float to the top of the boiling water, lift them out and _____ them well.",
+                        options: ["steam", "drain", "braise", "poach"],
+                        correct: 1,
+                        explanation: "Drain — злити воду, відцідити."
+                    },
+                    {
+                        q: "4. Home-cooked meals are wonderful, but _____ in a while it is great to eat out at a restaurant.",
+                        options: ["one", "once", "first", "only"],
+                        correct: 1,
+                        explanation: "Once in a while — час від часу, зрідка."
+                    },
+                    {
+                        q: "5. For a starter, I ordered green salad with a fresh lemon and olive oil _____.",
+                        options: ["filling", "dressing", "topping", "gravy"],
+                        correct: 1,
+                        explanation: "Salad dressing — заправка для салату."
+                    },
+                    {
+                        q: "6. For the main course, I chose the chef's _____, Chicken Kiev.",
+                        options: ["chain", "speciality", "starter", "portion"],
+                        correct: 1,
+                        explanation: "Chef's speciality — фірмова страва шеф-кухаря."
+                    },
+                    {
+                        q: "7. The portions were huge, so I took my time to _____ every mouthful instead of rushing.",
+                        options: ["slurp", "gulp", "savour", "binge"],
+                        correct: 2,
+                        explanation: "Savour — смакувати, повільно насолоджуватися їжею."
+                    },
+                    {
+                        q: "8. When we finished dessert, we called the waiter, asked for the _____, and left a generous tip.",
+                        options: ["tip", "receipt", "bill", "menu"],
+                        correct: 2,
+                        explanation: "Ask for the bill — попросити рахунок у ресторані."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. These garlic pampushki are delicious, though a bit too _____ for my taste. [GARLIC]",
+                        options: ["garlic", "garlicky", "garlicked", "garlics"],
+                        correct: 1,
+                        explanation: "Garlicky — часниковий (з сильним смаком чи запахом часнику)."
+                    },
+                    {
+                        q: "10. This shortbread biscuit has a lovely _____ texture that melts in your mouth. [CRUMB]",
+                        options: ["crumbing", "crumbly", "crumbed", "crumbs"],
+                        correct: 1,
+                        explanation: "Crumbly — розсипчастий."
+                    },
+                    {
+                        q: "11. Fresh apples and raw carrots are wonderfully _____ when you bite them. [CRUNCH]",
+                        options: ["crunching", "crunchy", "crunched", "crunch"],
+                        correct: 1,
+                        explanation: "Crunchy — хрусткий."
+                    },
+                    {
+                        q: "12. It takes your stomach several hours to properly _____ a heavy meal. [DIGESTION]",
+                        options: ["digestive", "digest", "digested", "digesting"],
+                        correct: 1,
+                        explanation: "Digest — перетравлювати їжу."
+                    },
+                    {
+                        q: "13. She was feeling nervous before the exam and only picked _____ her breakfast.",
+                        options: ["on", "at", "up", "in"],
+                        correct: 1,
+                        explanation: "Pick at food — колупатися в їжі без апетиту."
+                    },
+                    {
+                        q: "14. Whenever I watch a film at home, I like to _____ on nuts, fruit, or popcorn.",
+                        options: ["sip", "slurp", "snack", "gulp"],
+                        correct: 2,
+                        explanation: "Snack on sth — перекушувати чимось."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [SIMMER]: Cook the soup gently at just below boiling point for twenty minutes. → Let the soup _____ for twenty minutes.",
+                        options: ["simmer gently", "steam gently", "roast gently", "poach gently"],
+                        correct: 0,
+                        explanation: "Simmer — варити/тушкувати на повільному вогні трохи нижче точки кипіння."
+                    },
+                    {
+                        q: "16. Rewrite using [FANCY]: Do you want to go out and get something quick to eat? → Do you _____ to eat?",
+                        options: ["fancy a bite", "fancy a chew", "fancy a gulp", "fancy a sip"],
+                        correct: 0,
+                        explanation: "Fancy a bite (to eat) — хотіти перекусити."
+                    },
+                    {
+                        q: "17. Rewrite using [BOLTED]: He ate his dinner very quickly because his train was leaving soon. → He _____ because his train was leaving soon.",
+                        options: ["bolted down his dinner", "picked at his dinner", "sipped down his dinner", "nibbled his dinner"],
+                        correct: 0,
+                        explanation: "Bolt down — проковтнути їжу поспіхом."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'When varenyky are ready, they swim on the top of the water.'",
+                        options: ["float", "dive", "sink", "sail"],
+                        correct: 0,
+                        explanation: "Float on the top — спливати на поверхню води."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'I never eat dessert because I prefer salty food over sweet cakes.'",
+                        options: ["savoury", "spicy", "greasy", "chewy"],
+                        correct: 0,
+                        explanation: "Savoury food — несолодка (солона/пікантна) їжа, антонім до sweet."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'We finished our dessert and asked the waiter about the bill.'",
+                        options: ["for", "to", "of", "on"],
+                        correct: 0,
+                        explanation: "Ask for the bill — попросити рахунок."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5032,
+        unitNum: 10,
+        unitBadge: "UNIT 08 • READING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 08: Reading (Travelling Around Ukraine & Seven Wonders)",
+        description: "20 questions • Max 11 pts (Geographical Features, Landmarks, Descriptive Adjectives, Khortytsya, Askania Nova & Dnistrovsky Canyon, pp. 130–131).",
+        vocab: [
+            { en: "coastal / lowland / mountainous / flat", uk: "прибережний / низинний / гірський / рівнинний" },
+            { en: "canyon / gorge / nature reserve", uk: "каньйон / ущелина / природний заповідник" },
+            { en: "mouth-watering / breathtaking / bustling", uk: "апетитний / захопливий / жвавий, гамірний" },
+            { en: "welcoming / hospitable / inconsiderate", uk: "привітний / гостинний / нетактовний" },
+            { en: "book in advance / exhausted", uk: "бронювати заздалегідь / виснажений" },
+            { en: "hardly in dispute / incorporate", uk: "беззаперечний / включати до свого складу" },
+            { en: "archaeological site / artefact / on display", uk: "місце розкопок / артефакт / на виставці" },
+            { en: "untouched / within the confines of", uk: "незайманий / у межах території" },
+            { en: "abundance of / boast / rapids / appeal to", uk: "велика кількість / пишатися / пороги / приваблювати" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Ukrainian Landmarks & Natural Wonders)",
+                questions: [
+                    {
+                        q: "1. Kamianets-Podilskyi is famous for its medieval _____ standing high above a deep rocky canyon.",
+                        options: ["waterfall", "fortress", "plain", "stream"],
+                        correct: 1,
+                        explanation: "Medieval fortress — середньовічна фортеця."
+                    },
+                    {
+                        q: "2. The view from the old castle bridge is truly _____, leaving every visitor amazed.",
+                        options: ["unfriendly", "breathtaking", "greedy", "dull"],
+                        correct: 1,
+                        explanation: "Breathtaking — захопливий (такий, що перехоплює подих)."
+                    },
+                    {
+                        q: "3. Down in the _____ market square, local people were warm, welcoming, and hospitable.",
+                        options: ["dull", "bustling", "steep", "bitter"],
+                        correct: 1,
+                        explanation: "Bustling — жвавий, гамірний, наповнений життям."
+                    },
+                    {
+                        q: "4. Visitors shouldn't leave the old town without trying the _____ traditional pastries sold at stalls.",
+                        options: ["mouth-watering", "fun-loving", "mountainous", "flat"],
+                        correct: 0,
+                        explanation: "Mouth-watering — апетитний (аж слинка тече)."
+                    },
+                    {
+                        q: "5. Askania Nova is a largely _____ area of natural steppe established in 1898.",
+                        options: ["untouched", "crowded", "exhausted", "artificial"],
+                        correct: 0,
+                        explanation: "Untouched — незайманий, незіпсований людиною."
+                    },
+                    {
+                        q: "6. Within the _____ of the reserve, there is a small town and several villages.",
+                        options: ["treaties", "outlets", "confines", "chains"],
+                        correct: 2,
+                        explanation: "Within the confines of sth — у межах території чогось."
+                    },
+                    {
+                        q: "7. Dnistrovsky Canyon has an _____ of wildlife, and nearby villages boast ancient castles.",
+                        options: ["abundance", "absence", "shortage", "lack"],
+                        correct: 0,
+                        explanation: "An abundance of sth — велика кількість, ряснота чогось."
+                    },
+                    {
+                        q: "8. For adventurous visitors, the river's _____ provide ideal conditions for white-water rafting.",
+                        options: ["plains", "steppes", "rapids", "artefacts"],
+                        correct: 2,
+                        explanation: "Rapids — річкові пороги."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. Ukrainian people are well known for being warm and _____ to guests. [HOSPITALITY]",
+                        options: ["hospital", "hospitable", "hospitably", "inhospitable"],
+                        correct: 1,
+                        explanation: "Hospitable — гостинний."
+                    },
+                    {
+                        q: "10. After climbing three hundred steep steps, the hikers felt completely _____. [EXHAUST]",
+                        options: ["exhausting", "exhausted", "exhaustion", "exhaust"],
+                        correct: 1,
+                        explanation: "Exhausted — виснажений, знесилений (про людей)."
+                    },
+                    {
+                        q: "11. Khortytsya is an important _____ site with finds from many historical eras. [ARCHAEOLOGY]",
+                        options: ["archaeologist", "archaeological", "archaeologically", "archaeology"],
+                        correct: 1,
+                        explanation: "Archaeological site — місце археологічних розкопок."
+                    },
+                    {
+                        q: "12. Zaporizhian Sich is a modern _____ of a historic Cossack fortress. [CONSTRUCT]",
+                        options: ["constructive", "reconstruction", "constructed", "constructor"],
+                        correct: 1,
+                        explanation: "Reconstruction — реконструкція, відбудова."
+                    },
+                    {
+                        q: "13. Khortytsya's status as one of the seven wonders of Ukraine is hardly _____ dispute.",
+                        options: ["on", "in", "at", "under"],
+                        correct: 1,
+                        explanation: "Hardly in dispute — майже не підлягає сумніву, беззаперечний."
+                    },
+                    {
+                        q: "14. A huge collection of locally-found Cossack artefacts is currently _____ display in the museum.",
+                        options: ["in", "on", "at", "for"],
+                        correct: 1,
+                        explanation: "On display — на виставці, в експозиції."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [ADVANCE]: You ought to reserve your entrance tickets a few days before your visit. → You should _____ a few days before your visit.",
+                        options: ["book your tickets in advance", "book your tickets on advance", "book your tickets at advance", "book your tickets for advance"],
+                        correct: 0,
+                        explanation: "Book in advance — бронювати заздалегідь."
+                    },
+                    {
+                        q: "16. Rewrite using [INCORPORATES]: The nature reserve includes several smaller islands located nearby. → The nature reserve _____ islands.",
+                        options: ["incorporates several smaller nearby", "incorporates with several nearby", "incorporates into nearby", "incorporates of smaller"],
+                        correct: 0,
+                        explanation: "Incorporate sth — включати до свого складу."
+                    },
+                    {
+                        q: "17. Rewrite using [ATTENTION]: The campaign made people notice Ukraine's amazing cultural sites. → The campaign _____ Ukraine's amazing cultural sites.",
+                        options: ["drew attention to", "paid attention at", "took attention on", "brought attention for"],
+                        correct: 0,
+                        explanation: "Draw attention to sth — привернути увагу до чогось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'The view from the top of the hill is completely exhausted!'",
+                        options: ["breathtaking", "inconsiderate", "hospitable", "coastal"],
+                        correct: 0,
+                        explanation: "Краєвид не може бути 'exhausted' (виснаженим) — він breathtaking / stunning."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'The campaign drew attention at historical buildings across Ukraine.'",
+                        options: ["to", "on", "for", "with"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: draw attention to sth."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The canyon offers an abundant of wild plants, birds, and animals.'",
+                        options: ["abundance", "abundantly", "abound", "abounded"],
+                        correct: 0,
+                        explanation: "Після артикля 'an' потрібен іменник: an abundance of."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5033,
+        unitNum: 10,
+        unitBadge: "UNIT 08 • USE OF ENGLISH",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 08: Use of English (Synonyms & Ukrainian Food Culture)",
+        description: "20 questions • Max 11 pts (Synonym Pairs, Holubtsi, Puzata Hata & Street Food Collocations, pp. 132–133).",
+        vocab: [
+            { en: "landmark = sight / untouched = unspoilt", uk: "визначна пам'ятка / незайманий, незіпсований" },
+            { en: "confines = boundaries / settlement = inhabitation", uk: "межі / поселення, заселення" },
+            { en: "abundance = wealth / eager = keen", uk: "ряснота, багатство / охочий, завзятий" },
+            { en: "joint first place / shortlist", uk: "спільне перше місце / короткий список фіналістів" },
+            { en: "stuffed cabbage leaves / versatile", uk: "голубці / універсальний, багатогранний" },
+            { en: "outlet / branch / interior", uk: "торгова точка / філія / інтер'єр" },
+            { en: "pride oneself on sth", uk: "пишатися чимось" },
+            { en: "have a sweet tooth", uk: "бути ласуном (любити солодке)" },
+            { en: "there's no shortage of / within walking distance", uk: "немає нестачі в чомусь / у пішій доступності" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Ukrainian Food Chains & Street Snacks)",
+                questions: [
+                    {
+                        q: "1. Since 2003, Puzata Hata has grown into a popular restaurant chain with _____ in many Ukrainian cities.",
+                        options: ["outlets", "confines", "plains", "staples"],
+                        correct: 0,
+                        explanation: "Outlets — торгові точки, ресторани мережі."
+                    },
+                    {
+                        q: "2. They _____ themselves on serving traditional dishes with the speed of fast food.",
+                        options: ["boast", "pride", "appeal", "stage"],
+                        correct: 1,
+                        explanation: "Pride oneself on (doing) sth — пишатися чимось."
+                    },
+                    {
+                        q: "3. It is ideal for busy people who need to _____ something down quickly during their lunch break.",
+                        options: ["sip", "nibble", "wolf", "pick"],
+                        correct: 2,
+                        explanation: "Wolf down — швидко з'їсти, проковтнути."
+                    },
+                    {
+                        q: "4. Each _____ also features a cosy interior for guests who prefer to sit and relax.",
+                        options: ["branch", "shortlist", "landmark", "produce"],
+                        correct: 0,
+                        explanation: "Branch — філія, відділення мережі ресторанів."
+                    },
+                    {
+                        q: "5. The menu includes _____ cabbage rolls (holubtsi), dumplings, and fresh salads.",
+                        options: ["baked", "stuffed", "steamed", "grated"],
+                        correct: 1,
+                        explanation: "Stuffed cabbage leaves / rolls — фаршироване листя капусти (голубці)."
+                    },
+                    {
+                        q: "6. For anyone with a sweet _____, the cheesecake and fruit pancakes are unmissable.",
+                        options: ["mouth", "taste", "tooth", "bite"],
+                        correct: 2,
+                        explanation: "Have a sweet tooth — бути ласуном, любити солодке."
+                    },
+                    {
+                        q: "7. Sofiyivsky Park and Kyiv Pechersk Lavra shared _____ first place in the 2007 vote.",
+                        options: ["common", "joint", "double", "shared"],
+                        correct: 1,
+                        explanation: "Joint first place — спільне перше місце."
+                    },
+                    {
+                        q: "8. In Ukraine, there is no _____ of cheap, tasty street food like perepichka or chebureki.",
+                        options: ["shortage", "dispute", "abundance", "wealth"],
+                        correct: 0,
+                        explanation: "There's no shortage of sth — немає нестачі в чомусь (вдосталь)."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. Archaeological finds show clear evidence of human _____ in the river valley. [INHABIT]",
+                        options: ["inhabitant", "inhabitation", "inhabited", "inhabit"],
+                        correct: 1,
+                        explanation: "Inhabitation — заселення, проживання людей (= settlement)."
+                    },
+                    {
+                        q: "10. Potatoes are an extremely _____ ingredient that can be boiled, baked, or fried. [VERSATILITY]",
+                        options: ["versatilely", "versatile", "versatility", "versed"],
+                        correct: 1,
+                        explanation: "Versatile — універсальний, багатогранний."
+                    },
+                    {
+                        q: "11. The _____ of the new restaurant is decorated in a traditional folk style. [INTERNAL]",
+                        options: ["internally", "interior", "internal", "intern"],
+                        correct: 1,
+                        explanation: "Interior — інтер'єр, внутрішнє оформлення."
+                    },
+                    {
+                        q: "12. This main dish is usually _____ by a filling side dish like mashed potatoes. [COMPANY]",
+                        options: ["accompanying", "accompanied", "company", "companion"],
+                        correct: 1,
+                        explanation: "Be accompanied by sth — супроводжуватися чимось, подаватися з гарніром."
+                    },
+                    {
+                        q: "13. The museum is _____ short walking distance of the central train station.",
+                        options: ["at", "within", "on", "by"],
+                        correct: 1,
+                        explanation: "Within (short) walking distance of — у пішій доступності від."
+                    },
+                    {
+                        q: "14. From thousands of suggestions, a shortlist _____ 21 sites was finally chosen.",
+                        options: ["from", "of", "with", "for"],
+                        correct: 1,
+                        explanation: "A shortlist of (21 sites) — короткий список фіналістів."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [PRIDES]: The restaurant is very proud of its fresh, home-made dishes. → The restaurant _____ its fresh, home-made dishes.",
+                        options: ["prides itself on", "prides itself for", "prides itself in", "prides itself with"],
+                        correct: 0,
+                        explanation: "Pride oneself on sth — пишатися чимось."
+                    },
+                    {
+                        q: "16. Rewrite using [DISTANCE]: You can easily walk from our hotel to St Sophia Cathedral. → St Sophia Cathedral is _____ from our hotel.",
+                        options: ["within short walking distance", "in short walking distance", "on short walking distance", "by short walking distance"],
+                        correct: 0,
+                        explanation: "Within (short) walking distance — у пішій доступності."
+                    },
+                    {
+                        q: "17. Rewrite using [TOOTH]: My sister really loves eating cakes, chocolate, and desserts. → My sister _____ and loves eating cakes and desserts.",
+                        options: ["has a sweet tooth", "has a sweet mouth", "has sweet teeth", "has a sweet taste"],
+                        correct: 0,
+                        explanation: "Have a sweet tooth — бути ласуном."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'The restaurant prides itself for serving authentic Ukrainian recipes.'",
+                        options: ["on", "in", "at", "by"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: pride oneself on sth."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'There is no shortage from delicious street food in Kyiv.'",
+                        options: ["of", "in", "with", "for"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: no shortage of sth."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The entire area is unspoiled and protected by environmental laws.'",
+                        options: ["unspoilt", "unspoiling", "spoilt", "unspoil"],
+                        correct: 0,
+                        explanation: "У британській англійській (BrE) вживається форма unspoilt."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5034,
+        unitNum: 10,
+        unitBadge: "UNIT 08 • WRITING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 08: Writing (An Opinion Essay: What Makes My Country Special)",
+        description: "20 questions • Max 11 pts (Opinion Essay Structure, Describing National Dishes & Tourist Attractions, p. 134).",
+        vocab: [
+            { en: "enter an essay-writing competition", uk: "взяти участь у конкурсі есе" },
+            { en: "boast a wide range of", uk: "пишатися широким розмаїттям чогось" },
+            { en: "in an appropriate style", uk: "у відповідному стилі" },
+            { en: "as far as cuisine is concerned", uk: "що стосується національної кухні" },
+            { en: "first and foremost / furthermore", uk: "насамперед / крім того, до того ж" },
+            { en: "all things considered / on the whole", uk: "зважаючи на все / загалом" },
+            { en: "it is basically a...", uk: "по суті, це..." },
+            { en: "home-made vs. bought", uk: "домашнього приготування чи куплений" },
+            { en: "the main attraction is... / on foot", uk: "головною принадою є... / пішки" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Opinion Essay Model)",
+                questions: [
+                    {
+                        q: "1. Ukraine is a truly special country that _____ a wide range of cultural traditions and stunning landscapes.",
+                        options: ["boasts", "drains", "pinches", "gulps"],
+                        correct: 0,
+                        explanation: "Boast a wide range of sth — пишатися широким розмаїттям чогось."
+                    },
+                    {
+                        q: "2. First and _____, Ukrainian cuisine is unforgettable for every visitor.",
+                        options: ["mostly", "foremost", "firstly", "ahead"],
+                        correct: 1,
+                        explanation: "First and foremost — насамперед, у першу чергу."
+                    },
+                    {
+                        q: "3. One traditional _____ of food is borsch, served hot with garlic pampushki.",
+                        options: ["sort", "kind", "course", "produce"],
+                        correct: 1,
+                        explanation: "A traditional kind of food — традиційний вид їжі / страва."
+                    },
+                    {
+                        q: "4. Borsch is _____ a rich beetroot and vegetable soup cooked with meat or beans.",
+                        options: ["basically", "heavily", "freshly", "greedily"],
+                        correct: 0,
+                        explanation: "It is basically a... — по суті, це... (пояснення суті страви для іноземців)."
+                    },
+                    {
+                        q: "5. Although you can buy varenyky in shops, they always taste better when they are _____.",
+                        options: ["home-made", "world-famous", "fun-loving", "well-off"],
+                        correct: 0,
+                        explanation: "Home-made — домашнього приготування."
+                    },
+                    {
+                        q: "6. Furthermore, my country is famous _____ its ancient cathedrals and scenic mountains.",
+                        options: ["with", "of", "for", "about"],
+                        correct: 2,
+                        explanation: "Be famous for sth — славитися чимось."
+                    },
+                    {
+                        q: "7. Because St Sophia Cathedral is in the city centre, you can get there easily _____ foot.",
+                        options: ["by", "on", "with", "in"],
+                        correct: 1,
+                        explanation: "On foot — пішки."
+                    },
+                    {
+                        q: "8. The main _____ of the cathedral is its thousand-year-old mosaics and frescoes.",
+                        options: ["attraction", "invitation", "direction", "connection"],
+                        correct: 0,
+                        explanation: "The main attraction — головна принада / визначне місце."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. An international magazine is organising an essay-writing _____. [COMPETE]",
+                        options: ["competitor", "competition", "competitive", "compete"],
+                        correct: 1,
+                        explanation: "Essay-writing competition — конкурс есе."
+                    },
+                    {
+                        q: "10. Make sure your essay is written in a formal or semi-formal, _____ style. [APPROPRIACY]",
+                        options: ["appropriately", "appropriate", "appropriacy", "inappropriate"],
+                        correct: 1,
+                        explanation: "In an appropriate style — у відповідному стилі."
+                    },
+                    {
+                        q: "11. The main _____ of the Carpathian Mountains is their unspoilt nature. [ATTRACT]",
+                        options: ["attractive", "attraction", "attractively", "attract"],
+                        correct: 1,
+                        explanation: "Attraction — принада, туристична пам'ятка."
+                    },
+                    {
+                        q: "12. Our region is well known for its stunning _____ beauty and clean lakes. [NATURE]",
+                        options: ["naturally", "natural", "nature", "naturalist"],
+                        correct: 1,
+                        explanation: "Natural beauty — природна краса."
+                    },
+                    {
+                        q: "13. You should write your opinion essay in _____ least 150 words.",
+                        options: ["for", "at", "in", "by"],
+                        correct: 1,
+                        explanation: "At least — щонайменше."
+                    },
+                    {
+                        q: "14. All things _____, visiting my country is a memorable experience for any traveller.",
+                        options: ["thought", "considered", "decided", "believed"],
+                        correct: 1,
+                        explanation: "All things considered — зважаючи на все (вступна фраза для висновку)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [BOASTS]: Ukraine has many different cities, sights, and activities to offer tourists. → Ukraine _____ cities, sights, and activities.",
+                        options: ["boasts a wide range of", "boasts a wide range from", "boasts with a range of", "boasts on a wide range"],
+                        correct: 0,
+                        explanation: "Boast a wide range of sth — пишатися широким розмаїттям чогось."
+                    },
+                    {
+                        q: "16. Rewrite using [FOOT]: You can walk to the famous cathedral very easily from the metro station. → You can get to the famous cathedral _____ from the metro station.",
+                        options: ["easily on foot", "easily by foot", "easily with foot", "easily in foot"],
+                        correct: 0,
+                        explanation: "On foot — пішки."
+                    },
+                    {
+                        q: "17. Rewrite using [CONSIDERED]: Taking everything into account, my country has something special for everyone. → All _____, my country has something special for everyone.",
+                        options: ["things considered", "facts considered", "ways considered", "points considered"],
+                        correct: 0,
+                        explanation: "All things considered — підсумовуючи все вищесказане."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'I decided to enter in the international essay-writing competition.'",
+                        options: ["enter", "enter to", "enter at", "enter for"],
+                        correct: 0,
+                        explanation: "Дієслово enter (a competition) вживається без прийменника."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Lviv is famous with its historic architecture and cosy coffee houses.'",
+                        options: ["for", "of", "by", "about"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: famous for sth."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Ukraine boasts a wide range from natural wonders and cultural sights.'",
+                        options: ["of", "in", "with", "at"],
+                        correct: 0,
+                        explanation: "Стійка конструкція: a wide range of sth."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5035,
+        unitNum: 10,
+        unitBadge: "UNIT 08 • FINAL TEST",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 08: Final Consolidation (Food, Science & Ukraine)",
+        description: "20 questions • Max 11 pts (All Unit 08 Sections: Cooking, Science & Space Challenge, Landmarks & Essay Expressions, pp. 124–134).",
+        vocab: [
+            { en: "take up a challenge / bear in mind", uk: "прийняти виклик / мати на увазі" },
+            { en: "take into account / get round an issue", uk: "враховувати / обійти, вирішити проблему" },
+            { en: "run on renewable fuels / carry out research", uk: "працювати на відновлюваному паливі / проводити дослідження" },
+            { en: "come up with / look into", uk: "придумати / дослідити" },
+            { en: "bolt down / savour / pride oneself on", uk: "проковтнути поспіхом / смакувати / пишатися чимось" },
+            { en: "unspoilt / abundance of / boast", uk: "незіпсований / велика кількість / пишатися" },
+            { en: "hardly in dispute / within walking distance", uk: "беззаперечний / у пішій доступності" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Ukraine, Cuisine & Science)",
+                questions: [
+                    {
+                        q: "1. Ukraine _____ a rich culinary heritage and breathtaking natural landmarks.",
+                        options: ["boasts", "drains", "pinches", "incorporates"],
+                        correct: 0,
+                        explanation: "Boast — пишатися, володіти чимось визначним."
+                    },
+                    {
+                        q: "2. Traditional restaurants _____ themselves on serving home-made dishes prepared with local ingredients.",
+                        options: ["boast", "pride", "appeal", "bear"],
+                        correct: 1,
+                        explanation: "Pride oneself on sth — пишатися чимось."
+                    },
+                    {
+                        q: "3. Whether you want to _____ something down quickly or enjoy a three-course meal, there are many options.",
+                        options: ["sip", "nibble", "bolt", "pick"],
+                        correct: 2,
+                        explanation: "Bolt down — швидко проковтнути їжу."
+                    },
+                    {
+                        q: "4. Visitors can explore _____ nature reserves like Askania Nova or go rafting in Dnistrovsky Canyon.",
+                        options: ["exhausted", "unspoilt", "chewy", "inconsiderate"],
+                        correct: 1,
+                        explanation: "Unspoilt — незіпсований, незайманий природою чи людиною."
+                    },
+                    {
+                        q: "5. Rafting down the river rapids strongly _____ to adventurous travellers.",
+                        options: ["draws", "appeals", "stages", "runs"],
+                        correct: 1,
+                        explanation: "Appeal to sb — приваблювати когось."
+                    },
+                    {
+                        q: "6. Engineering teams took _____ the NASA challenge to design habitats for Mars.",
+                        options: ["in", "up", "over", "out"],
+                        correct: 1,
+                        explanation: "Take up a challenge — прийняти виклик."
+                    },
+                    {
+                        q: "7. Scientists had to find clever ways to get _____ the problem of zero gravity in space.",
+                        options: ["across", "round", "through", "away"],
+                        correct: 1,
+                        explanation: "Get round an issue / problem — обійти, вирішити складну проблему."
+                    },
+                    {
+                        q: "8. Researchers are looking _____ new methods of growing fresh food on long space missions.",
+                        options: ["for", "into", "after", "up"],
+                        correct: 1,
+                        explanation: "Look into sth — досліджувати, вивчати питання."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. Khortytsya is an important _____ site with finds from many periods. [ARCHAEOLOGY]",
+                        options: ["archaeologist", "archaeological", "archaeology", "archaeologically"],
+                        correct: 1,
+                        explanation: "Archaeological site — археологічна пам'ятка."
+                    },
+                    {
+                        q: "10. Potatoes are an extremely _____ ingredient used in dozens of Ukrainian dishes. [VERSATILITY]",
+                        options: ["versatility", "versatile", "versatilely", "versed"],
+                        correct: 1,
+                        explanation: "Versatile — універсальний."
+                    },
+                    {
+                        q: "11. Scientists are carrying out _____ research into renewable space fuels. [SCIENCE]",
+                        options: ["scientist", "scientific", "scientifically", "science"],
+                        correct: 1,
+                        explanation: "Scientific research — наукові дослідження."
+                    },
+                    {
+                        q: "12. Ukrainian people are famous for being warm and _____ to guests. [HOSPITALITY]",
+                        options: ["hospital", "hospitable", "hospitably", "hospitality"],
+                        correct: 1,
+                        explanation: "Hospitable — гостинний."
+                    },
+                    {
+                        q: "13. Please bear _____ mind that the history museum is closed on Mondays.",
+                        options: ["on", "in", "at", "to"],
+                        correct: 1,
+                        explanation: "Bear in mind — мати на увазі, пам'ятати."
+                    },
+                    {
+                        q: "14. Future spacecraft and aircraft will run _____ renewable fuels instead of petrol.",
+                        options: ["with", "on", "by", "from"],
+                        correct: 1,
+                        explanation: "Run on (a fuel / energy) — працювати на певному виді палива чи енергії."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [ACCOUNT]: We must consider the weather conditions before climbing the mountain. → We must _____ before climbing the mountain.",
+                        options: ["take the weather conditions into account", "take the weather conditions on account", "take the weather conditions in account", "take the weather conditions to account"],
+                        correct: 0,
+                        explanation: "Take sth into account — враховувати щось."
+                    },
+                    {
+                        q: "16. Rewrite using [COME]: How did the engineering team think of such a clever solution? → How did the engineering team _____ such a clever solution?",
+                        options: ["come up with", "come out with", "come down to", "come across with"],
+                        correct: 0,
+                        explanation: "Come up with (an idea / solution) — придумати ідею чи рішення."
+                    },
+                    {
+                        q: "17. Rewrite using [DISPUTE]: Nobody can seriously argue against Khortytsya being a national wonder. → Khortytsya's status as a national wonder is _____.",
+                        options: ["hardly in dispute", "hardly on dispute", "hardly at dispute", "hardly with dispute"],
+                        correct: 0,
+                        explanation: "Hardly in dispute — беззаперечний."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Future vehicles will run with renewable energy instead of fossil fuels.'",
+                        options: ["on", "by", "in", "at"],
+                        correct: 0,
+                        explanation: "Run on renewable energy — працювати на відновлюваній енергії."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Don't forget to bear on mind that tickets must be booked early.'",
+                        options: ["in", "at", "to", "with"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: bear in mind."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'My brother has a sweet mouth and loves eating chocolate doughnuts.'",
+                        options: ["tooth", "taste", "tongue", "bite"],
+                        correct: 0,
+                        explanation: "Ідіома: have a sweet tooth (бути ласуном)."
+                    }
+                ]
+            }
+        ]
+    }
 ];
