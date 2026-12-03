@@ -4353,9 +4353,208 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
                             sectionTitle: "Part 4. Key Word Transformations (Type-in)",
                             sectionInstructions: "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given in BOLD. Use 2–5 words. (4 × 0.95 pts)",
                             questions: [
-                                {
-                                    type: "writing", weight: 0.95, hint: "Use: VISIT",
-                                    question: "Original: If
+                              {
+                            type: "writing", weight: 0.95, hint: "Use: VISIT",
+                            question: "Original: If you are ever in Prague, you should definitely go and see the Old Town Square.\nRewrite: If you are ever in Prague, you should definitely ________________________ the Old Town Square.",
+                            acceptedAnswers: ["pay a visit to"],
+                            explanation: "Відвідати, завітати до якогось місця — «pay a visit to»."
+                        },
+                        {
+                            type: "writing", weight: 0.95, hint: "Use: GAVE",
+                            question: "Original: After waiting at the ferry terminal for two hours, we stopped hoping the boat would arrive.\nRewrite: After waiting at the ferry terminal for two hours, we ________________________ for the boat to arrive.",
+                            acceptedAnswers: ["gave up waiting"],
+                            explanation: "Припинити щось робити (здатися) — «give up + V-ing» («gave up waiting»)."
+                        },
+                        {
+                            type: "writing", weight: 0.95, hint: "Use: REPUTATION",
+                            question: "Original: Tourists know and respect this family hotel for its outstanding hospitality.\nRewrite: This family hotel ________________________ for its outstanding hospitality.",
+                            acceptedAnswers: ["enjoys a good reputation", "has a good reputation"],
+                            explanation: "Користуватися гарною репутацією — «enjoy a good reputation»."
+                        },
+                        {
+                            type: "writing", weight: 0.95, hint: "Use: BROADEN",
+                            question: "Original: Living in another country for a year really expands your mind and cultural understanding.\nRewrite: Living in another country for a year really helps ________________________.",
+                            acceptedAnswers: ["broaden your horizons", "broaden your mind", "to broaden your horizons", "to broaden your mind"],
+                            explanation: "Розширювати кругозір — «broaden your horizons / mind»."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            id: 5004,
+            unitNum: 1,
+            unitBadge: "UNIT 01 • WRITING & REVISION",
+            isStandard20: true,
+            maxGrade: 11,
+            title: "Get 200(2) — Unit 01: Writing & Cumulative Revision",
+            description: "20 questions • Max 11 pts (Article Hooks & Style, Reading Split-View, Unit 01 Phrasal Verbs, Key Word Transformations + Explanations).",
+            sections: [
+                {
+                    sectionTitle: "Part 1. Vocabulary & Article Writing Style (MC)",
+                    sectionInstructions: "Choose the word or phrase (A, B, C, or D) that best completes each sentence. (6 × 0.45 pts)",
+                    questions: [
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "When writing an article for a student magazine, use a ________, engaging tone rather than overly formal academic language.",
+                            options: ["lively", "dreadful", "mild", "vast"],
+                            correct: 0,
+                            explanation: "«Lively style / tone» — жвавий, цікавий, динамічний стиль написання статті."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "After a six-hour delay at the airport and lost luggage, we finally reached our holiday ________ at three in the morning.",
+                            options: ["excursion", "destination", "souvenir", "voyage"],
+                            correct: 1,
+                            explanation: "«Destination» — місце призначення, кінцевий пункт подорожі."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "Opening your travel article with a direct question is an effective way to ________ the reader's attention.",
+                            options: ["catch", "make", "give", "put"],
+                            correct: 0,
+                            explanation: "Стале словосполучення «catch the reader's attention» — привернути увагу читача."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "The weather during our camping weekend was so ________ that our tent flooded within an hour.",
+                            options: ["vibrant", "guaranteed", "dreadful", "promising"],
+                            correct: 2,
+                            explanation: "«Dreadful» — жахливий, огидний (про погоду чи умови)."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "I bought a small ceramic lighthouse as a ________ to remind me of our summer trip to Brittany.",
+                            options: ["sightseer", "souvenir", "remnant", "brochure"],
+                            correct: 1,
+                            explanation: "«Souvenir» — пам'ятна річ, сувенір із подорожі."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "________ in all, even though we missed our connecting train, our weekend in Krakow was a memorable adventure.",
+                            options: ["All", "In", "At", "On"],
+                            correct: 0,
+                            explanation: "Вступна фраза для підсумку в статті: «All in all» — «загалом, у підсумку»."
+                        }
+                    ]
+                },
+                {
+                    sectionTitle: "Part 2. Reading Comprehension: What Makes a Great Travel Article? (T/F)",
+                    sectionInstructions: "Read the guide on the left and decide whether statements 7–11 are True or False. (5 × 0.45 pts)",
+                    splitLayout: true,
+                    contextHtml: "<div class='space-y-3 text-sm sm:text-base text-slate-800'><p class='font-bold text-indigo-950 text-lg'>Writing Travel Stories Readers Love</p><p>A memorable travel article does much more than list museum opening times and hotel prices. To catch the reader's attention from the very first line, experienced writers often begin with a vivid anecdote or a rhetorical question such as 'Have you ever wondered what happens when everything goes wrong on holiday?'</p><p>In the main paragraphs, descriptive adjectives and linking phrases help bring the journey to life. Instead of simply saying a trip was 'bad', strong writers explain how a sudden storm hit, and how, to make matters worse, their coach broke down miles from the nearest village. Sharing honest, humorous details makes the story relatable.</p><p>Finally, a strong conclusion ties the experience together. Even if a journey was chaotic, ending with a clear personal reflection—such as explaining why the destination is still worth visiting out of season—leaves a lasting impression on the reader.</p></div>",
+                    questions: [
+                        {
+                            type: "tf", weight: 0.45,
+                            question: "According to the text, a good travel article should mainly focus on listing ticket prices and timetables.",
+                            options: ["True", "False"],
+                            correct: 1,
+                            explanation: "У першому реченні сказано протилежне: гарна стаття робить набагато більше, ніж просто перелічує години роботи музеїв та ціни на готелі."
+                        },
+                        {
+                            type: "tf", weight: 0.45,
+                            question: "Starting an article with a question or short personal story helps engage readers immediately.",
+                            options: ["True", "False"],
+                            correct: 0,
+                            explanation: "У першому абзаці зазначено, що досвідчені автори починають із яскравого епізоду або риторичного питання, щоб привернути увагу читача."
+                        },
+                        {
+                            type: "tf", weight: 0.45,
+                            question: "Writers should avoid mentioning travel problems or humorous mishaps in magazine articles.",
+                            options: ["True", "False"],
+                            correct: 1,
+                            explanation: "У другому абзаці вказано, що чесні, кумедні деталі про негаразди роблять історію живою та близькою читачеві («makes the story relatable»)."
+                        },
+                        {
+                            type: "tf", weight: 0.45,
+                            question: "Linking phrases like 'to make matters worse' help connect events effectively in the body paragraphs.",
+                            options: ["True", "False"],
+                            correct: 0,
+                            explanation: "Другий абзац наводить приклад використання фрази «to make matters worse» для поєднання подій у тексті."
+                        },
+                        {
+                            type: "tf", weight: 0.45,
+                            question: "Ending an article with a personal recommendation or reflection creates a memorable conclusion.",
+                            options: ["True", "False"],
+                            correct: 0,
+                            explanation: "Останній абзац підтверджує, що особистий висновок (наприклад, порада відвідати місце у міжсезоння) залишає тривале враження."
+                        }
+                    ]
+                },
+                {
+                    sectionTitle: "Part 3. Use of English: Unit 01 Phrasal Verbs & Discourse Markers (MC)",
+                    sectionInstructions: "Choose the correct option (A, B, C, or D) to complete questions 12–16. (5 × 0.45 pts)",
+                    questions: [
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "Hotel guests must check ________ of their rooms before 11 a.m. on the day of departure.",
+                            options: ["out", "in", "off", "up"],
+                            correct: 0,
+                            explanation: "«Check out (of a hotel)» — виселитися з готелю (на відміну від «check in» — заселитися)."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "________ it or not, we met our next-door neighbours at a tiny café in the middle of Rome!",
+                            options: ["Believe", "Trust", "Think", "Guess"],
+                            correct: 0,
+                            explanation: "Вступне кліше «Believe it or not» — «Вірте чи ні, але...»."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "Because the last bus had already left, we ended ________ walking five kilometres back to the campsite in the rain.",
+                            options: ["up", "off", "out", "away"],
+                            correct: 0,
+                            explanation: "«End up + V-ing» — зрештою опинитися в певній ситуації або зробити щось."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "After working non-stop for six months, Sarah desperately needed to get ________ for a quiet weekend by the sea.",
+                            options: ["away", "off", "out", "about"],
+                            correct: 0,
+                            explanation: "Фразове дієслово «get away» — вирватися на відпочинок, змінити обстановку."
+                        },
+                        {
+                            type: "mc", weight: 0.45,
+                            question: "________ how I felt when I opened my backpack at the check-in desk and realised I had grabbed my brother's passport!",
+                            options: ["Imagine", "Wonder", "Suppose", "Consider"],
+                            correct: 0,
+                            explanation: "Емоційне кліше для статті: «Imagine how I felt when...» — «Уявіть, що я відчув, коли...»."
+                        }
+                    ]
+                },
+                {
+                    sectionTitle: "Part 4. Key Word Transformations (Type-in)",
+                    sectionInstructions: "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given in BOLD. Use 2–5 words. (4 × 0.95 pts)",
+                    questions: [
+                        {
+                            type: "writing", weight: 0.95, hint: "Use: WORTH",
+                            question: "Original: You should definitely visit the historic castle if you travel to Edinburgh.\nRewrite: The historic castle is definitely ________________________ if you travel to Edinburgh.",
+                            acceptedAnswers: ["worth visiting"],
+                            explanation: "«Be worth + V-ing» («be worth visiting») — бути вартим відвідування."
+                        },
+                        {
+                            type: "writing", weight: 0.95, hint: "Use: WORSE",
+                            question: "Original: We missed our ferry, and an even worse problem was that all nearby hotels were full.\nRewrite: We missed our ferry, and ________________________, all nearby hotels were full.",
+                            acceptedAnswers: ["to make matters worse"],
+                            explanation: "«To make matters worse» — що ще гірше, на довершення всього."
+                        },
+                        {
+                            type: "writing", weight: 0.95, hint: "Use: DOUBT",
+                            question: "Original: That road trip across Scotland was certainly the best holiday of my life.\nRewrite: ________________________, that road trip across Scotland was the best holiday of my life.",
+                            acceptedAnswers: ["Without a doubt"],
+                            explanation: "«Without a doubt» — без сумніву."
+                        },
+                        {
+                            type: "writing", weight: 0.95, hint: "Use: UP",
+                            question: "Original: Whenever I visit Warsaw, my Polish friend lets me sleep at his apartment.\nRewrite: Whenever I visit Warsaw, my Polish friend ________________________ at his apartment.",
+                            acceptedAnswers: ["puts me up"],
+                            explanation: "«Put somebody up» — поселити когось у себе, дати притулок на ніч / вихідні."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
             );
         }
         // =========================================================================
