@@ -6539,4 +6539,780 @@ window.GET200_B2_TESTS = [
             }
         ]
     },
+  // ================= GRAMMAR MODULES 06–11 & MOCK EXAM (PP. 148–157) =================
+    {
+        id: 5041,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 06 • PP. 148–149",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 06: Relative & Adverbial Clauses",
+        description: "20 questions • Max 11 pts (Defining vs. Non-Defining Clauses, Relative Pronouns & Clauses of Reason, Result, Purpose, Concession & Time, pp. 148–149).",
+        vocab: [
+            { en: "Defining (NO commas) vs. Non-Defining (WITH commas)", uk: "уточнювальні (без ком) vs. описові (з комами)" },
+            { en: ", who / , which / , whose (NO 'that' after commas!)", uk: "після коми займенник 'that' та пропуск займенника заборонені" },
+            { en: "whose + noun | where (place) | when (time)", uk: "чий (приналежність) | де (місце) | коли (час)" },
+            { en: "so that + clause | in order to / so as (not) to + V1", uk: "підрядні речення мети (щоб)" },
+            { en: "although / even though / whereas + clause", uk: "сполучники протиставлення + підмет і присудок" },
+            { en: "in spite of / despite + noun / -ing", uk: "прийменники поступки + іменник або герундій (не речення!)" },
+            { en: "when / as soon as / until + Present Simple (for future)", uk: "у підрядних часу для майбутнього вживаємо Present Simple" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. The woman _____ dog barked at us in the park apologised immediately.",
+                        options: ["who", "whose", "which", "whom"],
+                        correct: 1,
+                        explanation: "Для вираження приналежності перед іменником (dog) вживається whose."
+                    },
+                    {
+                        q: "2. My new laptop, _____ cost me a fortune, keeps freezing every ten minutes!",
+                        options: ["that", "which", "what", "where"],
+                        correct: 1,
+                        explanation: "У Non-Defining реченні (після коми) для предметів дозволено лише which (that заборонено)."
+                    },
+                    {
+                        q: "3. I set my alarm for 6 am _____ I wouldn't miss the early train to London.",
+                        options: ["so that", "in order to", "because", "despite"],
+                        correct: 0,
+                        explanation: "Перед повним підрядним реченням мети (I wouldn't miss) вживаємо so that."
+                    },
+                    {
+                        q: "4. _____ her lack of formal experience, Elena was offered the management position.",
+                        options: ["Although", "In spite of", "However", "Whereas"],
+                        correct: 1,
+                        explanation: "Перед іменниковою фразою (her lack of experience) вживаємо прийменник In spite of."
+                    },
+                    {
+                        q: "5. 1969 was the historic year _____ the first astronauts walked on the Moon.",
+                        options: ["which", "where", "when", "whose"],
+                        correct: 2,
+                        explanation: "Для позначення часу (the historic year) вживається відносний прислівник when."
+                    },
+                    {
+                        q: "6. The English often eat a cooked breakfast, _____ the French prefer a light croissant.",
+                        options: ["whereas", "despite", "so", "in order to"],
+                        correct: 0,
+                        explanation: "Для прямого зіставлення двох фактів вживається сполучник whereas (тоді як)."
+                    },
+                    {
+                        q: "7. Could you please call me _____ you arrive at the station tomorrow?",
+                        options: ["while", "until", "as soon as", "during"],
+                        correct: 2,
+                        explanation: "As soon as (як тільки) + Present Simple для позначення майбутньої дії."
+                    },
+                    {
+                        q: "8. The stall owner, _____ has probably been working since dawn, looks cheerful.",
+                        options: ["that", "who", "which", "whose"],
+                        correct: 1,
+                        explanation: "У Non-Defining реченні (з комами) для людей вживається тільки who."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Grammar Cloze",
+                questions: [
+                    {
+                        q: "9. _____ the heavy rain, the outdoor festival went ahead as planned. [SPITE]",
+                        options: ["Despite of", "In spite of", "Although", "In spite"],
+                        correct: 1,
+                        explanation: "Стійкий прийменник поступки: In spite of + іменник."
+                    },
+                    {
+                        q: "10. She whispered quietly _____ wake the sleeping baby. [SO]",
+                        options: ["so as to not", "so as not to", "so that not", "in order to not"],
+                        correct: 1,
+                        explanation: "Заперечна форма інфінітива мети: so as not to + V1."
+                    },
+                    {
+                        q: "11. _____ he studied very hard, he didn't pass the driving test. [THOUGH]",
+                        options: ["Despite", "Even though", "In spite of", "Whereas"],
+                        correct: 1,
+                        explanation: "Перед підметом і присудком (he studied) вживаємо Even though / Although."
+                    },
+                    {
+                        q: "12. _____ buying the new trainers, I put them on straight away and walked out of the shop.",
+                        options: ["While", "After", "Until", "Whereas"],
+                        correct: 1,
+                        explanation: "After + V-ing позначає дію, що відбулася перед головною дією."
+                    },
+                    {
+                        q: "13. I wanted to go to the rock concert on Friday; _____, all the tickets had already sold out.",
+                        options: ["although", "however", "despite", "whereas"],
+                        correct: 1,
+                        explanation: "Вставне слово контрасту між двома частинами речення, виділене комою: however."
+                    },
+                    {
+                        q: "14. Thomas Edison, _____ inventions changed the modern world, was largely self-educated.",
+                        options: ["who", "whose", "which", "whom"],
+                        correct: 1,
+                        explanation: "Whose + іменник (inventions) — чиї винаходи."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [SPITE]: Although the weather was terrible, we decided to go hiking. → We decided to go hiking _____ terrible weather.",
+                        options: ["in spite of the", "in spite the", "despite of the", "in spite of a"],
+                        correct: 0,
+                        explanation: "Although + речення → in spite of + the + іменник."
+                    },
+                    {
+                        q: "16. Rewrite using [ORDER]: I left home early because I wanted to avoid the rush-hour traffic. → I left home early _____ the rush-hour traffic.",
+                        options: ["in order to avoid", "in order avoiding", "for order to avoid", "in order that avoid"],
+                        correct: 0,
+                        explanation: "Конструкція мети: in order to + V1."
+                    },
+                    {
+                        q: "17. Rewrite using [WHOSE]: That is the boy; his father is a famous orchestra conductor. → That is the boy _____ a famous orchestra conductor.",
+                        options: ["whose father is", "who his father is", "which father is", "whom father is"],
+                        correct: 0,
+                        explanation: "Замінюємо his на відносний займенник whose: whose father is."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'My new printer, that cost me quite a lot of money, keeps breaking down.'",
+                        options: ["which", "what", "who", "whose"],
+                        correct: 0,
+                        explanation: "Після коми у Non-Defining реченні вживаємо which замість that."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Despite it was a difficult language, she decided to learn Mandarin Chinese.'",
+                        options: ["Although", "In spite of", "However", "Because of"],
+                        correct: 0,
+                        explanation: "Після Despite не може йти підмет і присудок (it was) — потрібен сполучник Although."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'I'll send you the photos as soon as I will get back home tonight.'",
+                        options: ["get", "got", "am getting", "would get"],
+                        correct: 0,
+                        explanation: "Після сполучників часу (as soon as) майбутній час замінюється на Present Simple (get)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5042,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 07 • PP. 150–151",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 07: Reported Speech",
+        description: "20 questions • Max 11 pts (Backshift of Tenses, Say vs. Tell, Time/Place Shifts, Reported Questions & Commands, pp. 150–151).",
+        vocab: [
+            { en: "Pres. Simple → Past Simple | Pres. Perf. → Past Perf.", uk: "узгодження часів на крок назад у минуле" },
+            { en: "Past Simple → Past Perfect (had + V3)", uk: "минулий час переходить у передминулий" },
+            { en: "will → would | can → could | may → might | must → had to", uk: "зміна модальних дієслів у непрямій мові" },
+            { en: "say (that) + clause | tell + OBJECT (me/him) + clause", uk: "після tell обов'язково вказуємо адресата (без 'to')" },
+            { en: "now → then | yesterday → the day before | tomorrow → the next day", uk: "зміна обставин часу та місця (here → there)" },
+            { en: "asked (sb) + if/whether/wh-word + SUBJECT + VERB", uk: "прямий порядок слів у непрямих питаннях (без do/does/did)" },
+            { en: "told / asked + OBJECT + (not) to + V1", uk: "накази та прохання передаються через інфінітив з to" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. Dave _____ Debbie that he would meet her for lunch in the school cafeteria.",
+                        options: ["said", "told", "asked", "spoke"],
+                        correct: 1,
+                        explanation: "Перед прямим додатком-адресатом (Debbie) вживається дієслово told."
+                    },
+                    {
+                        q: "2. The police officer told the witnesses _____ the building until he returned.",
+                        options: ["don't leave", "not leave", "not to leave", "to not leaving"],
+                        correct: 2,
+                        explanation: "Заперечний наказ у непрямій мові: told + object + not to + V1."
+                    },
+                    {
+                        q: "3. She asked me where _____ that warm woollen scarf the week before.",
+                        options: ["I had bought", "had I bought", "did I buy", "I have bought"],
+                        correct: 0,
+                        explanation: "У непрямому питанні зберігається прямий порядок слів (підмет I перед присудком had bought)."
+                    },
+                    {
+                        q: "4. Mark said that he _____ going to vote in the student council elections the following month.",
+                        options: ["isn't", "wasn't", "hadn't", "wouldn't"],
+                        correct: 1,
+                        explanation: "Узгодження часів: am/is going to → was going to."
+                    },
+                    {
+                        q: "5. Jenny told Kim that she _____ go to the dentist's that afternoon.",
+                        options: ["must", "has to", "had to", "will have to"],
+                        correct: 2,
+                        explanation: "У непрямій мові must / have to змінюється на had to."
+                    },
+                    {
+                        q: "6. The interviewer asked the footballer _____ he enjoyed playing in the USA.",
+                        options: ["whether", "that", "what", "which"],
+                        correct: 0,
+                        explanation: "Загальне питання (Yes/No) приєднується за допомогою if або whether."
+                    },
+                    {
+                        q: "7. Cathy explained that she _____ when Jane had phoned her the previous evening.",
+                        options: ["wasn't working", "hadn't been working", "didn't work", "isn't working"],
+                        correct: 1,
+                        explanation: "Past Continuous переходить у Past Perfect Continuous: hadn't been working."
+                    },
+                    {
+                        q: "8. He said he would finish the online research for our project _____.",
+                        options: ["tonight", "that night", "last night", "tomorrow"],
+                        correct: 1,
+                        explanation: "При переведенні в непряму мову tonight змінюється на that night."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Grammatical Form Formation & Cloze",
+                questions: [
+                    {
+                        q: "9. 'I don't really enjoy visiting modern art exhibitions,' Sarah said. → Sarah said she _____ modern art exhibitions. [LIKE]",
+                        options: ["doesn't really like", "didn't really like", "hadn't really liked", "wouldn't really like"],
+                        correct: 1,
+                        explanation: "Present Simple (don't like) зсувається в Past Simple (didn't like)."
+                    },
+                    {
+                        q: "10. 'We've been thinking about improving the centre,' he said. → He said they _____ about improving the centre. [THINK]",
+                        options: ["were thinking", "had been thinking", "have been thinking", "thought"],
+                        correct: 1,
+                        explanation: "Present Perfect Continuous переходить у Past Perfect Continuous: had been thinking."
+                    },
+                    {
+                        q: "11. 'Will you wait for me outside the library?' Tom asked me. → Tom asked me if I _____ for him outside the library. [WAIT]",
+                        options: ["will wait", "would wait", "waited", "had waited"],
+                        correct: 1,
+                        explanation: "У непрямому питанні will змінюється на would."
+                    },
+                    {
+                        q: "12. 'Where did you leave your keys?' Mum asked me. → Mum asked me where I _____ my keys. [LEAVE]",
+                        options: ["left", "had left", "have left", "did leave"],
+                        correct: 1,
+                        explanation: "Past Simple (did leave) зсувається в Past Perfect (had left), без інверсії."
+                    },
+                    {
+                        q: "13. Alison said she had visited Frank in hospital the _____ afternoon.",
+                        options: ["yesterday", "previous", "before", "last"],
+                        correct: 1,
+                        explanation: "Yesterday afternoon → the previous afternoon / the afternoon before."
+                    },
+                    {
+                        q: "14. The suspect strongly denied _____ anywhere near the museum on the night of the robbery.",
+                        options: ["to be", "being", "be", "that he is"],
+                        correct: 1,
+                        explanation: "Дієслово повідомлення deny вимагає після себе герундія (-ing): denied being."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [THE]: 'I'm going to buy a new plasma TV tomorrow,' said David. → David said he was going to buy a new TV _____.",
+                        options: ["the next day", "the day before", "the previous day", "the day after tomorrow"],
+                        correct: 0,
+                        explanation: "Tomorrow у непрямій мові змінюється на the next day / the following day."
+                    },
+                    {
+                        q: "16. Rewrite using [WHETHER]: 'Have you booked our concert tickets yet?' Laura asked me. → Laura asked me _____ our concert tickets yet.",
+                        options: ["whether I had booked", "whether had I booked", "whether I have booked", "whether did I book"],
+                        correct: 0,
+                        explanation: "Загальне питання + Present Perfect → whether + підмет + Past Perfect."
+                    },
+                    {
+                        q: "17. Rewrite using [ASKED]: 'Please help me carry these boxes,' Mrs Smith said to us. → Mrs Smith _____ carry those boxes.",
+                        options: ["asked us to", "asked to us", "asked us for", "asked that we"],
+                        correct: 0,
+                        explanation: "Ввічливе прохання: asked + object + to + V1."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'He told to me that he had really enjoyed the theatre performance.'",
+                        options: ["told me", "said me", "told for me", "spoke me"],
+                        correct: 0,
+                        explanation: "Після дієслова tell прийменник to не вживається (told me або said to me)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'She asked me where was I going after the last lesson on Friday.'",
+                        options: ["I was going", "did I go", "was going I", "am I going"],
+                        correct: 0,
+                        explanation: "У непрямому питанні заборонена інверсія: правильно — where I was going."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'They said they had arrived in London two days ago.'",
+                        options: ["before", "since", "later", "previous"],
+                        correct: 0,
+                        explanation: "У непрямій мові ago змінюється на before (two days before)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5043,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 08 • PP. 152–153",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 08: Conditional Sentences",
+        description: "20 questions • Max 11 pts (Zero, 1st, 2nd, 3rd & Mixed Conditionals, Unless, Provided That & As Long As, pp. 152–153).",
+        vocab: [
+            { en: "Zero: If + Present Simple, Present Simple", uk: "загальні факти та регулярні закономірності" },
+            { en: "1st: If / Unless / As long as + Pres. Simple, will + V1", uk: "реальна умова в майбутньому (без will після if/unless!)" },
+            { en: "2nd: If + Past Simple (were), would / could + V1", uk: "нереальна умова в теперішньому або майбутньому" },
+            { en: "3rd: If + Past Perfect (had + V3), would have + V3", uk: "нереальна умова та жаль у минулому" },
+            { en: "Mixed A (Past → Now): If + had V3, would + V1", uk: "дія в минулому вплинула на теперішній результат" },
+            { en: "Mixed B (General → Past): If + Past Simple, would have + V3", uk: "постійна риса вплинула на подію в минулому" },
+            { en: "unless = if ... not", uk: "якщо не (після unless вживаємо стверджувальне дієслово)" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. I'll definitely go to university in September _____ I fail all my final exams.",
+                        options: ["unless", "provided that", "as long as", "in case"],
+                        correct: 0,
+                        explanation: "Unless означає «якщо не» (if I don't fail)."
+                    },
+                    {
+                        q: "2. If I _____ you, I would consult a specialist doctor about those headaches immediately.",
+                        options: ["am", "were", "had been", "would be"],
+                        correct: 1,
+                        explanation: "У 2nd Conditional для поради вживається стійка форма If I were you."
+                    },
+                    {
+                        q: "3. We wouldn't be completely lost right now if you _____ the route online before we left!",
+                        options: ["checked", "would check", "had checked", "have checked"],
+                        correct: 2,
+                        explanation: "Mixed Conditional (Past → Present): умова в минулому потребує Past Perfect (had checked)."
+                    },
+                    {
+                        q: "4. Jasper _____ the regional tennis tournament last month if Gary hadn't entered it.",
+                        options: ["would win", "won", "would have won", "had won"],
+                        correct: 2,
+                        explanation: "3rd Conditional (минулий результат): would have + V3 (would have won)."
+                    },
+                    {
+                        q: "5. If he _____ a more experienced driver, he wouldn't have crashed into the wall yesterday.",
+                        options: ["were", "had been", "would be", "is"],
+                        correct: 0,
+                        explanation: "Mixed Conditional (General trait → Past): постійна якість передається через Past Simple (were)."
+                    },
+                    {
+                        q: "6. I usually feel much more energetic if I _____ jogging early in the morning.",
+                        options: ["will go", "go", "went", "had gone"],
+                        correct: 1,
+                        explanation: "Zero Conditional (регулярна звичка): Present Simple в обох частинах."
+                    },
+                    {
+                        q: "7. I'll lend you my biology notes _____ you promise to give them back before Friday.",
+                        options: ["unless", "as long as", "in case", "even though"],
+                        correct: 1,
+                        explanation: "As long as = за умови, що (1st Conditional)."
+                    },
+                    {
+                        q: "8. If more students _____ for yesterday's career talk, we wouldn't have had to cancel it.",
+                        options: ["signed up", "had signed up", "would sign up", "sign up"],
+                        correct: 1,
+                        explanation: "3rd Conditional (умова в минулому): had signed up."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Grammatical Structure & Verb Formation",
+                questions: [
+                    {
+                        q: "9. My little brother wouldn't behave so badly if our parents _____ here now. [BE]",
+                        options: ["are", "were", "had been", "would be"],
+                        correct: 1,
+                        explanation: "2nd Conditional (нереальна ситуація зараз): were."
+                    },
+                    {
+                        q: "10. I wouldn't have this terrible sore throat today if I _____ cold water yesterday. [NOT / DRINK]",
+                        options: ["didn't drink", "hadn't drunk", "wouldn't drink", "haven't drunk"],
+                        correct: 1,
+                        explanation: "Mixed Conditional (вчорашня дія → сьогоднішній стан): hadn't drunk."
+                    },
+                    {
+                        q: "11. She _____ the job last year if she'd known how early she had to get up. [NOT / TAKE]",
+                        options: ["wouldn't take", "wouldn't have taken", "didn't take", "hadn't taken"],
+                        correct: 1,
+                        explanation: "3rd Conditional: wouldn't have taken."
+                    },
+                    {
+                        q: "12. If I _____ not allergic to seafood, I would have ordered the grilled salmon yesterday.",
+                        options: ["am", "were", "had been", "would be"],
+                        correct: 1,
+                        explanation: "Постійна алергія (теперішній факт) вплинула на вчорашній вибір → Mixed Type B (were)."
+                    },
+                    {
+                        q: "13. We'll come to the picnic provided _____ I finish all my history revision first.",
+                        options: ["if", "that", "unless", "so"],
+                        correct: 1,
+                        explanation: "Стійкий умовний сполучник: provided that (за умови, що)."
+                    },
+                    {
+                        q: "14. If I had passed my driving test last week, I would _____ driving to college today!",
+                        options: ["have", "be", "had", "been"],
+                        correct: 1,
+                        explanation: "Mixed Conditional (Past → Now Continuous): would be driving."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [KNOWN]: I didn't watch the documentary because I didn't know it was on TV. → If I _____ on TV, I would have watched it.",
+                        options: ["had known the documentary was", "knew the documentary was", "have known the documentary was", "would know the documentary was"],
+                        correct: 0,
+                        explanation: "3rd Conditional: If + Past Perfect (had known)."
+                    },
+                    {
+                        q: "16. Rewrite using [UNLESS]: Jack must improve his behaviour at school, or they will expel him. → They will expel Jack _____ his behaviour at school.",
+                        options: ["unless he improves", "unless he doesn't improve", "unless he will improve", "unless he improved"],
+                        correct: 0,
+                        explanation: "Unless уже містить заперечення, тому дієслово стоїть у стверджувальному Present Simple (improves)."
+                    },
+                    {
+                        q: "17. Rewrite using [BE]: You didn't take aspirin two days ago, so you are ill in bed now. → If you had taken aspirin two days ago, you _____ in bed now.",
+                        options: ["wouldn't be ill", "wouldn't have been ill", "won't be ill", "weren't ill"],
+                        correct: 0,
+                        explanation: "Mixed Conditional (результат зараз): wouldn't be ill."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'If I will have enough free time next weekend, I'll help you paint your room.'",
+                        options: ["have", "had", "am having", "would have"],
+                        correct: 0,
+                        explanation: "У підрядному реченні умови (після if) вживаємо Present Simple (have), а не will."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'We wouldn't miss the flight yesterday if we had left for the airport earlier.'",
+                        options: ["wouldn't have missed", "didn't miss", "hadn't missed", "won't miss"],
+                        correct: 0,
+                        explanation: "3rd Conditional (дія стосується yesterday): wouldn't have missed."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Unless you don't hurry up, the museum will be closed by the time we arrive.'",
+                        options: ["hurry", "will hurry", "hurried", "are hurried"],
+                        correct: 0,
+                        explanation: "Подвійне заперечення після unless є помилкою; правильно — Unless you hurry up."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5044,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 09 • PP. 154–155",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 09: Passive & Causative",
+        description: "20 questions • Max 11 pts (Passive Voice Across All Tenses, Modals in Passive, By vs. With & Causative 'Have Something Done', pp. 154–155).",
+        vocab: [
+            { en: "am/is/are + V3 | am/is/are + being + V3", uk: "Present Simple Passive vs. Present Continuous Passive (з being!)" },
+            { en: "was/were + V3 | was/were + being + V3", uk: "Past Simple Passive vs. Past Continuous Passive" },
+            { en: "have/has + been + V3 | had + been + V3", uk: "Present Perfect Passive та Past Perfect Passive" },
+            { en: "will + be + V3 | modal (must/can/should) + be + V3", uk: "майбутній час та модальні дієслова в пасиві" },
+            { en: "by + agent (person/force) | with + instrument/material", uk: "виконавець дії (by) vs. знаряддя/інструмент (with)" },
+            { en: "have / get + OBJECT + V3 (Causative)", uk: "послугу виконує фахівець для нас (не ми самі!)" },
+            { en: "I'm having my car repaired / I had my hair cut", uk: "дієслово have змінюється за часами, V3 стоїть після об'єкта" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Grammar & Context",
+                questions: [
+                    {
+                        q: "1. Please use the side entrance because the main hall _____ at the moment.",
+                        options: ["is redecorated", "is being redecorated", "has redecorated", "was redecorating"],
+                        correct: 1,
+                        explanation: "Дія відбувається прямо зараз (at the moment) у пасиві → Present Continuous Passive: is being redecorated."
+                    },
+                    {
+                        q: "2. Two teenagers _____ by the police yesterday for vandalising the bus stop.",
+                        options: ["were arrested", "arrested", "have been arrested", "were arresting"],
+                        correct: 0,
+                        explanation: "Завершена дія в минулому (yesterday) у пасиві: were arrested."
+                    },
+                    {
+                        q: "3. All mobile phones _____ switched off before students enter the examination room.",
+                        options: ["must be", "must", "must been", "must being"],
+                        correct: 0,
+                        explanation: "Модальне дієслово в пасиві: must + be + V3."
+                    },
+                    {
+                        q: "4. My mum is going to _____ new curtains made by a local tailor next week.",
+                        options: ["make", "have", "be", "do"],
+                        correct: 1,
+                        explanation: "Каузативна конструкція (замовити пошиття у кравця): have + object + V3."
+                    },
+                    {
+                        q: "5. By the end of this week, all the final exam papers _____ by the examiners.",
+                        options: ["will mark", "will be marking", "will have been marked", "have been marked"],
+                        correct: 2,
+                        explanation: "Future Perfect Passive (результат до певного моменту в майбутньому): will have been marked."
+                    },
+                    {
+                        q: "6. Every month I have my hair _____ at the hairdresser's in the town centre.",
+                        options: ["style", "styled", "styling", "to style"],
+                        correct: 1,
+                        explanation: "У конструкції have something done після додатка (my hair) завжди ставимо V3: styled."
+                    },
+                    {
+                        q: "7. Who was this famous adventure novel written _____?",
+                        options: ["with", "from", "by", "of"],
+                        correct: 2,
+                        explanation: "Автор / виконавець дії вводиться прийменником by."
+                    },
+                    {
+                        q: "8. Yesterday, the railway tracks _____ throughout the night so that normal services could resume today.",
+                        options: ["were repairing", "repaired", "were being repaired", "are repaired"],
+                        correct: 2,
+                        explanation: "Тривала пасивна дія в минулому (throughout the night): Past Continuous Passive (were being repaired)."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Grammatical Structure & Verb Formation",
+                questions: [
+                    {
+                        q: "9. This award-winning film _____ by an Italian director in 2005. [DIRECT]",
+                        options: ["directed", "was directed", "has been directed", "was directing"],
+                        correct: 1,
+                        explanation: "Past Simple Passive (in 2005): was directed."
+                    },
+                    {
+                        q: "10. I _____ by a dentist last week, and everything was fine. [HAVE / MY TEETH / CHECK]",
+                        options: ["checked my teeth", "had my teeth checked", "had checked my teeth", "was checked my teeth"],
+                        correct: 1,
+                        explanation: "Послуга у фахівця в минулому: had my teeth checked."
+                    },
+                    {
+                        q: "11. My brother needs _____ soon because the screen is cracked. [HAVE / HIS LAPTOP / REPAIR]",
+                        options: ["to repair his laptop", "to have his laptop repaired", "having repaired his laptop", "to have repaired his laptop"],
+                        correct: 1,
+                        explanation: "Need + to have + object + V3: to have his laptop repaired."
+                    },
+                    {
+                        q: "12. The politician _____ when she suddenly felt unwell. [INTERVIEW]",
+                        options: ["interviewed", "was being interviewed", "was interviewing", "had interviewed"],
+                        correct: 1,
+                        explanation: "Тривала дія в пасиві, перервана іншою подією: was being interviewed."
+                    },
+                    {
+                        q: "13. Have you ever _____ your eyes tested by an optician?",
+                        options: ["have", "had", "been", "got to"],
+                        correct: 1,
+                        explanation: "Present Perfect у каузативній формі: Have you ever had your eyes tested?"
+                    },
+                    {
+                        q: "14. The stolen painting has finally _____ discovered in an abandoned warehouse.",
+                        options: ["be", "been", "being", "was"],
+                        correct: 1,
+                        explanation: "Present Perfect Passive: has + been + V3."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [HAVING]: A local garage is repairing my father's car at the moment. → My father _____ at a local garage at the moment.",
+                        options: ["is having his car repaired", "is having repaired his car", "has his car repairing", "is being repaired his car"],
+                        correct: 0,
+                        explanation: "Present Continuous Causative: is having his car repaired."
+                    },
+                    {
+                        q: "16. Rewrite using [ALLOWED]: They don't allow anyone to eat food inside the computer lab. → Nobody _____ food inside the computer lab.",
+                        options: ["is allowed to eat", "is allowed eating", "allows to eat", "is allowing to eat"],
+                        correct: 0,
+                        explanation: "Пасивна конструкція: Nobody is allowed to eat."
+                    },
+                    {
+                        q: "17. Rewrite using [HAD]: A professional photographer took our family portrait last weekend. → We _____ by a professional photographer last weekend.",
+                        options: ["had our family portrait taken", "had taken our family portrait", "were taken our family portrait", "got our family portrait took"],
+                        correct: 0,
+                        explanation: "Past Simple Causative: had our family portrait taken."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'The new bridge is building across the river at the moment.'",
+                        options: ["is being built", "is built", "has built", "was building"],
+                        correct: 0,
+                        explanation: "Міст будується кимось зараз → Present Continuous Passive: is being built."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'I had cut my hair at the new salon near the central square yesterday.'",
+                        options: ["had my hair cut", "cut my hair had", "was cut my hair", "had cutting my hair"],
+                        correct: 0,
+                        explanation: "Правильний порядок слів у Causative: had + об'єкт (my hair) + V3 (cut)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'The letter was written by a red pen on expensive paper.'",
+                        options: ["with", "from", "of", "at"],
+                        correct: 0,
+                        explanation: "Знаряддя або інструмент, яким виконано дію (a red pen), вводиться прийменником with."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5045,
+        unitNum: 11,
+        unitBadge: "GRAMMAR 10–11 • MOCK EXAM",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Grammar 10–11 & Mock Exam: Subjunctive, Inversion, Wishes & Final Review",
+        description: "20 questions • Max 11 pts (Subjunctive Mood, Negative Inversion, Cleft Sentences, Wishes/Regrets, It's High Time & Comprehensive B2 Grammar Review, pp. 140–157).",
+        vocab: [
+            { en: "suggest / insist / essential + (that) + S + V1 (bare inf.)", uk: "Subjunctive: дієслово без -s та без to (that he arrive / stay)" },
+            { en: "Never / Rarely / Hardly + Aux + S + V (Inversion)", uk: "інверсія (питальний порядок слів) після заперечних прислівників" },
+            { en: "No sooner had + S + V3 + than... | Not until... did + S + V1", uk: "щойно... як... | лише коли..." },
+            { en: "What + S + V + is/was... (Cleft sentences)", uk: "емфатичні конструкції для логічного виділення" },
+            { en: "wish / if only + Past Simple (now) | + Past Perfect (past)", uk: "жаль про теперішнє (Past Simple) або про минуле (had + V3)" },
+            { en: "wish + sb/sth + would + V1 (annoyance / external change)", uk: "роздратування або бажання, щоб інша особа/погода змінилася" },
+            { en: "It's (high) time + S + Past Simple | I'd rather + S + Past Simple", uk: "давно пора щось зробити | я б волів, щоб ти зробив..." }
+        ],
+        sections: [
+            {
+                title: "Part 1. Subjunctive, Inversion, Clefts & Wishes",
+                questions: [
+                    {
+                        q: "1. The committee insisted that every member _____ the confidential report before Friday's vote.",
+                        options: ["reads", "read", "to read", "reading"],
+                        correct: 1,
+                        explanation: "Після дієслів вимоги/пропозиції (insist, suggest, recommend) вживається Subjunctive — голий інфінітив без закінчення -s (read)."
+                    },
+                    {
+                        q: "2. No sooner _____ the front door than the telephone started ringing in the hallway.",
+                        options: ["I had unlocked", "did I unlock", "had I unlocked", "I unlocked"],
+                        correct: 2,
+                        explanation: "Після No sooner на початку речення обов'язкова інверсія з Past Perfect: had I unlocked ... than."
+                    },
+                    {
+                        q: "3. It's high time the local authorities _____ something about the traffic congestion in the city centre.",
+                        options: ["do", "will do", "have done", "did"],
+                        correct: 3,
+                        explanation: "Після виразу It's (high) time вживається форма Past Simple (did) для позначення дії, яку давно пора виконати."
+                    },
+                    {
+                        q: "4. Hardly _____ reached the base camp when a fierce blizzard struck.",
+                        options: ["we had", "had we", "did we", "we have"],
+                        correct: 1,
+                        explanation: "Негативна інверсія: Hardly had + підмет + V3 ... when."
+                    },
+                    {
+                        q: "5. _____ impressed local residents most was how bright the renovated reading hall looks now.",
+                        options: ["That", "It", "What", "Which"],
+                        correct: 2,
+                        explanation: "Емфатичне речення (What-cleft): What impressed residents most was..."
+                    },
+                    {
+                        q: "6. We realised we had packed enough warm clothing, yet we wished we _____ extra batteries.",
+                        options: ["brought", "would bring", "had brought", "bring"],
+                        correct: 2,
+                        explanation: "Жаль про минулу ситуацію передається конструкцією wish + Past Perfect (had brought)."
+                    },
+                    {
+                        q: "7. I wish my neighbours _____ stop playing loud video games after midnight!",
+                        options: ["will", "would", "had", "did"],
+                        correct: 1,
+                        explanation: "Для вираження роздратування поведінкою інших людей вживається wish + would + V1."
+                    },
+                    {
+                        q: "8. I'd _____ you didn't mention the surprise party to Leo until Friday evening.",
+                        options: ["better", "rather", "prefer", "wish"],
+                        correct: 1,
+                        explanation: "Конструкція ввічливого побажання іншій особі: would ('d) rather + підмет + Past Simple."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Cumulative B2 Grammar Formation (Modules 01–11)",
+                questions: [
+                    {
+                        q: "9. Rarely _____ such a breathtaking view over the valley at sunrise. [I / SEE]",
+                        options: ["I have seen", "have I seen", "I saw", "did I saw"],
+                        correct: 1,
+                        explanation: "Після прислівника Rarely на початку речення потрібна інверсія: have I seen."
+                    },
+                    {
+                        q: "10. The doctor recommended that he _____ sugar from his diet completely. [ELIMINATE]",
+                        options: ["eliminates", "eliminate", "to eliminate", "eliminating"],
+                        correct: 1,
+                        explanation: "Subjunctive після recommend that: базова форма дієслова без -s (eliminate)."
+                    },
+                    {
+                        q: "11. I wish Jack _____ me his new phone number before he moved away. [GIVE]",
+                        options: ["gave", "would give", "had given", "gives"],
+                        correct: 2,
+                        explanation: "Жаль про минулу подію (before he moved away): Past Perfect (had given)."
+                    },
+                    {
+                        q: "12. It's high time we _____ packing — the airport shuttle arrives in forty minutes! [START]",
+                        options: ["start", "started", "will start", "have started"],
+                        correct: 1,
+                        explanation: "It's high time + підмет + Past Simple (started)."
+                    },
+                    {
+                        q: "13. _____ you were offered a scholarship to study in Canada, would you accept it?",
+                        options: ["Unless", "Suppose", "Provided", "In case"],
+                        correct: 1,
+                        explanation: "Suppose / Supposing (припустімо, що) вводить гіпотетичну умову 2nd Conditional."
+                    },
+                    {
+                        q: "14. Both of my cousins live in Lviv, but _____ of them has ever visited Odesa.",
+                        options: ["none", "neither", "either", "both"],
+                        correct: 1,
+                        explanation: "Для двох осіб (Both of my cousins) у запереченні вживаємо neither (+ дієслово в однині has)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction (B2 Exam Traps)",
+                questions: [
+                    {
+                        q: "15. Rewrite using [SOONER]: I had just fallen asleep when my phone buzzed with a message. → No _____ asleep than my phone buzzed.",
+                        options: ["sooner had I fallen", "sooner I had fallen", "sooner did I fall", "sooner I fell"],
+                        correct: 0,
+                        explanation: "Інверсія з No sooner: No sooner had I fallen ... than."
+                    },
+                    {
+                        q: "16. Rewrite using [WISH]: I regret not applying for that summer internship in Warsaw. → I _____ for that summer internship in Warsaw.",
+                        options: ["wish I had applied", "wish I applied", "wish I would apply", "wish I have applied"],
+                        correct: 0,
+                        explanation: "Regret + -ing (жаль про минуле) → wish + Past Perfect (wish I had applied)."
+                    },
+                    {
+                        q: "17. Rewrite using [RATHER]: I'd prefer you not to tell anyone about our travel plans yet. → I _____ tell anyone about our travel plans yet.",
+                        options: ["would rather you didn't", "would rather you don't", "would rather you hadn't", "would rather not you"],
+                        correct: 0,
+                        explanation: "Would rather + інший підмет (you) + Past Simple (didn't tell)."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Not until the concert ended I realised that I had left my coat in the cloakroom.'",
+                        options: ["did I realise", "I had realised", "realised I", "was I realising"],
+                        correct: 0,
+                        explanation: "Після Not until на початку речення в головній частині потрібна інверсія: did I realise."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'I wish I would have enough money to travel around Scandinavia this summer.'",
+                        options: ["had", "have", "had had", "will have"],
+                        correct: 0,
+                        explanation: "Зі статовим дієсловом have для бажання щодо теперішнього вживаємо Past Simple (had), а не would have."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'It is essential that every applicant submits their portfolio before the deadline.'",
+                        options: ["submit", "submitted", "to submit", "submitting"],
+                        correct: 0,
+                        explanation: "Після конструкції It is essential that вживається Subjunctive (submit без закінчення -s)."
+                    }
+                ]
+            }
+        ]
+    }
 ];
