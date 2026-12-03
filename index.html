@@ -4730,8 +4730,7 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
 
         function VocabTrainerModal({ test, initialMode, category, onClose }) {
             const [mode, setMode] = useState(initialMode || "flashcards"); // "flashcards" | "memory"
-            const vocabList = useMemo(() => OXFORD_B2_VOCAB[test.id] || [], [test.id]);
-
+          const vocabList = useMemo(() => OXFORD_B2_VOCAB[test.id] || (Array.isArray(test.vocab) ? test.vocab : []), [test]);
             // --- Flashcards State ---
             const [deck, setDeck] = useState(() => [...vocabList]);
             const [cardIndex, setCardIndex] = useState(0);
@@ -6144,7 +6143,7 @@ item.isLocked ? `${item.label} 🔒` : item.label
                 ),
 
                 activeTest && (
-                 (activeMode === "flashcards" || activeMode === "memory") && OXFORD_B2_VOCAB[activeTest.id]
+                 (activeMode === "flashcards" || activeMode === "memory") && (OXFORD_B2_VOCAB[activeTest.id] || (Array.isArray(activeTest.vocab) && activeTest.vocab.length > 0))
                      ? h(VocabTrainerModal, { test: activeTest, initialMode: activeMode, category: activeTab, onClose: closeTest })
                      : isBuiltInQuiz(activeTest)
                          ? h(EmbeddedQuizModal, { test: activeTest, category: activeTab, onClose: closeTest })
