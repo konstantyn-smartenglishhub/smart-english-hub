@@ -2728,4 +2728,657 @@ window.GET200_B2_TESTS = [
             }
         ]
     },
+  // ================= UNIT 05 (SCIENCE & TECHNOLOGY) =================
+    {
+        id: 5017,
+        unitNum: 5,
+        unitBadge: "UNIT 05 • VOCABULARY",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 05: Vocabulary (Science, Gadgets, ICT & Technical Failures)",
+        description: "20 questions • Max 11 pts (Areas of Science, Scientific Research, Devices & ICT Troubleshooting, pp. 72–75).",
+        vocab: [
+            { en: "archaeology / archaeologist", uk: "археологія / археолог" },
+            { en: "oceanography / meteorologist", uk: "океанографія / метеоролог" },
+            { en: "satnav", uk: "супутниковий навігатор" },
+            { en: "cordless kettle", uk: "бездротовий електрочайник" },
+            { en: "have an influence on", uk: "мати вплив на" },
+            { en: "carry out an experiment", uk: "проводити експеримент" },
+            { en: "keep a record of", uk: "вести запис / облік" },
+            { en: "write up the findings", uk: "письмово оформити результати" },
+            { en: "refer to the manual", uk: "звернутися до інструкції" },
+            { en: "ink cartridge", uk: "чорнильний картридж" },
+            { en: "dispose of old batteries", uk: "утилізувати старі батарейки" },
+            { en: "plug into the socket", uk: "увімкнути в розетку" },
+            { en: "key in a password", uk: "ввести пароль" },
+            { en: "minimise a window", uk: "згорнути вікно" },
+            { en: "bounce back", uk: "повернутися назад (про електронний лист)" },
+            { en: "buffering", uk: "буферизація" },
+            { en: "identity fraud", uk: "крадіжка особистих даних (шахрайство)" },
+            { en: "out of order", uk: "несправний / не працює" },
+            { en: "power cut", uk: "відключення електроенергії" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Research, Gadgets & Troubleshooting)",
+                questions: [
+                    {
+                        q: "1. Major scientific inventions have had a huge _____ on modern society and everyday communication.",
+                        options: ["effect", "influence", "result", "control"],
+                        correct: 1,
+                        explanation: "Стійке словосполучення: have an influence on sth (мати вплив на щось)."
+                    },
+                    {
+                        q: "2. In chemistry lessons, we always follow instructions, _____ a record of what happens, and later write up our findings.",
+                        options: ["keep", "hold", "do", "put"],
+                        correct: 0,
+                        explanation: "Keep a record of — вести запис / облік результатів."
+                    },
+                    {
+                        q: "3. Before operating any new electrical appliance, you should _____ to the user manual.",
+                        options: ["consult", "refer", "look", "check"],
+                        correct: 1,
+                        explanation: "Refer to the manual — звернутися до інструкції з експлуатації."
+                    },
+                    {
+                        q: "4. Please _____ your debit card into the Chip and Pin reader and enter your PIN.",
+                        options: ["plug", "insert", "attach", "key"],
+                        correct: 1,
+                        explanation: "Insert a card — вставити картку в термінал чи банкомат."
+                    },
+                    {
+                        q: "5. Avoid leaving your computer screen cluttered — _____ any windows you are not currently using.",
+                        options: ["shorten", "lower", "reduce", "minimise"],
+                        correct: 3,
+                        explanation: "Minimise a window / file — згорнути вікно на екрані."
+                    },
+                    {
+                        q: "6. My laptop _____ just before I could save my history essay, and a virus deleted half my files.",
+                        options: ["broke", "crashed", "fell", "dropped"],
+                        correct: 1,
+                        explanation: "Crash — раптово вийти з ладу / зависнути з втратою даних (про комп'ютер)."
+                    },
+                    {
+                        q: "7. While I was watching catch-up TV, the video kept _____ because of a slow broadband connection.",
+                        options: ["loading", "freezing", "buffering", "sticking"],
+                        correct: 2,
+                        explanation: "Buffering — буферизація потокового відео при повільному інтернеті."
+                    },
+                    {
+                        q: "8. All the emails I sent to my tutor _____ back immediately due to a problem with the mail server.",
+                        options: ["jumped", "bounced", "turned", "came"],
+                        correct: 1,
+                        explanation: "Bounce back — повернутися відправнику (про електронний лист, який не дійшов)."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Open Cloze",
+                questions: [
+                    {
+                        q: "9. The _____ of penicillin changed modern medicine forever. [DISCOVER]",
+                        options: ["discovering", "discovery", "discoverer", "discovered"],
+                        correct: 1,
+                        explanation: "Discovery — відкриття."
+                    },
+                    {
+                        q: "10. An _____ studies the internal structure of human and animal bodies. [ANATOMY]",
+                        options: ["anatomical", "anatomist", "anatomy", "anatomically"],
+                        correct: 1,
+                        explanation: "Anatomist — анатом (фахівець з анатомії)."
+                    },
+                    {
+                        q: "11. Using _____ texting makes writing messages on a touchscreen much faster. [PREDICT]",
+                        options: ["prediction", "predictive", "predicting", "predicted"],
+                        correct: 1,
+                        explanation: "Predictive texting — інтелектуальне введення тексту (Т9)."
+                    },
+                    {
+                        q: "12. Please open the _____ I sent you in my previous email. [ATTACH]",
+                        options: ["attaching", "attachment", "attached", "attach"],
+                        correct: 1,
+                        explanation: "Attachment — вкладення (файл, прикріплений до електронного листа)."
+                    },
+                    {
+                        q: "13. Always dispose _____ old batteries in a designated recycling bin rather than regular waste.",
+                        options: ["away", "of", "out", "off"],
+                        correct: 1,
+                        explanation: "Dispose of sth — утилізувати / позбутися чогось."
+                    },
+                    {
+                        q: "14. The ticket machine at the station is _____ of order today, so buy your ticket on the train.",
+                        options: ["off", "out", "away", "without"],
+                        correct: 1,
+                        explanation: "Out of order — несправний / не працює (про автомат, ліфт, прилад)."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [CARRIED]: We did several chemistry tests in the laboratory yesterday. → We _____ in the laboratory yesterday.",
+                        options: ["carried out several chemistry experiments", "carried on several chemistry experiments", "carried off several chemistry experiments", "carried up several chemistry experiments"],
+                        correct: 0,
+                        explanation: "Carry out an experiment / test — проводити експеримент / дослід."
+                    },
+                    {
+                        q: "16. Rewrite using [KEY]: Type your secret code to enter the online banking website. → You must _____ to enter the online banking website.",
+                        options: ["key in your password", "key on your password", "key up your password", "key out your password"],
+                        correct: 0,
+                        explanation: "Key in a password / PIN — ввести пароль або пін-код з клавіатури."
+                    },
+                    {
+                        q: "17. Rewrite using [DATE]: Make sure you have the newest version of your security software installed. → Make sure your security software _____.",
+                        options: ["is up-to-date", "is up-to-day", "is on-to-date", "is in-to-date"],
+                        correct: 0,
+                        explanation: "Be up-to-date — бути оновленим, сучасним."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'My cousin is studying oceanology at university because he loves marine ecosystems.'",
+                        options: ["oceanography", "oceanology", "oceanic", "oceanist"],
+                        correct: 0,
+                        explanation: "Назва науки англійською — oceanography (океанографія)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Every time I click at that website link, an error message pops up.'",
+                        options: ["on", "to", "for", "with"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: click on a link (натиснути на посилання)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'We couldn't save our document because there was a sudden electricity cut.'",
+                        options: ["power", "energy", "current", "voltage"],
+                        correct: 0,
+                        explanation: "Відключення електроенергії англійською — power cut."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5018,
+        unitNum: 5,
+        unitBadge: "UNIT 05 • READING & SPEAKING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 05: Reading & Speaking (Gadgets, Sci-Fi, Genetics & Exhibitions)",
+        description: "20 questions • Max 11 pts (Customer Service, Sci-Fi Reviews, Genetics Ethics & Discussing Science Exhibitions, pp. 78–81).",
+        vocab: [
+            { en: "frown", uk: "хмуритися, насупитися" },
+            { en: "quote (an order number)", uk: "називати (номер замовлення)" },
+            { en: "replacement", uk: "заміна (нового товару замість несправного)" },
+            { en: "simultaneously", uk: "одночасно" },
+            { en: "enclosed receipt", uk: "чек, що додається" },
+            { en: "make full use of", uk: "повною мірою використовувати" },
+            { en: "realistic / nightmare", uk: "реалістичний / нічний кошмар" },
+            { en: "ignore", uk: "ігнорувати, не звертати уваги" },
+            { en: "sharp (at 8.30 sharp)", uk: "рівно, точно (о 8:30)" },
+            { en: "dress up as", uk: "вбратися, переодягнутися кимось" },
+            { en: "drop off", uk: "висадити (з машини), завезти" },
+            { en: "raise concerns", uk: "викликати занепокоєння" },
+            { en: "restrain", uk: "стримувати, утримувати (силою)" },
+            { en: "point out", uk: "вказати, зауважити" },
+            { en: "inherited illnesses", uk: "спадкові захворювання" },
+            { en: "controversial", uk: "суперечливий, дискусійний" },
+            { en: "be of interest to", uk: "становити інтерес для" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Customer Care, Sci-Fi & Genetics)",
+                questions: [
+                    {
+                        q: "1. Please keep the _____ receipt, as you will need it to prove the date of purchase under the guarantee.",
+                        options: ["closed", "inside", "enclosed", "wrapped"],
+                        correct: 2,
+                        explanation: "Enclosed receipt — чек, що додається всередині упаковки або листа."
+                    },
+                    {
+                        q: "2. The device carries a two-year guarantee, so if it develops a fault, we will send you a free _____.",
+                        options: ["change", "exchange", "replacement", "return"],
+                        correct: 2,
+                        explanation: "Replacement — новий товар, наданий на заміну несправного."
+                    },
+                    {
+                        q: "3. Using two monitors allows writers to view and edit different documents _____.",
+                        options: ["together", "instantly", "equally", "simultaneously"],
+                        correct: 3,
+                        explanation: "Simultaneously — одночасно, у той самий момент."
+                    },
+                    {
+                        q: "4. Please do not be late, as the head teacher will give an opening speech at 8.30 _____.",
+                        options: ["sharp", "exact", "point", "straight"],
+                        correct: 0,
+                        explanation: "At 8.30 sharp — рівно о 8:30, без запізнення."
+                    },
+                    {
+                        q: "5. Because parking near the hall is _____, parents must drop students off outside the main gate.",
+                        options: ["stopped", "closed", "restricted", "banned"],
+                        correct: 2,
+                        explanation: "Parking is restricted — паркування обмежене."
+                    },
+                    {
+                        q: "6. Advances in genetics help doctors identify _____ diseases and reduce human suffering.",
+                        options: ["infected", "inherited", "contagious", "caught"],
+                        correct: 1,
+                        explanation: "Inherited diseases / illnesses — спадкові захворювання."
+                    },
+                    {
+                        q: "7. However, many citizens have _____ concerns about the ethical limits of human cloning.",
+                        options: ["lifted", "grown", "raised", "risen"],
+                        correct: 2,
+                        explanation: "Raise concerns — викликати занепокоєння, порушувати питання."
+                    },
+                    {
+                        q: "8. During the debate, a leading geneticist _____ out that human cloning is strictly illegal.",
+                        options: ["showed", "told", "pointed", "spoke"],
+                        correct: 2,
+                        explanation: "Point out — вказати, звернути увагу на важливий факт."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Speaking Phrases",
+                questions: [
+                    {
+                        q: "9. The tablet was wrapped in bubble wrap to prevent damage during _____. [TRANSPORT]",
+                        options: ["transporting", "transportation", "transporter", "transported"],
+                        correct: 1,
+                        explanation: "Damage during transportation — пошкодження під час транспортування."
+                    },
+                    {
+                        q: "10. The CGI monsters in the movie were so _____ that young children cried. [REAL]",
+                        options: ["reality", "realistic", "realise", "really"],
+                        correct: 1,
+                        explanation: "Realistic — реалістичний, правдоподібний."
+                    },
+                    {
+                        q: "11. Human cloning remains one of the most _____ topics in modern science. [CONTROVERSY]",
+                        options: ["controversially", "controversial", "controversies", "controvert"],
+                        correct: 1,
+                        explanation: "Controversial — суперечливий, дискусійний."
+                    },
+                    {
+                        q: "12. She stared at the fifteen identical children in utter _____. [AMAZE]",
+                        options: ["amazing", "amazement", "amazed", "amazingly"],
+                        correct: 1,
+                        explanation: "In utter amazement — у цілковитому подиві / здивуванні."
+                    },
+                    {
+                        q: "13. This science exhibition would be _____ interest to me because I love robotics.",
+                        options: ["in", "of", "for", "with"],
+                        correct: 1,
+                        explanation: "Be of interest to sb — становити інтерес для когось."
+                    },
+                    {
+                        q: "14. Personally, I would go _____ the invention of antibiotics because it saved millions of lives.",
+                        options: ["to", "for", "on", "with"],
+                        correct: 1,
+                        explanation: "Go for (an option) — обрати певний варіант."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [QUOTE]: Please tell us your order number when you phone our helpdesk. → Please _____ when you phone our helpdesk.",
+                        options: ["quote your order number", "quote on your order number", "quote to your order number", "quote for your order number"],
+                        correct: 0,
+                        explanation: "Quote an order / reference number — назвати номер замовлення."
+                    },
+                    {
+                        q: "16. Rewrite using [IGNORED]: The captain paid no attention to the engineer's advice about the planet. → The captain _____ about the planet.",
+                        options: ["ignored the engineer's advice", "ignored to the engineer's advice", "ignored on the engineer's advice", "ignored of the engineer's advice"],
+                        correct: 0,
+                        explanation: "Ignore sth — ігнорувати щось (прямий додаток без прийменника)."
+                    },
+                    {
+                        q: "17. Rewrite using [DRESS]: Everyone is asked to wear costumes of famous sci-fi characters at the party. → Everyone is asked to _____ famous sci-fi characters.",
+                        options: ["dress up as", "dress on as", "dress in as", "dress out as"],
+                        correct: 0,
+                        explanation: "Dress up as — переодягнутися / вбратися кимось."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'Make complete use of the user manual to set up your new tablet.'",
+                        options: ["full", "whole", "total", "entire"],
+                        correct: 0,
+                        explanation: "Стійке словосполучення: make full use of sth (повною мірою скористатися)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'I had a terrible nightdream after watching that monster movie.'",
+                        options: ["nightmare", "nightfall", "nightcap", "nightshift"],
+                        correct: 0,
+                        explanation: "Нічний кошмар англійською — nightmare."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Many citizens have risen concerns about the future of human cloning.'",
+                        options: ["raised", "lifted", "grown", "arisen"],
+                        correct: 0,
+                        explanation: "Перехідне дієслово: raise concerns (викликати занепокоєння)."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5019,
+        unitNum: 5,
+        unitBadge: "UNIT 05 • USE OF ENGLISH",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 05: Use of English (Homonyms, Verb Patterns & Transformations)",
+        description: "20 questions • Max 11 pts (Lexical Homonyms, Prepositions, Causative 'Have', Conditionals & Sentence Transformations, pp. 82–83).",
+        vocab: [
+            { en: "bring up a subject", uk: "порушити тему / питання" },
+            { en: "drag an icon", uk: "перетягнути значок (мишею)" },
+            { en: "recover files", uk: "відновити файли" },
+            { en: "run a program / a shop", uk: "запустити програму / керувати магазином" },
+            { en: "post a parcel / a comment", uk: "відправити посилку / залишити коментар" },
+            { en: "keep up with", uk: "встигати за / йти в ногу з" },
+            { en: "save a file / save money", uk: "зберегти файл / заощаджувати гроші" },
+            { en: "telephone / marry someone", uk: "зателефонувати / одружитися з (без прийменника!)" },
+            { en: "lend vs borrow", uk: "позичати комусь проти позичати в когось" },
+            { en: "approve of", uk: "схвалювати щось" },
+            { en: "insist on + V-ing", uk: "наполягати на чомусь" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (Homonyms & Collocations)",
+                questions: [
+                    {
+                        q: "1. Choose ONE word that fits BOTH gaps: 'We tried to ___ the new software, but it crashed.' / 'My uncle has ___ an electronics store for ten years.'",
+                        options: ["installed", "run", "shut", "opened"],
+                        correct: 1,
+                        explanation: "Run a program (запустити програму) та run a store (керувати магазином)."
+                    },
+                    {
+                        q: "2. Choose ONE word that fits BOTH gaps: 'Remember to ___ this file on your flash drive!' / 'It takes months to ___ enough money for a new laptop.'",
+                        options: ["put", "save", "store", "keep"],
+                        correct: 1,
+                        explanation: "Save a file (зберегти файл) та save money (заощаджувати гроші)."
+                    },
+                    {
+                        q: "3. Choose ONE word that fits BOTH gaps: 'Did you ___ the parcel at the post office?' / 'How many comments did you ___ on the tech blog?'",
+                        options: ["send", "write", "post", "mail"],
+                        correct: 2,
+                        explanation: "Post a parcel (відправити посилку) та post a comment (опублікувати коментар)."
+                    },
+                    {
+                        q: "4. Choose ONE word that fits BOTH gaps: 'Don't ___ your phone in a loose pocket.' / 'It's tough to ___ up with every new software update.'",
+                        options: ["keep", "hold", "put", "stay"],
+                        correct: 0,
+                        explanation: "Keep your phone (тримати телефон) та keep up with (встигати за оновленнями)."
+                    },
+                    {
+                        q: "5. Click and _____ the file icon directly into the archive folder on your desktop.",
+                        options: ["pull", "drag", "draw", "push"],
+                        correct: 1,
+                        explanation: "Drag an icon — перетягнути значок мишею по екрану."
+                    },
+                    {
+                        q: "6. The IT specialist managed to _____ all the accidentally deleted files from the hard drive.",
+                        options: ["recover", "discover", "uncover", "cover"],
+                        correct: 0,
+                        explanation: "Recover files — відновити втрачені або видалені файли."
+                    },
+                    {
+                        q: "7. Many parents don't approve _____ children spending hours on social networking sites.",
+                        options: ["for", "with", "of", "on"],
+                        correct: 2,
+                        explanation: "Approve of sth / sb doing sth — схвалювати щось."
+                    },
+                    {
+                        q: "8. Nobody wanted to bring _____ the subject of the failed IT project during the meeting.",
+                        options: ["on", "out", "up", "over"],
+                        correct: 2,
+                        explanation: "Bring up a subject — порушити тему в розмові."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Grammar Structures",
+                questions: [
+                    {
+                        q: "9. Please check the _____ of your password — both upper and lower case matter. [SPELL]",
+                        options: ["spelled", "spelling", "speller", "spells"],
+                        correct: 1,
+                        explanation: "Spelling — правопис / правильне написання."
+                    },
+                    {
+                        q: "10. The _____ of a new operating system takes about twenty minutes. [INSTALL]",
+                        options: ["installing", "installation", "installer", "installed"],
+                        correct: 1,
+                        explanation: "Installation — встановлення програми чи системи."
+                    },
+                    {
+                        q: "11. We hired an IT specialist for the _____ of our lost database files. [RECOVER]",
+                        options: ["recovering", "recovery", "recovered", "recover"],
+                        correct: 1,
+                        explanation: "Recovery — відновлення даних."
+                    },
+                    {
+                        q: "12. Our teacher gave a clear _____ of how to use spreadsheets. [EXPLAIN]",
+                        options: ["explanatory", "explanation", "explaining", "explained"],
+                        correct: 1,
+                        explanation: "Explanation — пояснення."
+                    },
+                    {
+                        q: "13. Make sure you back _____ all your photos onto an external drive before reinstalling Windows.",
+                        options: ["out", "off", "up", "in"],
+                        correct: 2,
+                        explanation: "Back up files — зробити резервну копію файлів."
+                    },
+                    {
+                        q: "14. We ran out _____ time and couldn't finish the final coding task.",
+                        options: ["from", "of", "off", "with"],
+                        correct: 1,
+                        explanation: "Run out of time — вичерпати час."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [HAD]: Someone stole my smartphone while I was shopping yesterday. → I _____ while I was shopping yesterday.",
+                        options: ["had my smartphone stolen", "had stolen my smartphone", "got my smartphone steal", "was having my smartphone steal"],
+                        correct: 0,
+                        explanation: "Каузативна конструкція для неприємного досвіду: have something done (had my smartphone stolen)."
+                    },
+                    {
+                        q: "16. Rewrite using [INSIST]: My parents keep telling me that I must study computer science. → My parents _____ computer science.",
+                        options: ["insist on my studying", "insist to study", "insist me studying", "insist for my studying"],
+                        correct: 0,
+                        explanation: "Insist on (someone / my) + V-ing — наполягати на чомусь."
+                    },
+                    {
+                        q: "17. Rewrite using [SHUT]: I didn't know you needed the laptop, so I turned it off. → If I had known you needed the laptop, I _____.",
+                        options: ["wouldn't have shut it down", "wouldn't shut it down", "hadn't shut it down", "didn't shut it down"],
+                        correct: 0,
+                        explanation: "Third Conditional (нереальна умова в минулому): If + Past Perfect, would(n't) have + V3."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'I telephoned to my father immediately to tell him that my train was delayed.'",
+                        options: ["telephoned", "telephoned at", "telephoned for", "telephoned with"],
+                        correct: 0,
+                        explanation: "Дієслово telephone (як і phone / call) вживається без прийменника to."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'Could you borrow me your external hard drive for the weekend?'",
+                        options: ["lend", "loan", "rent", "owe"],
+                        correct: 0,
+                        explanation: "Позичити комусь — lend someone something (borrow — взяти в борг у когось)."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Jessica married with the founder of a successful software company.'",
+                        options: ["married", "married to", "married on", "married at"],
+                        correct: 0,
+                        explanation: "У активному стані дієслово marry вживається без прийменника: marry someone."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 5020,
+        unitNum: 5,
+        unitBadge: "UNIT 05 • WRITING",
+        isStandard20: true,
+        maxGrade: 11,
+        title: "Get 200(2) — Unit 05: Writing (Science Exhibitions & Essay on Driverless Cars)",
+        description: "20 questions • Max 11 pts (Informal Letter Phrases, For/Against Essay Linkers & Autonomous Vehicles Vocabulary, pp. 84–85).",
+        vocab: [
+            { en: "deal with (a subject)", uk: "вивчати / розглядати (тему)" },
+            { en: "inspiring", uk: "надихаючий, захопливий" },
+            { en: "strongly recommend", uk: "наполегливо рекомендувати" },
+            { en: "on display", uk: "представлений на виставці" },
+            { en: "make the biggest impression on", uk: "справити найбільше враження на" },
+            { en: "driverless / automatic cars", uk: "безпілотні / автоматичні автомобілі" },
+            { en: "reliable", uk: "надійний" },
+            { en: "prevent accidents and collisions", uk: "запобігати аваріям і зіткненням" },
+            { en: "lack of control", uk: "відсутність контролю" },
+            { en: "catastrophic", uk: "катастрофічний" },
+            { en: "total chaos", uk: "цілковитий хаос" },
+            { en: "casualties", uk: "постраждалі, жертви (аварії)" },
+            { en: "hand over responsibility", uk: "передавати відповідальність" }
+        ],
+        sections: [
+            {
+                title: "Part 1. Multiple Choice Cloze (For & Against Essay: Driverless Cars)",
+                questions: [
+                    {
+                        q: "1. Technology is advancing rapidly, and road transport is one sector greatly _____ by automation.",
+                        options: ["effected", "affected", "influenced", "changed"],
+                        correct: 1,
+                        explanation: "Be affected by sth — зазнавати впливу чогось (affect — дієслово, effect — іменник)."
+                    },
+                    {
+                        q: "2. Supporters argue that _____ cars will eliminate human error and make journeys safer.",
+                        options: ["driverless", "pilotless", "unmanned", "riderless"],
+                        correct: 0,
+                        explanation: "Driverless cars — безпілотні автомобілі."
+                    },
+                    {
+                        q: "3. Automated sensors can react faster than humans to prevent road accidents and _____.",
+                        options: ["crashes", "hits", "collisions", "bumps"],
+                        correct: 2,
+                        explanation: "Prevent accidents and collisions — запобігати аваріям і зіткненням."
+                    },
+                    {
+                        q: "4. Furthermore, fewer city parking spaces would be needed if cars could _____ off passengers and park themselves.",
+                        options: ["let", "put", "leave", "drop"],
+                        correct: 3,
+                        explanation: "Drop off passengers — висаджувати пасажирів."
+                    },
+                    {
+                        q: "5. On the other _____, critics worry about the ethical and practical risks of full automation.",
+                        options: ["side", "hand", "part", "view"],
+                        correct: 1,
+                        explanation: "Вставний зворот контрасту в есе: On the other hand (з іншого боку)."
+                    },
+                    {
+                        q: "6. Many drivers feel uneasy about the complete _____ of human control over the vehicle.",
+                        options: ["loss", "miss", "lack", "shortage"],
+                        correct: 2,
+                        explanation: "Lack of control — відсутність контролю."
+                    },
+                    {
+                        q: "7. If an onboard computer broke _____ at high speed on a motorway, the result would be disastrous.",
+                        options: ["up", "off", "out", "down"],
+                        correct: 3,
+                        explanation: "Break down — зламатися, вийти з ладу (про механізм чи комп'ютер)."
+                    },
+                    {
+                        q: "8. A software failure during rush hour could have _____ consequences and lead to total chaos.",
+                        options: ["catastrophic", "tragic", "fatal", "dreadful"],
+                        correct: 0,
+                        explanation: "Catastrophic consequences / results — катастрофічні наслідки."
+                    }
+                ]
+            },
+            {
+                title: "Part 2. Word Formation & Exhibition Phrases",
+                questions: [
+                    {
+                        q: "9. Modern electric vehicles are much quieter and more _____ than older models. [RELY]",
+                        options: ["reliably", "reliable", "reliance", "relied"],
+                        correct: 1,
+                        explanation: "Прикметник reliable — надійний."
+                    },
+                    {
+                        q: "10. We watched an _____ programme about astronauts preparing to live on Mars. [INSPIRE]",
+                        options: ["inspired", "inspiring", "inspiration", "inspiringly"],
+                        correct: 1,
+                        explanation: "Inspiring — надихаючий, захопливий (про програму чи фільм)."
+                    },
+                    {
+                        q: "11. Who should take _____ when a self-driving car causes a road accident? [RESPONSIBLE]",
+                        options: ["responsibly", "responsibility", "responsible", "irresponsible"],
+                        correct: 1,
+                        explanation: "Take responsibility — брати на себе відповідальність."
+                    },
+                    {
+                        q: "12. Fortunately, there were no serious _____ in yesterday's motorway collision. [CASUAL]",
+                        options: ["casuals", "casualties", "casually", "casualty"],
+                        correct: 1,
+                        explanation: "Casualties — постраждалі або жертви внаслідок аварії."
+                    },
+                    {
+                        q: "13. The TV documentary focused on the exact topic we are dealing _____ in physics class.",
+                        options: ["on", "with", "about", "for"],
+                        correct: 1,
+                        explanation: "Deal with a topic / subject — розглядати або вивчати тему."
+                    },
+                    {
+                        q: "14. A software glitch in city traffic lights would lead _____ total chaos during rush hour.",
+                        options: ["at", "to", "for", "into"],
+                        correct: 1,
+                        explanation: "Lead to sth — призвести до чогось."
+                    }
+                ]
+            },
+            {
+                title: "Part 3. Key Word Transformations & Error Correction",
+                questions: [
+                    {
+                        q: "15. Rewrite using [IMPRESSION]: The robotics section impressed me more than anything else at the exhibition. → The robotics section _____ me at the exhibition.",
+                        options: ["made the biggest impression on", "did the biggest impression on", "made the biggest impression to", "had the biggest impression at"],
+                        correct: 0,
+                        explanation: "Make the biggest impression on sb — справити найбільше враження на когось."
+                    },
+                    {
+                        q: "16. Rewrite using [STRONGLY]: You really ought to watch that new science series on Sunday evening. → I _____ that new science series on Sunday evening.",
+                        options: ["strongly recommend watching", "strongly recommend to watch", "strongly recommend watch", "strongly recommend for watching"],
+                        correct: 0,
+                        explanation: "Recommend + V-ing: strongly recommend watching."
+                    },
+                    {
+                        q: "17. Rewrite using [HAND]: We shouldn't give robots the duty of protecting human safety. → We shouldn't _____ for human safety to robots.",
+                        options: ["hand over responsibility", "hand out responsibility", "hand in responsibility", "hand off responsibility"],
+                        correct: 0,
+                        explanation: "Hand over responsibility — передати відповідальність."
+                    },
+                    {
+                        q: "18. Find the correct replacement for the underlined mistake: 'There were hundreds of rare scientific instruments in display at the museum.'",
+                        options: ["on", "at", "for", "to"],
+                        correct: 0,
+                        explanation: "Стійкий вираз: on display (представлений на виставці)."
+                    },
+                    {
+                        q: "19. Find the correct replacement for the underlined mistake: 'The interactive space zone made the biggest impression to all the students.'",
+                        options: ["on", "at", "for", "with"],
+                        correct: 0,
+                        explanation: "Правильний прийменник: make an impression on someone."
+                    },
+                    {
+                        q: "20. Find the correct replacement for the underlined mistake: 'Despite no machine is completely perfect, automatic cars can make streets safer.'",
+                        options: ["Although", "In spite", "However", "Despite of"],
+                        correct: 0,
+                        explanation: "Перед повноцінним підрядним реченням (підмет + присудок) вживається сполучник Although."
+                    }
+                ]
+            }
+        ]
+    },
 ];
