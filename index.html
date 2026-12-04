@@ -3665,11 +3665,15 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
             const parts = rawHash.split("/");
             const catConfig = findCategoryConfig(parts[0]);
             if (catConfig) {
-                let subFilter = "All";
-                if (catConfig.hasLevels && parts[1]) {
-                    const matchedLevel = LISTENING_LEVELS.find(l => l.toLowerCase() === parts[1].toLowerCase());
-                    if (matchedLevel) subFilter = matchedLevel;
-                }
+               let subFilter = "All";
+if (parts[1]) {
+    if (catConfig.hasLevels) {
+        const matchedLevel = LISTENING_LEVELS.find(l => l.toLowerCase() === parts[1].toLowerCase());
+        if (matchedLevel) subFilter = matchedLevel;
+    } else {
+        subFilter = parts[1];
+    }
+}
                 return { tab: catConfig.id, subFilter: subFilter, test: null };
             }
 
