@@ -4895,11 +4895,38 @@ const handleStartQuizWithStudent = (e) => {
                 setSearchQuery("");
             }, [categoryConfig.id]);
 
-            const category = categoryConfig.id;
-            const hasLevels = Boolean(categoryConfig.hasLevels);
+          const category = categoryConfig.id;
+const hasLevels = Boolean(categoryConfig.hasLevels);
 
-            const filteredTests = tests.filter(t => {
-                if (hasLevels && activeSubFilter !== "All" && t.level !== activeSubFilter && t.level !== "All") return false;
+const UNIT_FILTER_LABELS = {
+    1: "Unit 1", 2: "Unit 2", 3: "Unit 3", 4: "Unit 4",
+    5: "Unit 5", 6: "Unit 6", 7: "Unit 7", 8: "Unit 8",
+    review: "Review",
+    grammar: "Grammar"
+};
+const UNIT_FILTER_ORDER = ["1", "2", "3", "4", "5", "6", "7", "8", "review", "grammar"];
+
+const getUnitKey = (t) => {
+    if (!t || t.unitNum == null) return null;
+    if (t.unitNum === 9 || String(t.unitNum).toLowerCase() === "review") return "review";
+    if (t.unitNum === 10 || String(t.unitNum).toLowerCase() === "grammar") return "grammar";
+    return String(t.unitNum);
+};
+
+const unitCounts = {};
+tests.forEach(t => {
+    const key = getUnitKey(t);
+    if (key) unitCounts[key] = (unitCounts[key] || 0) + 1;
+});
+const availableUnitFilters = UNIT_FILTER_ORDER.filter(k => unitCounts[k] > 0);
+const hasUnitFilters = !hasLevels && availableUnitFilters.length > 0;
+
+const filteredTests = tests.filter(t => {
+    if (hasLevels && activeSubFilter !== "All" && t.level !== activeSubFilter && t.level !== "All") return false;
+    if (hasUnitFilters && activeSubFilter !== "All") {
+        const key = getUnitKey(t);
+        if (key !== activeSubFilter) return false;
+    }
                 if (searchQuery.trim()) {
                     const q = searchQuery.toLowerCase();
                     const matchTitle = (t.title || "").toLowerCase().includes(q);
@@ -4934,22 +4961,46 @@ const [unitFoldersMap, setUnitFoldersMap] = useState({});
                     .catch(() => {});
             }, []);
             const handleCopyTestLink = (test) => {
-                const url = buildShareUrl(category, test.level, test.id);
-                copyToClipboard(url);
-                setCopiedTestId(test.id);
-                setTimeout(() => setCopiedTestId(null), 3000);
-            };
-
-            return h("div", { className: "max-w-5xl mx-auto space-y-6" },
-                h("div", { className: "bg-white p-6 rounded-2xl border border-slate-100 shadow-sm space-y-5" },
-                    h("div", { className: "flex flex-col sm:flex-row sm:items-center justify-between gap-4" },
-                        h("div", null,
-                            h("div", { className: "flex items-center gap-2.5 flex-wrap" },
-                                h("h1", { className: "text-2xl md:text-3xl font-bold text-slate-800" }, categoryConfig.label || category),
-                                hasLevels && activeSubFilter !== "All" && h("span", { className: "px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-sm font-bold" }, activeSubFilter)
-                            ),
-                            h("p", { className: "text-slate-500 text-sm mt-1" },
-                                hasLevels
+                (hasLevels || hasUnitFilters) && h("div", { className: "pt-3 border-t border-slate-100 flex flex-col md:flex-row md:items-center justify-between gap-4" },
+    hasLevels
+        ? h("div", { className: "flex flex-wrap gap-2" },
+            LISTENING_LEVELS.map(lvl => {
+                const isSelected = activeSubFilter === lvl;
+                return h("button", {
+                    key: lvl,
+                    type: "button",
+                    onClick: () => onSelectSubFilter(lvl),
+                    className: `px-3.5 py-1.5 rounded-xl text-sm font-semibold transition cursor-pointer ${
+                        isSelected
+                            ? "bg-indigo-600 text-white shadow-sm"
+                            : "bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900"
+                    }`
+                }, lvl === "All" ? "All Levels" : lvl);
+            })
+        )
+        : h("div", { className: "flex flex-wrap gap-2" },
+            ["All", ...availableUnitFilters].map(filterKey => {
+                const isSelected = activeSubFilter === filterKey;
+                const label = filterKey === "All"
+                    ? `All (${tests.length})`
+                    : `${UNIT_FILTER_LABELS[filterKey]} (${unitCounts[filterKey]})`;
+                const activeColor = filterKey === "grammar"
+                    ? "bg-fuchsia-600 text-white shadow-sm"
+                    : filterKey === "review"
+                        ? "bg-slate-700 text-white shadow-sm"
+                        : "bg-indigo-600 text-white shadow-sm";
+                return h("button", {
+                    key: filterKey,
+                    type: "button",
+                    onClick: () => onSelectSubFilter(filterKey),
+                    className: `px-3.5 py-1.5 rounded-xl text-sm font-semibold transition cursor-pointer ${
+                        isSelected
+                            ? activeColor
+                            : "bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900"
+                    }`
+                }, label);
+            })
+        ),
                                     ? "Open the Google Drive listening archive or filter interactive tracks by CEFR level"
                                     : "Select a test or resource folder below"
                             )
