@@ -4966,6 +4966,24 @@ const [unitFoldersMap, setUnitFoldersMap] = useState({});
         ? h("div", { className: "flex flex-wrap gap-2" },
             LISTENING_LEVELS.map(lvl => {
                 const isSelected = activeSubFilter === lvl;
+               h("p", { className: "text-slate-500 text-sm mt-1" },
+    hasLevels
+        ? "Open the Google Drive listening archive or filter interactive tracks by CEFR level"
+        : "Select a test or resource folder below"
+),
+),
+h("button", {
+    type: "button",
+    onClick: handleCopyPageLink,
+    className: "px-4 py-2.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold rounded-xl transition flex items-center gap-2 self-start sm:self-auto cursor-pointer shrink-0"
+}, h(SvgIcon, { name: "share", size: 18 }), copiedPage ? "Посилання скопійовано!" : "Copy Page Link")
+),
+
+(hasLevels || hasUnitFilters) && h("div", { className: "pt-3 border-t border-slate-100 flex flex-col md:flex-row md:items-center justify-between gap-4" },
+    hasLevels
+        ? h("div", { className: "flex flex-wrap gap-2" },
+            LISTENING_LEVELS.map(lvl => {
+                const isSelected = activeSubFilter === lvl;
                 return h("button", {
                     key: lvl,
                     type: "button",
@@ -5001,33 +5019,6 @@ const [unitFoldersMap, setUnitFoldersMap] = useState({});
                 }, label);
             })
         ),
-                                    ? "Open the Google Drive listening archive or filter interactive tracks by CEFR level"
-                                    : "Select a test or resource folder below"
-                            )
-                        ),
-                        h("button", {
-                            type: "button",
-                            onClick: handleCopyPageLink,
-                            className: "px-4 py-2.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold rounded-xl transition flex items-center gap-2 self-start sm:self-auto cursor-pointer"
-                        }, h(SvgIcon, { name: "share", size: 18 }), copiedPage ? "Посилання скопійовано!" : "Copy Page Link")
-                    ),
-
-                    hasLevels && h("div", { className: "pt-3 border-t border-slate-100 flex flex-col md:flex-row md:items-center justify-between gap-4" },
-                        h("div", { className: "flex flex-wrap gap-2" },
-                            LISTENING_LEVELS.map(lvl => {
-                                const isSelected = activeSubFilter === lvl;
-                                return h("button", {
-                                    key: lvl,
-                                    type: "button",
-                                    onClick: () => onSelectSubFilter(lvl),
-                                    className: `px-3.5 py-1.5 rounded-xl text-sm font-semibold transition cursor-pointer ${
-                                        isSelected
-                                            ? "bg-indigo-600 text-white shadow-sm"
-                                            : "bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900"
-                                    }`
-                                }, lvl === "All" ? "All Levels" : lvl);
-                            })
-                        ),
                         h("div", { className: "relative w-full md:w-64" },
                             h("div", { className: "absolute inset-y-0 left-3 flex items-center pointer-events-none text-slate-400" },
                                 h(SvgIcon, { name: "search", size: 16 })
