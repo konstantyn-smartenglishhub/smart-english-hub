@@ -3654,11 +3654,18 @@ function AccessKeyModal({ isOpen, onClose, onActivateKey, activeAccess, onClearK
                 const id = rawHash.slice(5);
                 const match = findTestById(testsMap, id);
                 if (match) {
-                    return {
-                        tab: match.category,
-                        subFilter: match.test.level || "All",
-                        test: match.test
-                    };
+    const u = match.test.unitNum;
+    const unitSubFilter = u === 9 || String(u).toLowerCase() === "review"
+        ? "review"
+        : u === 10 || String(u).toLowerCase() === "grammar"
+            ? "grammar"
+            : u != null ? String(u) : "All";
+    return {
+        tab: match.category,
+        subFilter: match.test.level || unitSubFilter,
+        test: match.test
+    };
+}
                 }
             }
 
