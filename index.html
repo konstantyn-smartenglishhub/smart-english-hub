@@ -4921,11 +4921,13 @@ tests.forEach(t => {
 const availableUnitFilters = UNIT_FILTER_ORDER.filter(k => unitCounts[k] > 0);
 const hasUnitFilters = !hasLevels && availableUnitFilters.length > 0;
 
+const activeFilterNorm = String(activeSubFilter || "all").toLowerCase();
+
 const filteredTests = tests.filter(t => {
-    if (hasLevels && activeSubFilter !== "All" && t.level !== activeSubFilter && t.level !== "All") return false;
-    if (hasUnitFilters && activeSubFilter !== "All") {
+    if (hasLevels && activeFilterNorm !== "all" && String(t.level || "").toLowerCase() !== activeFilterNorm && String(t.level || "").toLowerCase() !== "all") return false;
+    if (hasUnitFilters && activeFilterNorm !== "all") {
         const key = getUnitKey(t);
-        if (key !== activeSubFilter) return false;
+        if (key !== activeFilterNorm) return false;
     }
                 if (searchQuery.trim()) {
                     const q = searchQuery.toLowerCase();
@@ -5028,7 +5030,7 @@ h("button", {
                 }, label);
             })
         ),
-                        h("div", { className: "relative w-full md:w-64" },
+               hasLevels && h("div", { className: "relative w-full md:w-64" },
                             h("div", { className: "absolute inset-y-0 left-3 flex items-center pointer-events-none text-slate-400" },
                                 h(SvgIcon, { name: "search", size: 16 })
                             ),
