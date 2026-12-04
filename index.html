@@ -4960,18 +4960,27 @@ const [unitFoldersMap, setUnitFoldersMap] = useState({});
                     })
                     .catch(() => {});
             }, []);
-            const handleCopyTestLink = (test) => {
-                (hasLevels || hasUnitFilters) && h("div", { className: "pt-3 border-t border-slate-100 flex flex-col md:flex-row md:items-center justify-between gap-4" },
-    hasLevels
-        ? h("div", { className: "flex flex-wrap gap-2" },
-            LISTENING_LEVELS.map(lvl => {
-                const isSelected = activeSubFilter === lvl;
-               h("p", { className: "text-slate-500 text-sm mt-1" },
-    hasLevels
-        ? "Open the Google Drive listening archive or filter interactive tracks by CEFR level"
-        : "Select a test or resource folder below"
-),
-),
+          const handleCopyTestLink = (test) => {
+    const url = buildShareUrl(category, test.level, test.id);
+    copyToClipboard(url);
+    setCopiedTestId(test.id);
+    setTimeout(() => setCopiedTestId(null), 3000);
+};
+
+return h("div", { className: "max-w-5xl mx-auto space-y-6" },
+    h("div", { className: "bg-white p-6 rounded-2xl border border-slate-100 shadow-sm space-y-5" },
+        h("div", { className: "flex flex-col sm:flex-row sm:items-center justify-between gap-4" },
+            h("div", null,
+                h("div", { className: "flex items-center gap-2.5 flex-wrap" },
+                    h("h1", { className: "text-2xl md:text-3xl font-bold text-slate-800" }, categoryConfig.label),
+                    hasLevels && activeSubFilter !== "All" && h("span", { className: "px-3 py-1 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700" }, activeSubFilter)
+                ),
+                h("p", { className: "text-slate-500 text-sm mt-1" },
+                    hasLevels
+                        ? "Open the Google Drive listening archive or filter interactive tracks by CEFR level"
+                        : "Select a test or resource folder below"
+                )
+            ),
 h("button", {
     type: "button",
     onClick: handleCopyPageLink,
